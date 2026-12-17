@@ -1,0 +1,21 @@
+# Gebaute Archive - die haengen als Release an der Version
+*.zip
+
+# Arbeitsdateien
+TODO.md
+_vorschau*.png
+_vorschau/
+_icon_vorschau.png
+_icon.py
+_trees.py
+_models.py
+_generate.py
+_etappe5.py
+_binary.ps1
+_editor.xml
+textures/*.png
+veroeffentlichung_*.txt
+*.bak
+*.tmp
+__pycache__/
+screenshots/

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="plumTree2.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.14"/>
+  </Asset>
+
+  <Files>
+    <File fileId="1" filename="$data/maps/trees/boxelder/boxelderTrunk_diffuse.png"/>
+    <File fileId="6" filename="$data/maps/trees/boxelder/boxelderTrunk_height.png"/>
+    <File fileId="2" filename="$data/maps/trees/boxelder/boxelderTrunk_normal.png"/>
+    <File fileId="3" filename="$data/maps/trees/boxelder/boxelderTrunk_specular.png"/>
+    <File fileId="10" filename="$data/shaders/placeableShader.xml"/>
+    <File fileId="4" filename="$data/shaders/treeTrunkShader.xml"/>
+    <File fileId="15" filename="../textures/orchardFruitYoung_diffuse.png"/>
+    <File fileId="16" filename="../textures/orchardFruitYoung_specular.png"/>
+    <File fileId="13" filename="../textures/orchardLeavesAutumn_diffuse.png"/>
+    <File fileId="7" filename="../textures/orchardLeaves_diffuse.png"/>
+    <File fileId="8" filename="../textures/orchardLeaves_normal.png"/>
+    <File fileId="9" filename="../textures/orchardLeaves_specular.png"/>
+    <File fileId="14" filename="../textures/plumBlossom_diffuse.png"/>
+    <File fileId="17" filename="../textures/plumFruit_diffuse.png"/>
+    <File fileId="18" filename="../textures/plumFruit_specular.png"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="bark_mat" materialId="5" customShaderId="4" customShaderVariation="customParallax">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+      <Custommap name="mParallaxMap" fileId="6"/>
+    </Material>
+    <Material name="blossoms_mat" materialId="8" customShaderId="10" customShaderVariation="wind_vertexOffset_hideUVShift_uvBasedSections">
+      <Texture fileId="14"/>
+      <Normalmap fileId="8"/>
+      <Glossmap fileId="9"/>
+    </Material>
+    <Material name="fruit_mat" materialId="10" customShaderId="10">
+      <Texture fileId="17"/>
+      <Normalmap fileId="8"/>
+      <Glossmap fileId="18"/>
+    </Material>
+    <Material name="fruitYoung_mat" materialId="9" customShaderId="10">
+      <Texture fileId="15"/>
+      <Normalmap fileId="8"/>
+      <Glossmap fileId="16"/>
+    </Material>
+    <Material name="leaves_mat" materialId="6" customShaderId="10" customShaderVariation="wind_vertexOffset_hideUVShift_uvBasedSections">
+      <Texture fileId="7"/>
+      <Normalmap fileId="8"/>
+      <Glossmap fileId="9"/>
+    </Material>
+    <Material name="leavesAutumn_mat" materialId="7" customShaderId="10" customShaderVariation="wind_vertexOffset_hideUVShift_uvBasedSections">
+      <Texture fileId="13"/>
+      <Normalmap fileId="8"/>
+      <Glossmap fileId="9"/>
+    </Material>
+  </Materials>
+
+
+  <PerInstanceMaterialParameters>
+  </PerInstanceMaterialParameters>
+
+
+  <Shapes externalShapesFile="plumTree2.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="plumTree2" clipDistance="400" nodeId="19">
+      <Shape name="trunk" shapeId="1" static="true" collisionFilterMask="0xfffffbff" nodeId="20" castsShadows="true" receiveShadows="true" materialIds="5"/>
+      <Shape name="branches" shapeId="2" nodeId="21" castsShadows="true" receiveShadows="true" materialIds="5"/>
+      <TransformGroup name="leaves" nodeId="22">
+        <Shape name="leavesGreen" shapeId="3" nodeId="23" castsShadows="true" receiveShadows="true" materialIds="6"/>
+        <Shape name="leavesAutumn" shapeId="3" nodeId="24" castsShadows="true" receiveShadows="true" materialIds="7"/>
+        <Shape name="leavesGreenSparse" shapeId="4" nodeId="25" castsShadows="true" receiveShadows="true" materialIds="6"/>
+        <Shape name="leavesAutumnSparse" shapeId="4" nodeId="26" castsShadows="true" receiveShadows="true" materialIds="7"/>
+      </TransformGroup>
+      <Shape name="blossoms" shapeId="5" nodeId="27" castsShadows="true" receiveShadows="true" materialIds="8"/>
+      <Shape name="fruitsYoung" shapeId="6" clipDistance="150" nodeId="28" castsShadows="false" receiveShadows="true" materialIds="9"/>
+      <Shape name="fruitsRipe" shapeId="7" clipDistance="150" nodeId="29" castsShadows="false" receiveShadows="true" materialIds="10"/>
+    </TransformGroup>
+  </Scene>
+
+</i3D>

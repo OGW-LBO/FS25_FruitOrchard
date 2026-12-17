@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<orchardFruits>
+    <fruit name="APPLE" models="models/appleTree1.i3d models/appleTree2.i3d models/appleTree3.i3d" scale="1.00" yieldLiters="150" fillTypeFile="xml/fillTypes/apple.xml">
+        <calendar blossomPeriods="3" youngFruitPeriods="4 5 6" ripePeriods="7 8" />
+    </fruit>
+    <fruit name="CHERRY" models="models/cherryTree1.i3d models/cherryTree2.i3d models/cherryTree3.i3d" scale="1.00" yieldLiters="45" fillTypeFile="xml/fillTypes/cherry.xml">
+        <calendar blossomPeriods="2" youngFruitPeriods="3" ripePeriods="4 5" />
+    </fruit>
+    <fruit name="PLUM" models="models/plumTree1.i3d models/plumTree2.i3d models/plumTree3.i3d" scale="1.00" yieldLiters="80" fillTypeFile="xml/fillTypes/plum.xml">
+        <calendar blossomPeriods="2" youngFruitPeriods="3 4 5" ripePeriods="6 7" />
+    </fruit>
+    <fruit name="PEAR" models="models/pearTree1.i3d models/pearTree2.i3d models/pearTree3.i3d" scale="1.00" yieldLiters="120" fillTypeFile="xml/fillTypes/pear.xml">
+        <calendar blossomPeriods="2" youngFruitPeriods="3 4 5" ripePeriods="6 7" />
+    </fruit>
+</orchardFruits>

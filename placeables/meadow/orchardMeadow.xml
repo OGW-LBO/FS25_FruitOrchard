@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<placeable type="fruitOrchard">
+    <storeData>
+        <name>$l10n_fruitOrchard_store_meadow</name>
+        <functions>
+            <function>$l10n_fruitOrchard_function</function>
+        </functions>
+        <image>textures/store_meadow.png</image>
+        <price>1400</price>
+        <dailyUpkeep>2</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>decoration</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>cultivation</tab>
+        </brush>
+    </storeData>
+
+    <base>
+        <filename>placeables/meadow/orchardMeadow.i3d</filename>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas>
+            <testArea startNode="testAreaStart01" endNode="testAreaEnd01" />
+        </testAreas>
+        <sounds>
+            <place template="foliageBig" />
+        </sounds>
+    </placement>
+
+    <clearAreas/>
+
+    <leveling/>
+
+    <indoorAreas/>
+
+    <ai>
+        <updateAreas>
+            <updateArea startNode="testAreaStart01" endNode="testAreaEnd01" />
+        </updateAreas>
+    </ai>
+
+    <fruitOrchard>
+        <tree fruit="APPLE" position="-9.81 0 -14.96" rotY="65" />
+        <tree fruit="CHERRY" position="0.69 0 -13.60" rotY="277" />
+        <tree fruit="PLUM" position="9.02 0 -14.05" rotY="113" />
+        <tree fruit="PEAR" position="-9.18 0 -3.91" rotY="228" />
+        <tree fruit="APPLE" position="-0.19 0 -5.02" rotY="258" />
+        <tree fruit="CHERRY" position="10.46 0 -5.17" rotY="253" />
+        <tree fruit="PLUM" position="-10.65 0 3.64" rotY="209" />
+        <tree fruit="PEAR" position="0.99 0 4.63" rotY="234" />
+        <tree fruit="APPLE" position="8.56 0 6.31" rotY="219" />
+        <tree fruit="CHERRY" position="-9.65 0 14.55" rotY="32" />
+        <tree fruit="PLUM" position="1.02 0 13.87" rotY="119" />
+        <tree fruit="PEAR" position="10.55 0 16.15" rotY="69" />
+    </fruitOrchard>
+
+    <i3dMappings>
+        <i3dMapping id="testAreaStart01" node="0>0|0" />
+        <i3dMapping id="testAreaEnd01" node="0>0|0|0" />
+    </i3dMappings>
+</placeable>

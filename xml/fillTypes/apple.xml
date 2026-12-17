@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<map>
+    <fillTypes>
+        <fillType name="APPLE" title="$l10n_fruitOrchard_fillType_apple" showOnPriceTable="true" isBulkType="true" isPalletType="true" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter="0.55" maxPhysicalSurfaceAngle="30" />
+            <economy pricePerLiter="0.550">
+                <factors>
+                    <factor period="1" value="1.10" />
+                    <factor period="2" value="1.10" />
+                    <factor period="3" value="1.05" />
+                    <factor period="4" value="1.00" />
+                    <factor period="5" value="0.95" />
+                    <factor period="6" value="0.90" />
+                    <factor period="7" value="0.85" />
+                    <factor period="8" value="0.85" />
+                    <factor period="9" value="0.90" />
+                    <factor period="10" value="0.95" />
+                    <factor period="11" value="1.00" />
+                    <factor period="12" value="1.05" />
+                </factors>
+            </economy>
+            <image hud="textures/hud_fill_apple.png" />
+            <textures diffuse="textures/fillPlane_apple_diffuse.png" unitSize="1.2" blendContrast="0.2" noiseScale="0.5" porosityAtZeroRoughness="0.9" porosityAtFullRoughness="1"
+                      normal="textures/fillPlane_normal.png"
+                      height="textures/fillPlane_height.png"
+                      displacement="$data/fillPlanes/potatoes_displacement.png" displacementMaxHeight="0.2" firmness="0.3" viscosity="0.5"
+                      distance="textures/fillPlane_appleDistance_diffuse.png" />
+        </fillType>
+    </fillTypes>
+    <fillTypeCategories>
+        <fillTypeCategory name="BULK">APPLE</fillTypeCategory>
+        <fillTypeCategory name="SELLINGSTATION_PRODUCTSFOOD">APPLE</fillTypeCategory>
+        <fillTypeCategory name="SELLINGSTATION_FIELDFRUITS">APPLE</fillTypeCategory>
+    </fillTypeCategories>
+</map>

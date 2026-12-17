@@ -1,0 +1,446 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<modDesc descVersion="117" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://validation.gdn.giants-software.com/xml/fs25/modDesc.xsd">
+    <author>OGW</author>
+    <version>1.0.0.0</version>
+    <title>
+        <de>Obstplantage</de>
+        <en>Fruit Orchard</en>
+        <fr>Verger</fr>
+    </title>
+    <description>
+        <de><![CDATA[Obstbäume für den eigenen Hof: Apfel, Kirsche, Pflaume und Birne als Einzelbaum, als Reihe mit 10 Bäumen oder als gemischte Streuobstwiese mit 12 Bäumen. Zu finden im Bauen-Menü unter Produktion, Anbau.
+
+- Die Bäume wachsen über die Jahre und folgen den Jahreszeiten mit Blüte, jungen Früchten, reifem Obst und Laubfärbung. Voller Ertrag ab dem dritten Standjahr.
+- Düngen mit Spritze, Düngerstreuer, Güllefass oder Miststreuer hält die Bäume gepflegt und den Ertrag hoch.
+- Ernte: Obst-Großkisten aus dem Shop (Paletten) in bis zu 5 m Abstand zum Stamm füllen sich zur Erntezeit von selbst. Die Erntehelfer bekommen Lohn je Liter.
+- Verkauf an jeder Verkaufsstelle der Karte, die Obst annimmt, oder an der Obst-Annahme aus dem Shop. Die leere Kiste bleibt stehen und lässt sich wiederverwenden.
+- Zu Fuß am Baum zeigt eine Infobox Anlage, Standjahr, Pflege und Stand. Einzelne Bäume lassen sich fällen.
+- Hinweise oben rechts, wenn eine Anlage Dünger braucht oder für reifes Obst keine freie Kiste steht.
+- Der Boden unter den Bäumen bleibt frei nutzbar: Gras mähen, düngen und weiter bewirtschaften wie bisher.
+- Einstellung Obstertrag (Gering, Normal, Hoch) im Menü unter Einstellungen. Eine Hilfeseite steht im Hilfe-Menü.
+
+Mod für den Landwirtschafts-Simulator 25. Läuft im Einzelspieler, im Multiplayer und auf dem Dedicated Server. Server und alle Spieler brauchen dieselbe Version.]]></de>
+        <en><![CDATA[Fruit trees for your farm: apple, cherry, plum and pear as a single tree, as a row of 10 trees or as a mixed meadow orchard with 12 trees. Found in the construction menu under Production, Cultivation.
+
+- The trees grow over the years and follow the seasons with blossom, young fruit, ripe fruit and autumn leaves. Full yield from the third year on.
+- Fertilizing with a sprayer, fertilizer spreader, slurry tanker or manure spreader keeps the trees in good care and the yield high.
+- Harvest: fruit bins from the shop (pallets) within 5 m of the trunk fill up by themselves at harvest time. The pickers are paid per liter.
+- Sell at any selling point of the map that takes fruit, or at the fruit selling point from the shop. The empty bin stays and can be used again.
+- On foot at a tree, an info box shows the orchard, year, care and status. Single trees can be felled.
+- Notices in the top right when an orchard needs fertilizer or no free bin is there for ripe fruit.
+- The ground under the trees stays usable: mow grass, fertilize and keep working it as before.
+- Fruit yield setting (Low, Normal, High) in the settings menu. A help page is in the help menu.
+
+Mod for Farming Simulator 25. Works in single player, multiplayer and on dedicated servers. The server and all players need the same version.]]></en>
+        <fr><![CDATA[Des arbres fruitiers pour votre ferme : pommier, cerisier, prunier et poirier, en arbre seul, en rangée de 10 arbres ou en verger haute tige mélangé de 12 arbres. Disponible dans le menu de construction sous Production, Culture.
+
+- Les arbres grandissent au fil des années et suivent les saisons : floraison, jeunes fruits, fruits mûrs et feuillage d'automne. Rendement complet à partir de la troisième année.
+- Fertiliser avec un pulvérisateur, un épandeur d'engrais, une tonne à lisier ou un épandeur à fumier garde les arbres en bon état et le rendement élevé.
+- Récolte : les palox de la boutique (palettes) placés à moins de 5 m du tronc se remplissent seuls à la récolte. Les cueilleurs sont payés au litre.
+- Vente à tout point de vente de la carte qui accepte les fruits, ou au point de vente de fruits de la boutique. Le palox vide reste sur place et peut resservir.
+- À pied près d'un arbre, une fenêtre d'info montre le verger, l'année, l'entretien et l'état. Chaque arbre peut être abattu.
+- Des messages en haut à droite quand un verger a besoin d'engrais ou qu'aucun palox libre n'attend les fruits mûrs.
+- Le sol sous les arbres reste utilisable : faucher l'herbe, fertiliser et continuer à l'exploiter comme avant.
+- Réglage du rendement des fruits (Faible, Normal, Élevé) dans le menu des paramètres. Une page d'aide se trouve dans le menu d'aide.
+
+Mod pour Farming Simulator 25. Fonctionne en solo, en multijoueur et sur serveur dédié. Le serveur et tous les joueurs ont besoin de la même version.]]></fr>
+    </description>
+    <iconFilename>icon_FruitOrchard.dds</iconFilename>
+    <multiplayer supported="true"/>
+
+    <extraSourceFiles>
+        <sourceFile filename="scripts/OrchardCalendar.lua"/>
+        <sourceFile filename="scripts/FruitOrchard.lua"/>
+        <sourceFile filename="scripts/OrchardFillTypes.lua"/>
+        <sourceFile filename="scripts/OrchardCare.lua"/>
+        <sourceFile filename="scripts/OrchardWages.lua"/>
+        <sourceFile filename="scripts/OrchardHarvest.lua"/>
+        <sourceFile filename="scripts/OrchardNotices.lua"/>
+        <sourceFile filename="scripts/OrchardTreeState.lua"/>
+        <sourceFile filename="scripts/events/OrchardFellTreeEvent.lua"/>
+        <sourceFile filename="scripts/OrchardFelling.lua"/>
+        <sourceFile filename="scripts/OrchardInfo.lua"/>
+        <sourceFile filename="scripts/OrchardBinSale.lua"/>
+        <sourceFile filename="scripts/settings/OrchardSettings.lua"/>
+        <sourceFile filename="scripts/settings/OrchardSettingsRows.lua"/>
+        <sourceFile filename="scripts/events/OrchardSettingsEvent.lua"/>
+        <sourceFile filename="scripts/events/OrchardNoticeEvent.lua"/>
+    </extraSourceFiles>
+
+    <placeableSpecializations>
+        <specialization name="fruitOrchard" className="PlaceableFruitOrchard" filename="scripts/placeables/PlaceableFruitOrchard.lua"/>
+    </placeableSpecializations>
+
+    <placeableTypes>
+        <type name="fruitOrchard" parent="simplePlaceable" filename="$dataS/scripts/placeables/Placeable.lua">
+            <specialization name="fruitOrchard"/>
+        </type>
+    </placeableTypes>
+
+    <storeItems>
+        <storeItem xmlFilename="placeables/single/appleSingle.xml"/>
+        <storeItem xmlFilename="placeables/row/appleRow.xml"/>
+        <storeItem xmlFilename="placeables/single/cherrySingle.xml"/>
+        <storeItem xmlFilename="placeables/row/cherryRow.xml"/>
+        <storeItem xmlFilename="placeables/single/plumSingle.xml"/>
+        <storeItem xmlFilename="placeables/row/plumRow.xml"/>
+        <storeItem xmlFilename="placeables/single/pearSingle.xml"/>
+        <storeItem xmlFilename="placeables/row/pearRow.xml"/>
+        <storeItem xmlFilename="placeables/meadow/orchardMeadow.xml"/>
+        <storeItem xmlFilename="xml/bins/orchardBin.xml"/>
+        <storeItem xmlFilename="xml/sellingPoint/orchardSellingPoint.xml"/>
+    </storeItems>
+
+    <helpLines>
+        <category title="$l10n_fruitOrchard_help_category">
+            <page id="fruitOrchard_planting" title="$l10n_fruitOrchard_help_planting" iconSliceId="crops_grapesOlives">
+                <paragraph>
+                    <title text="$l10n_fruitOrchard_help_planting1Title"/>
+                    <text text="$l10n_fruitOrchard_help_planting1Text"/>
+                </paragraph>
+                <paragraph>
+                    <title text="$l10n_fruitOrchard_help_planting2Title"/>
+                    <text text="$l10n_fruitOrchard_help_planting2Text"/>
+                </paragraph>
+            </page>
+            <page id="fruitOrchard_harvest" title="$l10n_fruitOrchard_help_harvest" iconSliceId="farmingBasics_harvesting">
+                <paragraph>
+                    <title text="$l10n_fruitOrchard_help_harvest1Title"/>
+                    <text text="$l10n_fruitOrchard_help_harvest1Text"/>
+                </paragraph>
+                <paragraph>
+                    <title text="$l10n_fruitOrchard_help_harvest2Title"/>
+                    <text text="$l10n_fruitOrchard_help_harvest2Text"/>
+                </paragraph>
+                <paragraph>
+                    <title text="$l10n_fruitOrchard_help_harvest3Title"/>
+                    <text text="$l10n_fruitOrchard_help_harvest3Text"/>
+                </paragraph>
+            </page>
+            <page id="fruitOrchard_selling" title="$l10n_fruitOrchard_help_selling" iconSliceId="basicEconomy_makingMoney">
+                <paragraph>
+                    <title text="$l10n_fruitOrchard_help_selling1Title"/>
+                    <text text="$l10n_fruitOrchard_help_selling1Text"/>
+                </paragraph>
+            </page>
+            <page id="fruitOrchard_trees" title="$l10n_fruitOrchard_help_trees" iconSliceId="forestry_fellingTrees">
+                <paragraph>
+                    <title text="$l10n_fruitOrchard_help_trees1Title"/>
+                    <text text="$l10n_fruitOrchard_help_trees1Text"/>
+                </paragraph>
+                <paragraph>
+                    <title text="$l10n_fruitOrchard_help_trees2Title"/>
+                    <text text="$l10n_fruitOrchard_help_trees2Text"/>
+                </paragraph>
+            </page>
+        </category>
+    </helpLines>
+
+    <l10n>
+        <text name="fruitOrchard_function">
+            <de>Obstbaum: wächst über die Jahre, trägt Früchte und wird in Großkisten geerntet</de>
+            <en>Fruit tree: grows over the years, bears fruit and is harvested into wooden bins</en>
+            <fr>Arbre fruitier : pousse au fil des ans, porte des fruits et se récolte en palox</fr>
+        </text>
+        <text name="fruitOrchard_store_appleSingle">
+            <de>Apfelbaum</de>
+            <en>Apple tree</en>
+            <fr>Pommier</fr>
+        </text>
+        <text name="fruitOrchard_store_appleRow">
+            <de>Apfelbaum-Reihe (10 Bäume)</de>
+            <en>Apple tree row (10 trees)</en>
+            <fr>Rangée de pommiers (10 arbres)</fr>
+        </text>
+        <text name="fruitOrchard_store_cherrySingle">
+            <de>Kirschbaum</de>
+            <en>Cherry tree</en>
+            <fr>Cerisier</fr>
+        </text>
+        <text name="fruitOrchard_store_cherryRow">
+            <de>Kirschbaum-Reihe (10 Bäume)</de>
+            <en>Cherry tree row (10 trees)</en>
+            <fr>Rangée de cerisiers (10 arbres)</fr>
+        </text>
+        <text name="fruitOrchard_store_plumSingle">
+            <de>Pflaumenbaum</de>
+            <en>Plum tree</en>
+            <fr>Prunier</fr>
+        </text>
+        <text name="fruitOrchard_store_plumRow">
+            <de>Pflaumenbaum-Reihe (10 Bäume)</de>
+            <en>Plum tree row (10 trees)</en>
+            <fr>Rangée de pruniers (10 arbres)</fr>
+        </text>
+        <text name="fruitOrchard_store_pearSingle">
+            <de>Birnbaum</de>
+            <en>Pear tree</en>
+            <fr>Poirier</fr>
+        </text>
+        <text name="fruitOrchard_store_pearRow">
+            <de>Birnbaum-Reihe (10 Bäume)</de>
+            <en>Pear tree row (10 trees)</en>
+            <fr>Rangée de poiriers (10 arbres)</fr>
+        </text>
+        <text name="fruitOrchard_store_meadow">
+            <de>Streuobstwiese (12 Bäume)</de>
+            <en>Meadow orchard (12 trees)</en>
+            <fr>Verger haute tige (12 arbres)</fr>
+        </text>
+        <text name="fruitOrchard_action_fellTree">
+            <de>%s fällen</de>
+            <en>Fell %s</en>
+            <fr>Abattre : %s</fr>
+        </text>
+        <text name="fruitOrchard_dialog_fellTree">
+            <de>%s wirklich fällen? Der Baum wird ohne Erstattung entfernt.</de>
+            <en>Do you really want to fell this tree (%s)? It is removed without a refund.</en>
+            <fr>Voulez-vous vraiment abattre cet arbre (%s) ? Il sera retiré sans remboursement.</fr>
+        </text>
+        <text name="fruitOrchard_dialog_fellLastTree">
+            <de>%s wirklich fällen? Es ist der letzte Baum, die ganze Anlage wird ohne Erstattung entfernt.</de>
+            <en>Do you really want to fell this tree (%s)? It is the last one, the whole orchard is removed without a refund.</en>
+            <fr>Voulez-vous vraiment abattre cet arbre (%s) ? C'est le dernier, tout le verger sera retiré sans remboursement.</fr>
+        </text>
+        <text name="fruitOrchard_info_tree">
+            <de>Baum</de>
+            <en>Tree</en>
+            <fr>Arbre</fr>
+        </text>
+        <text name="fruitOrchard_info_year">
+            <de>Standjahr</de>
+            <en>Year</en>
+            <fr>Année</fr>
+        </text>
+        <text name="fruitOrchard_info_yearValue">
+            <de>%d. Jahr</de>
+            <en>Year %d</en>
+            <fr>%de année</fr>
+        </text>
+        <text name="fruitOrchard_info_care">
+            <de>Pflege</de>
+            <en>Care</en>
+            <fr>Entretien</fr>
+        </text>
+        <text name="fruitOrchard_info_status">
+            <de>Stand</de>
+            <en>Status</en>
+            <fr>État</fr>
+        </text>
+        <text name="fruitOrchard_info_ripe">
+            <de>Reif, %d l am Baum</de>
+            <en>Ripe, %d l on the tree</en>
+            <fr>Mûr, %d l sur l'arbre</fr>
+        </text>
+        <text name="fruitOrchard_info_picked">
+            <de>Abgeerntet</de>
+            <en>Harvested</en>
+            <fr>Récolté</fr>
+        </text>
+        <text name="fruitOrchard_info_dormant">
+            <de>Winterruhe</de>
+            <en>Dormant</en>
+            <fr>Repos hivernal</fr>
+        </text>
+        <text name="fruitOrchard_info_blossom">
+            <de>Blüte</de>
+            <en>Blossom</en>
+            <fr>Floraison</fr>
+        </text>
+        <text name="fruitOrchard_info_youngFruits">
+            <de>Junge Früchte</de>
+            <en>Young fruit</en>
+            <fr>Jeunes fruits</fr>
+        </text>
+        <text name="fruitOrchard_info_growing">
+            <de>Wachstum</de>
+            <en>Growing</en>
+            <fr>Croissance</fr>
+        </text>
+        <text name="fruitOrchard_store_sellingPoint">
+            <de>Obst-Annahme</de>
+            <en>Fruit selling point</en>
+            <fr>Point de vente de fruits</fr>
+        </text>
+        <text name="fruitOrchard_function_sellingPoint">
+            <de>Nimmt Äpfel, Kirschen, Pflaumen und Birnen an, lose aus dem Anhänger oder in vollen Großkisten</de>
+            <en>Buys apples, cherries, plums and pears, loose from a trailer or in full bins</en>
+            <fr>Achète pommes, cerises, prunes et poires, en vrac depuis une remorque ou en palox pleins</fr>
+        </text>
+        <text name="fruitOrchard_setting_section">
+            <de>Obstplantage</de>
+            <en>Fruit orchard</en>
+            <fr>Verger</fr>
+        </text>
+        <text name="fruitOrchard_setting_yield_title">
+            <de>Obstertrag</de>
+            <en>Fruit yield</en>
+            <fr>Rendement des fruits</fr>
+        </text>
+        <text name="fruitOrchard_setting_yield_tooltip">
+            <de>Wie viel Obst ein Baum pro Jahr trägt. Gilt ab der nächsten Ernte für alle Höfe</de>
+            <en>How much fruit a tree bears per year. Applies to all farms from the next harvest</en>
+            <fr>Quantité de fruits par arbre et par an. S'applique à toutes les fermes dès la prochaine récolte</fr>
+        </text>
+        <text name="fruitOrchard_setting_yieldLow">
+            <de>Gering</de>
+            <en>Low</en>
+            <fr>Faible</fr>
+        </text>
+        <text name="fruitOrchard_setting_yieldNormal">
+            <de>Normal</de>
+            <en>Normal</en>
+            <fr>Normal</fr>
+        </text>
+        <text name="fruitOrchard_setting_yieldHigh">
+            <de>Hoch</de>
+            <en>High</en>
+            <fr>Élevé</fr>
+        </text>
+        <text name="fruitOrchard_help_category">
+            <de>Obstplantage</de>
+            <en>Fruit orchard</en>
+            <fr>Verger</fr>
+        </text>
+        <text name="fruitOrchard_help_planting">
+            <de>Pflanzen und Pflege</de>
+            <en>Planting and care</en>
+            <fr>Plantation et entretien</fr>
+        </text>
+        <text name="fruitOrchard_help_planting1Title">
+            <de>Bäume setzen</de>
+            <en>Planting trees</en>
+            <fr>Planter des arbres</fr>
+        </text>
+        <text name="fruitOrchard_help_planting1Text">
+            <de>Einzelbaum, Reihe oder Streuobstwiese im Bauen-Menü unter Produktion, Anbau kaufen. Im ersten Standjahr trägt ein Baum etwa ein Drittel, im zweiten gut zwei Drittel, ab dem dritten Jahr den vollen Ertrag.</de>
+            <en>Buy a single tree, a row or a meadow orchard in the construction menu under Production, Cultivation. In its first year a tree bears about a third, in the second year about two thirds, from the third year on the full yield.</en>
+            <fr>Achetez un arbre seul, une rangée ou un verger dans le menu de construction sous Production, Culture. La première année, un arbre donne environ un tiers, la deuxième environ deux tiers, puis le rendement complet dès la troisième année.</fr>
+        </text>
+        <text name="fruitOrchard_help_planting2Title">
+            <de>Düngen</de>
+            <en>Fertilizing</en>
+            <fr>Fertiliser</fr>
+        </text>
+        <text name="fruitOrchard_help_planting2Text">
+            <de>Die Pflege sinkt von März bis September jeden Monat. Mineraldünger, Flüssigdünger, Gülle, Mist oder Gärreste über die Bäume ausbringen hebt sie wieder auf voll. Kalk wirkt nicht. Volle Pflege gibt den ganzen Ertrag, ohne Pflege trägt ein Baum nur die Hälfte.</de>
+            <en>Care drops every month from March to September. Spreading mineral fertilizer, liquid fertilizer, slurry, manure or digestate over the trees raises it to full again. Lime has no effect. Full care gives the whole yield, without care a tree bears only half.</en>
+            <fr>L'entretien baisse chaque mois de mars à septembre. Épandre de l'engrais minéral, de l'engrais liquide, du lisier, du fumier ou du digestat sur les arbres le remonte au maximum. La chaux n'a pas d'effet. Un entretien complet donne tout le rendement, sans entretien un arbre ne donne que la moitié.</fr>
+        </text>
+        <text name="fruitOrchard_help_harvest">
+            <de>Ernte und Kisten</de>
+            <en>Harvest and bins</en>
+            <fr>Récolte et palox</fr>
+        </text>
+        <text name="fruitOrchard_help_harvest1Title">
+            <de>Erntezeit</de>
+            <en>Harvest time</en>
+            <fr>Période de récolte</fr>
+        </text>
+        <text name="fruitOrchard_help_harvest1Text">
+            <de>Kirschen sind im Juni und Juli reif, Pflaumen und Birnen im August und September, Äpfel im September und Oktober. Was am Ende der Erntezeit noch am Baum hängt, verdirbt.</de>
+            <en>Cherries are ripe in June and July, plums and pears in August and September, apples in September and October. Whatever is still on the tree at the end of the harvest time goes bad.</en>
+            <fr>Les cerises sont mûres en juin et juillet, les prunes et les poires en août et septembre, les pommes en septembre et octobre. Ce qui reste sur l'arbre à la fin de la récolte se perd.</fr>
+        </text>
+        <text name="fruitOrchard_help_harvest2Title">
+            <de>Obst-Großkisten</de>
+            <en>Fruit bins</en>
+            <fr>Palox à fruits</fr>
+        </text>
+        <text name="fruitOrchard_help_harvest2Text">
+            <de>Obst-Großkisten gibt es im Shop unter Paletten. Kisten des eigenen Hofs in bis zu 5 m Abstand zum Stamm füllen sich von selbst, die nächste zuerst, solange reifes Obst am Baum hängt. Die Erntehelfer bekommen dafür Lohn je Liter.</de>
+            <en>Fruit bins are in the shop under pallets. Bins of your own farm within 5 m of the trunk fill up by themselves, nearest first, as long as ripe fruit hangs on the tree. The pickers are paid per liter for this.</en>
+            <fr>Les palox à fruits se trouvent dans la boutique sous Palettes. Les palox de votre ferme à moins de 5 m du tronc se remplissent seuls, le plus proche d'abord, tant que des fruits mûrs pendent à l'arbre. Les cueilleurs sont payés au litre.</fr>
+        </text>
+        <text name="fruitOrchard_help_selling">
+            <de>Verkauf</de>
+            <en>Selling</en>
+            <fr>Vente</fr>
+        </text>
+        <text name="fruitOrchard_help_selling1Title">
+            <de>Obst verkaufen</de>
+            <en>Selling fruit</en>
+            <fr>Vendre les fruits</fr>
+        </text>
+        <text name="fruitOrchard_help_selling1Text">
+            <de>Volle Kisten und loses Obst nimmt jede Verkaufsstelle der Karte an, die Obst kauft. Gibt es keine, steht im Shop unter Verkaufsstellen die Obst-Annahme. Beim Verkauf wird nur das Obst bezahlt, die leere Kiste bleibt stehen und kann wieder an die Bäume.</de>
+            <en>Full bins and loose fruit are taken by any selling point of the map that buys fruit. If there is none, the fruit selling point is in the shop under selling points. Only the fruit is paid when selling, the empty bin stays and can go back to the trees.</en>
+            <fr>Les palox pleins et les fruits en vrac sont repris par tout point de vente de la carte qui achète des fruits. S'il n'y en a pas, le point de vente de fruits se trouve dans la boutique. Seuls les fruits sont payés, le palox vide reste et peut retourner aux arbres.</fr>
+        </text>
+        <text name="fruitOrchard_help_trees">
+            <de>Infobox und Fällen</de>
+            <en>Info box and felling</en>
+            <fr>Fenêtre d'info et abattage</fr>
+        </text>
+        <text name="fruitOrchard_help_trees1Title">
+            <de>Am Baum</de>
+            <en>At the tree</en>
+            <fr>Près de l'arbre</fr>
+        </text>
+        <text name="fruitOrchard_help_trees1Text">
+            <de>Zu Fuß an einem eigenen Baum zeigt eine Infobox die Anlage, den Baum, das Standjahr, die Pflege und den Stand. Mit der angezeigten Taste lässt sich der Baum fällen. Ist der letzte Baum einer Anlage gefällt, verschwindet die ganze Anlage ohne Erstattung.</de>
+            <en>On foot at one of your trees, an info box shows the orchard, the tree, the year, the care and the status. The shown key fells the tree. When the last tree of an orchard is felled, the whole orchard is removed without a refund.</en>
+            <fr>À pied près d'un de vos arbres, une fenêtre d'info montre le verger, l'arbre, l'année, l'entretien et l'état. La touche affichée abat l'arbre. Quand le dernier arbre d'un verger est abattu, tout le verger disparaît sans remboursement.</fr>
+        </text>
+        <text name="fruitOrchard_help_trees2Title">
+            <de>Einstellung</de>
+            <en>Setting</en>
+            <fr>Réglage</fr>
+        </text>
+        <text name="fruitOrchard_help_trees2Text">
+            <de>Unter Einstellungen, Obstplantage legt der Admin den Obstertrag fest: Gering, Normal oder Hoch. Die Änderung gilt ab der nächsten Ernte für alle Höfe.</de>
+            <en>In the settings under fruit orchard, the admin sets the fruit yield: Low, Normal or High. The change applies to all farms from the next harvest.</en>
+            <fr>Dans les paramètres, rubrique Verger, l'administrateur règle le rendement des fruits : Faible, Normal ou Élevé. Le changement s'applique à toutes les fermes dès la prochaine récolte.</fr>
+        </text>
+        <text name="fruitOrchard_help_harvest3Title">
+            <de>Hinweise</de>
+            <en>Notices</en>
+            <fr>Messages</fr>
+        </text>
+        <text name="fruitOrchard_help_harvest3Text">
+            <de>Fällt die Pflege einer Anlage in der Wachstumszeit unter die Hälfte, kommt zum Monatswechsel ein Hinweis zum Düngen. Hängt reifes Obst am Baum, aber keine Kiste in der Nähe hat noch Platz, meldet die Anlage das einmal, bis wieder gepflückt wird. Den Boden unter den Bäumen kannst du weiter mähen und düngen.</de>
+            <en>If the care of an orchard drops below half during the growing season, a notice to fertilize comes at the change of month. If ripe fruit hangs on the tree but no bin nearby has space left, the orchard reports it once until picking goes on again. You can keep mowing and fertilizing the ground under the trees.</en>
+            <fr>Si l'entretien d'un verger passe sous la moitié pendant la saison de croissance, un message invite à fertiliser au changement de mois. Si des fruits mûrs pendent à l'arbre mais qu'aucun palox proche n'a de place, le verger le signale une fois, jusqu'à ce que la cueillette reprenne. Vous pouvez continuer à faucher et fertiliser le sol sous les arbres.</fr>
+        </text>
+        <text name="fruitOrchard_notice_care">
+            <de>%s braucht Dünger (Pflege %d %%)</de>
+            <en>%s needs fertilizer (care %d %%)</en>
+            <fr>%s a besoin d'engrais (entretien %d %%)</fr>
+        </text>
+        <text name="fruitOrchard_notice_noBin">
+            <de>%s: keine freie Obst-Großkiste für reifes Obst</de>
+            <en>%s: no free fruit bin for ripe fruit</en>
+            <fr>%s : aucun palox libre pour les fruits mûrs</fr>
+        </text>
+        <text name="fruitOrchard_store_bin">
+            <de>Obst-Großkiste</de>
+            <en>Fruit bin</en>
+            <fr>Palox à fruits</fr>
+        </text>
+        <text name="fruitOrchard_function_bin">
+            <de>Leere Großkiste für Äpfel, Kirschen, Pflaumen und Birnen. Neben einen Obstbaum gestellt, füllt sie sich zur Erntezeit von selbst</de>
+            <en>Empty bin for apples, cherries, plums and pears. Placed next to a fruit tree, it fills up by itself at harvest time</en>
+            <fr>Palox vide pour pommes, cerises, prunes et poires. Placé à côté d'un arbre fruitier, il se remplit seul à la récolte</fr>
+        </text>
+        <text name="fruitOrchard_fillType_apple">
+            <de>Äpfel</de>
+            <en>Apples</en>
+            <fr>Pommes</fr>
+        </text>
+        <text name="fruitOrchard_fillType_cherry">
+            <de>Kirschen</de>
+            <en>Cherries</en>
+            <fr>Cerises</fr>
+        </text>
+        <text name="fruitOrchard_fillType_plum">
+            <de>Pflaumen</de>
+            <en>Plums</en>
+            <fr>Prunes</fr>
+        </text>
+        <text name="fruitOrchard_fillType_pear">
+            <de>Birnen</de>
+            <en>Pears</en>
+            <fr>Poires</fr>
+        </text>
+    </l10n>
+</modDesc>

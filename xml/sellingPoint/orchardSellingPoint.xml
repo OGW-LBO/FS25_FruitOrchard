@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="sellingStation">
+    <storeData>
+        <name>$l10n_fruitOrchard_store_sellingPoint</name>
+        <functions>
+            <function>$l10n_fruitOrchard_function_sellingPoint</function>
+        </functions>
+        <image>$data/placeables/brandless/farmerKioskSmall/store_farmerKioskSmall.png</image>
+        <price>3000</price>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <lifetime>1000</lifetime>
+        <dailyUpkeep>10</dailyUpkeep>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>sellingPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>sellingPoints</tab>
+        </brush>
+    </storeData>
+
+    <base>
+        <filename>$data/placeables/brandless/farmerKioskSmall/farmerKioskSmall.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" >
+        <testAreas>
+            <testArea startNode="testAreaStart01" endNode="testAreaEnd01" />
+        </testAreas>
+        <sounds>
+            <place template="smallImp"/>
+        </sounds>
+    </placement>
+
+    <clearAreas>
+        <clearArea startNode="clearAreaStart01" widthNode="clearAreaWidth01" heightNode="clearAreaHeight01"/>
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="10" maxSlope="75" maxEdgeAngle="30" >
+        <levelAreas>
+            <levelArea startNode="levelAreaStart01" widthNode="levelAreaWidth01" heightNode="levelAreaHeight01" groundType="asphalt"/>
+        </levelAreas>
+        <paintAreas>
+            <paintArea startNode="paintAreaStart01" widthNode="paintAreaWidth01" heightNode="paintAreaHeight01" groundType="asphalt"/>
+        </paintAreas>
+    </leveling>
+
+    <indoorAreas>
+        <indoorArea startNode="indoorAreaStart01" widthNode="indoorAreaWidth01" heightNode="indoorAreaHeight01" />
+    </indoorAreas>
+
+    <tipOcclusionUpdateAreas>
+        <tipOcclusionUpdateArea startNode="tipOcclusionUpdateAreaStart01" endNode="tipOcclusionUpdateAreaEnd01" />
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+            <updateArea startNode="tipOcclusionUpdateAreaStart01" endNode="tipOcclusionUpdateAreaEnd01" />
+        </updateAreas>
+    </ai>
+
+    <hotspots>
+        <hotspot type="UNLOADING" linkNode="unloadTriggerMarker" teleportNode="unloadTriggerMarker" />
+    </hotspots>
+
+    <sellingStation appearsOnStats="true" litersForFullPriceDrop="2000" fullPriceRecoverHours="48" supportsExtension="false">
+        <unloadTrigger exactFillRootNode="exactFillRootNode" aiNode="unloadTriggerAINode" fillTypes="APPLE CHERRY PLUM PEAR"/>
+        <palletTrigger triggerNode="palletTrigger" aiNode="unloadTriggerAINode" fillTypes="APPLE CHERRY PLUM PEAR"/>
+
+        <simpleFillplane node="fillplane_springOnion"   fillTypes="SPRING_ONION"/>
+        <simpleFillplane node="fillplane_potato"        fillTypes="POTATO"/>
+        <simpleFillplane node="fillplane_riceLongGrain" fillTypes="RICELONGGRAIN"/>
+        <simpleFillplane node="fillplane_rice"          fillTypes="RICE"/>
+        <simpleFillplane node="fillplane_chilli"        fillTypes="CHILLI"/>
+        <simpleFillplane node="fillplane_parsnip"       fillTypes="PARSNIP"/>
+        <simpleFillplane node="fillplane_spinach"       fillTypes="SPINACH"/>
+        <simpleFillplane node="fillplane_olive"         fillTypes="OLIVE"/>
+        <simpleFillplane node="fillplane_grape"         fillTypes="GRAPE"/>
+        <simpleFillplane node="fillplane_carrot"        fillTypes="CARROT"/>
+        <simpleFillplane node="fillplane_enoki"         fillTypes="ENOKI"/>
+        <simpleFillplane node="fillplane_tomato"        fillTypes="TOMATO"/>
+        <simpleFillplane node="fillplane_strawberry"    fillTypes="STRAWBERRY"/>
+        <simpleFillplane node="fillplane_oyster"        fillTypes="OYSTER"/>
+    </sellingStation>
+
+    <triggerMarkers>
+        <triggerMarker node="unloadTriggerMarker" filename="$data/shared/assets/marker/markerIconUnload.i3d" adjustToGround="true" />
+        <triggerMarker node="warningStripes01"/>
+    </triggerMarkers>
+
+    <i3dMappings>
+        <i3dMapping id="clearAreaStart01" node="0>0|0" />
+        <i3dMapping id="clearAreaWidth01" node="0>0|0|0" />
+        <i3dMapping id="clearAreaHeight01" node="0>0|0|1" />
+        <i3dMapping id="levelAreaStart01" node="0>1|0" />
+        <i3dMapping id="levelAreaWidth01" node="0>1|0|0" />
+        <i3dMapping id="levelAreaHeight01" node="0>1|0|1" />
+        <i3dMapping id="paintAreaStart01" node="0>2|0" />
+        <i3dMapping id="paintAreaWidth01" node="0>2|0|0" />
+        <i3dMapping id="paintAreaHeight01" node="0>2|0|1" />
+        <i3dMapping id="indoorAreaStart01" node="0>3|0" />
+        <i3dMapping id="indoorAreaWidth01" node="0>3|0|0" />
+        <i3dMapping id="indoorAreaHeight01" node="0>3|0|1" />
+        <i3dMapping id="testAreaStart01" node="0>4|0" />
+        <i3dMapping id="testAreaEnd01" node="0>4|0|0" />
+        <i3dMapping id="tipOcclusionUpdateAreaStart01" node="0>5|0" />
+        <i3dMapping id="tipOcclusionUpdateAreaEnd01" node="0>5|0|0" />
+        <i3dMapping id="warningStripes01" node="0>6|0" />
+        <i3dMapping id="sellingStation" node="0>7" />
+        <i3dMapping id="exactFillRootNode" node="0>7|0" />
+        <i3dMapping id="palletTrigger" node="0>7|1" />
+        <i3dMapping id="unloadTriggerMarker" node="0>7|2" />
+        <i3dMapping id="unloadTriggerAINode" node="0>7|3" />
+        <i3dMapping id="fillplane_springOnion" node="0>8|1|0|0" />
+        <i3dMapping id="fillplane_spinach" node="0>8|1|0|1" />
+        <i3dMapping id="fillplane_riceLongGrain" node="0>8|1|0|2" />
+        <i3dMapping id="fillplane_enoki" node="0>8|1|0|3" />
+        <i3dMapping id="fillplane_strawberry" node="0>8|1|0|4" />
+        <i3dMapping id="fillplane_olive" node="0>8|1|0|5" />
+        <i3dMapping id="fillplane_tomato" node="0>8|1|0|6" />
+        <i3dMapping id="fillplane_chilli" node="0>8|1|0|7" />
+        <i3dMapping id="fillplane_rice" node="0>8|1|0|8" />
+        <i3dMapping id="fillplane_parsnip" node="0>8|1|0|9" />
+        <i3dMapping id="fillplane_oyster" node="0>8|1|0|10" />
+        <i3dMapping id="fillplane_grape" node="0>8|1|0|11" />
+        <i3dMapping id="fillplane_potato" node="0>8|1|0|12" />
+        <i3dMapping id="fillplane_carrot" node="0>8|1|0|13" />
+    </i3dMappings>
+</placeable>
