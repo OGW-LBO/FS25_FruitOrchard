@@ -12,6 +12,7 @@ Obstbäume für den eigenen Hof: Apfel, Kirsche, Pflaume und Birne als Einzelbau
 | ![Winter: Schnee auf dem Dach](docs/bilder/04_winter_sammelstelle.jpg) <br> Winter: Schnee auf dem Dach | ![Winter: kahle Äste mit Schnee](docs/bilder/05_winter_wiese.jpg) <br> Winter: kahle Äste mit Schnee |
 | ![Obst-Großkiste mit Äpfeln](docs/bilder/06_kiste_apfel.jpg) <br> Obst-Großkiste mit Äpfeln | ![Birnen und Kirschen](docs/bilder/07_kiste_birne_kirsche.jpg) <br> Birnen und Kirschen |
 | ![Pflaumen](docs/bilder/08_kiste_pflaume.jpg) <br> Pflaumen | ![Sammelstelle ohne und mit Dach](docs/bilder/09_podest_und_dach.jpg) <br> Sammelstelle ohne und mit Dach |
+| ![Beim Platzieren zeigen Absteckpfähle die 75 m Reichweite](docs/bilder/10_platzieren_reichweite.jpg) <br> Beim Platzieren zeigen Absteckpfähle die 75 m Reichweite | |
 
 ## So funktioniert es
 
@@ -70,6 +71,7 @@ Fruit trees for your farm: apple, cherry, plum and pear as a single tree, as a r
 | ![Winter: snow on the roof](docs/bilder/04_winter_sammelstelle.jpg) <br> Winter: snow on the roof | ![Winter: bare branches with snow](docs/bilder/05_winter_wiese.jpg) <br> Winter: bare branches with snow |
 | ![Fruit bin with apples](docs/bilder/06_kiste_apfel.jpg) <br> Fruit bin with apples | ![Pears and cherries](docs/bilder/07_kiste_birne_kirsche.jpg) <br> Pears and cherries |
 | ![Plums](docs/bilder/08_kiste_pflaume.jpg) <br> Plums | ![Collection point without and with roof](docs/bilder/09_podest_und_dach.jpg) <br> Collection point without and with roof |
+| ![While placing, stakes mark the 75 m reach](docs/bilder/10_platzieren_reichweite.jpg) <br> While placing, stakes mark the 75 m reach | |
 
 ## How it works
 
