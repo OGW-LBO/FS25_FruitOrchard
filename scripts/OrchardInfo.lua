@@ -18,6 +18,15 @@ function OrchardInfo.getTarget()
     return activatable.placeable, activatable.treeIndex, tree
 end
 
+function OrchardInfo.getCollectorTarget()
+    if next(OrchardCollectors.collectors) == nil or not OrchardFelling.getIsPlayerOnFoot() then
+        return nil
+    end
+
+    local x, _, z = getWorldTranslation(g_localPlayer.rootNode)
+    return OrchardCollectors.findNearCollector(x, z)
+end
+
 function OrchardInfo.getStatusText(tree, period)
     if OrchardHarvest.getHasRipeFruit(tree, period) then
         return string.format(g_i18n:getText("fruitOrchard_info_ripe"), math.floor(tree.remaining + 0.5))
@@ -63,6 +72,11 @@ function OrchardInfo.fillBox(box, placeable, treeIndex, tree)
     box:addLine(g_i18n:getText("fruitOrchard_info_year"), string.format(g_i18n:getText("fruitOrchard_info_yearValue"), year))
     box:addLine(g_i18n:getText("fruitOrchard_info_care"), string.format("%d %%", tree.care), tree.care < OrchardCare.START_CARE)
     box:addLine(g_i18n:getText("fruitOrchard_info_status"), OrchardInfo.getStatusText(tree, period))
+    local beeBonus = OrchardBees.getBonusPercent(tree)
+    if beeBonus > 0 then
+        box:addLine(g_i18n:getText("fruitOrchard_info_bees"), string.format("+%d %%", beeBonus))
+    end
+    OrchardCollectors.addTreeInfoLine(box, placeable)
     box:showNextFrame()
 end
 
@@ -78,14 +92,22 @@ function OrchardInfo.draw()
     end
 
     local placeable, treeIndex, tree = OrchardInfo.getTarget()
+    local collector = nil
     if tree == nil then
-        return
+        collector = OrchardInfo.getCollectorTarget()
+        if collector == nil then
+            return
+        end
     end
 
     OrchardInfo.isDrawing = true
     local box = OrchardInfo.getBox()
     if box ~= nil then
-        OrchardInfo.fillBox(box, placeable, treeIndex, tree)
+        if tree ~= nil then
+            OrchardInfo.fillBox(box, placeable, treeIndex, tree)
+        else
+            OrchardCollectors.fillCollectorBox(box, collector)
+        end
     end
     OrchardInfo.isDrawing = false
 end

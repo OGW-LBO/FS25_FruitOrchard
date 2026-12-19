@@ -186,6 +186,8 @@ function OrchardFelling.removeTreeNode(tree)
     tree.modelNode = nil
     tree.parts = {}
     tree.scale = nil
+    tree.beeInfluence = nil
+    tree.beeInfluenceTime = nil
 end
 
 function OrchardFelling.fellOrchardTree(placeable, treeIndex)

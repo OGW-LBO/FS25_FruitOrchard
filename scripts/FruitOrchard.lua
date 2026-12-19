@@ -71,6 +71,7 @@ function FruitOrchard.unregisterOrchard(placeable)
     OrchardFelling.onOrchardRemoved(placeable)
     OrchardHarvest.onOrchardRemoved(placeable)
     OrchardNotices.onOrchardRemoved(placeable)
+    OrchardCollectors.onOrchardRemoved(placeable)
 end
 
 function FruitOrchard.refreshAllOrchards()
@@ -84,18 +85,22 @@ function FruitOrchard:loadMap()
         OrchardSettings.load()
     end
     g_messageCenter:subscribeOneshot(MessageType.CURRENT_MISSION_LOADED, OrchardSettings.onMissionLoaded)
+    g_messageCenter:subscribeOneshot(MessageType.CURRENT_MISSION_LOADED, OrchardTestHarvest.onMissionLoaded)
 
     if g_dedicatedServer == nil then
         addConsoleCommand("orchardShowPeriod", "Shows all orchard trees as in the given period (1 = March, 0 = reset)", "consoleCommandShowPeriod", FruitOrchard)
         addConsoleCommand("orchardCareInfo", "Lists the care level of all orchard trees", "consoleCommandCareInfo", FruitOrchard)
         addConsoleCommand("orchardSetCare", "Sets the care level of all orchard trees (0-100)", "consoleCommandSetCare", FruitOrchard)
         addConsoleCommand("orchardStartHarvest", "Lets orchard trees that are ripe in the shown month bear their yearly yield now", "consoleCommandStartHarvest", FruitOrchard)
+        addConsoleCommand("orchardTestHarvest", "Admin: sets a test month for all players and starts its harvest (1 = March, 0 = end)", "consoleCommandTestHarvest", FruitOrchard)
+        addConsoleCommand("orchardAddAge", "Admin: lets all orchard trees grow older by the given number of months", "consoleCommandAddAge", FruitOrchard)
     end
 end
 
 function FruitOrchard:update(dt)
     OrchardFelling.update(dt)
     OrchardHarvest.update(dt)
+    OrchardCollectors.update(dt)
     OrchardSettingsRows.update()
 end
 
@@ -109,16 +114,20 @@ function FruitOrchard:deleteMap()
         removeConsoleCommand("orchardCareInfo")
         removeConsoleCommand("orchardSetCare")
         removeConsoleCommand("orchardStartHarvest")
+        removeConsoleCommand("orchardTestHarvest")
+        removeConsoleCommand("orchardAddAge")
     end
 
     OrchardInfo.reset()
     OrchardBinSale.reset()
     OrchardWages.reset()
     OrchardNotices.reset()
+    OrchardTestHarvest.reset()
     OrchardSettings.reset()
     OrchardFelling.reset()
     OrchardCare.reset()
     OrchardHarvest.reset()
+    OrchardCollectors.reset()
     FruitOrchard.orchards = {}
     FruitOrchard.previewPeriod = nil
 end
@@ -214,3 +223,16 @@ end
 
 FruitOrchard.loadFruits()
 addModEventListener(FruitOrchard)
+
+function FruitOrchard:consoleCommandTestHarvest(periodText)
+    local period = tonumber(periodText)
+    if period == nil or period < 0 or period > OrchardCalendar.NUM_PERIODS then
+        return "Usage: orchardTestHarvest <1-12>, 0 ends the test and returns to the current month"
+    end
+
+    return OrchardTestHarvest.request(period)
+end
+
+function FruitOrchard:consoleCommandAddAge(monthsText)
+    return OrchardAging.request(monthsText)
+end

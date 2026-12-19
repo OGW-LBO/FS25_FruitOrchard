@@ -4,6 +4,7 @@ OrchardHarvest.SCAN_INTERVAL = 1000
 OrchardHarvest.PICK_RATE = 25
 OrchardHarvest.BIN_REACH = 5
 OrchardHarvest.MIN_LITERS = 0.5
+OrchardHarvest.REST_LITERS = 0.0001
 
 OrchardHarvest.scanTimer = 0
 OrchardHarvest.gameTime = 0
@@ -126,6 +127,40 @@ function OrchardHarvest.collectBins()
     return bins
 end
 
+function OrchardHarvest.getBinFillUnit(vehicle, fillTypeIndex)
+    for fillUnitIndex, _ in ipairs(vehicle.spec_fillUnit.fillUnits) do
+        local isSameFruit = vehicle:getFillUnitFillLevel(fillUnitIndex) <= 0 or vehicle:getFillUnitFillType(fillUnitIndex) == fillTypeIndex
+        if isSameFruit and vehicle:getFillUnitAllowsFillType(fillUnitIndex, fillTypeIndex)
+            and vehicle:getFillUnitFreeCapacity(fillUnitIndex) > 0 then
+            return fillUnitIndex
+        end
+    end
+
+    return nil
+end
+
+function OrchardHarvest.getBinHasFruit(vehicle, fillTypeIndex)
+    for fillUnitIndex, _ in ipairs(vehicle.spec_fillUnit.fillUnits) do
+        if vehicle:getFillUnitFillLevel(fillUnitIndex) > 0 and vehicle:getFillUnitFillType(fillUnitIndex) == fillTypeIndex then
+            return true
+        end
+    end
+
+    return false
+end
+
+function OrchardHarvest.sortBins(candidates, fillTypeIndex)
+    for _, candidate in ipairs(candidates) do
+        candidate.isStarted = OrchardHarvest.getBinHasFruit(candidate.vehicle, fillTypeIndex)
+    end
+    table.sort(candidates, function(a, b)
+        if a.isStarted ~= b.isStarted then
+            return a.isStarted
+        end
+        return a.distance < b.distance
+    end)
+end
+
 function OrchardHarvest.fillBins(placeable, tree, bins, liters)
     local fillTypeIndex = OrchardHarvest.getFillTypeIndex(tree.fruit)
     if fillTypeIndex == nil then
@@ -143,16 +178,16 @@ function OrchardHarvest.fillBins(placeable, tree, bins, liters)
             table.insert(candidates, { vehicle = bin.vehicle, distance = distance })
         end
     end
-    table.sort(candidates, function(a, b) return a.distance < b.distance end)
+    OrchardHarvest.sortBins(candidates, fillTypeIndex)
 
     local filled = 0
     for _, candidate in ipairs(candidates) do
         local vehicle = candidate.vehicle
-        local fillUnitIndex = vehicle:getFirstValidFillUnitToFill(fillTypeIndex)
+        local fillUnitIndex = OrchardHarvest.getBinFillUnit(vehicle, fillTypeIndex)
         if fillUnitIndex ~= nil then
             local delta = vehicle:addFillUnitFillLevel(farmId, fillUnitIndex, liters - filled, fillTypeIndex, ToolType.UNDEFINED, nil)
             filled = filled + math.max(delta or 0, 0)
-            if liters - filled < OrchardHarvest.MIN_LITERS then
+            if liters - filled < OrchardHarvest.REST_LITERS then
                 break
             end
         end
@@ -176,19 +211,26 @@ function OrchardHarvest.pickPlaceable(placeable, bins, gameHours)
         end
     end
 
+    local collector = OrchardCollectors.getCollector(placeable)
+    local farmId = placeable:getOwnerFarmId()
     local period = OrchardCalendar.getCurrentPeriod()
-    local wantedPicking = false
+    local missingFruit = nil
     local pickedAny = false
     for index, tree in ipairs(placeable:getOrchardTrees()) do
         if tree.node ~= nil and OrchardHarvest.getHasRipeFruit(tree, period) then
             local amount = math.min(tree.remaining, OrchardHarvest.PICK_RATE * gameHours)
             if amount > 0 then
-                wantedPicking = true
                 local filled = hasBin and OrchardHarvest.fillBins(placeable, tree, bins, amount) or 0
+                local fillTypeIndex = OrchardHarvest.getFillTypeIndex(tree.fruit)
+                if collector ~= nil and fillTypeIndex ~= nil and amount - filled >= OrchardHarvest.REST_LITERS then
+                    filled = filled + collector:fillCollectorBins(farmId, fillTypeIndex, amount - filled, bins)
+                end
                 if filled > 0 then
                     pickedAny = true
-                    OrchardWages.addPicked(placeable:getOwnerFarmId(), filled)
+                    OrchardWages.addPicked(farmId, filled)
                     placeable:setOrchardTreeFruit(index, tree.remaining - filled)
+                else
+                    missingFruit = missingFruit or tree.fruit
                 end
             end
         end
@@ -196,8 +238,8 @@ function OrchardHarvest.pickPlaceable(placeable, bins, gameHours)
 
     if pickedAny then
         OrchardNotices.onPicked(placeable)
-    elseif wantedPicking then
-        OrchardNotices.onNoBin(placeable)
+    elseif missingFruit ~= nil then
+        OrchardNotices.onNoBin(placeable, missingFruit)
     end
 end
 

@@ -2,6 +2,7 @@ OrchardNotices = {}
 
 OrchardNotices.TYPE_CARE = 0
 OrchardNotices.TYPE_NO_BIN = 1
+OrchardNotices.TYPE_COLLECTOR = 2
 
 OrchardNotices.noBinShown = {}
 
@@ -31,13 +32,42 @@ function OrchardNotices.onPicked(placeable)
     OrchardNotices.noBinShown[placeable] = nil
 end
 
-function OrchardNotices.onNoBin(placeable)
+function OrchardNotices.onNoBin(placeable, fruit)
     if OrchardNotices.noBinShown[placeable] then
         return
     end
 
+    local fruitIndex = 0
+    for index, entry in ipairs(FruitOrchard.fruitList) do
+        if entry == fruit then
+            fruitIndex = index
+        end
+    end
+
     OrchardNotices.noBinShown[placeable] = true
-    OrchardNotices.send(placeable, OrchardNotices.TYPE_NO_BIN, 0)
+    OrchardNotices.send(placeable, OrchardNotices.TYPE_NO_BIN, fruitIndex)
+end
+
+function OrchardNotices.getFruitTitle(fruitIndex)
+    local fruit = FruitOrchard.fruitList[fruitIndex]
+    local fillTypeIndex = fruit ~= nil and OrchardHarvest.getFillTypeIndex(fruit) or nil
+    local fillType = fillTypeIndex ~= nil and g_fillTypeManager:getFillTypeByIndex(fillTypeIndex) or nil
+
+    return fillType ~= nil and fillType.title or nil
+end
+
+function OrchardNotices.getNoBinText(placeable, title)
+    local name = placeable:getName()
+    if title == nil then
+        return string.format(g_i18n:getText("fruitOrchard_notice_noBin"), name)
+    end
+
+    local collector = OrchardCollectors.getCollector(placeable)
+    if collector == nil then
+        return string.format(g_i18n:getText("fruitOrchard_notice_noBinTree"), name, title)
+    end
+
+    return string.format(g_i18n:getText("fruitOrchard_notice_noBinAt"), name, title, collector:getName())
 end
 
 function OrchardNotices.send(placeable, noticeType, value)
@@ -61,8 +91,10 @@ function OrchardNotices.show(placeable, noticeType, value)
         local text = string.format(g_i18n:getText("fruitOrchard_notice_care"), placeable:getName(), value)
         g_currentMission:addIngameNotification(FSBaseMission.INGAME_NOTIFICATION_INFO, text)
     elseif noticeType == OrchardNotices.TYPE_NO_BIN then
-        local text = string.format(g_i18n:getText("fruitOrchard_notice_noBin"), placeable:getName())
+        local text = OrchardNotices.getNoBinText(placeable, OrchardNotices.getFruitTitle(value))
         g_currentMission:addIngameNotification(FSBaseMission.INGAME_NOTIFICATION_CRITICAL, text)
+    elseif noticeType == OrchardNotices.TYPE_COLLECTOR then
+        OrchardCollectors.showPlacedNotice(placeable)
     end
 end
 

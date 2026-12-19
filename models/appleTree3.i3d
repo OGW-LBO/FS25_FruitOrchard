@@ -10,17 +10,17 @@
     <File fileId="6" filename="$data/maps/trees/boxelder/boxelderTrunk_height.png"/>
     <File fileId="2" filename="$data/maps/trees/boxelder/boxelderTrunk_normal.png"/>
     <File fileId="3" filename="$data/maps/trees/boxelder/boxelderTrunk_specular.png"/>
-    <File fileId="10" filename="$data/shaders/placeableShader.xml"/>
+    <File fileId="7" filename="$data/shaders/placeableShader.xml"/>
     <File fileId="4" filename="$data/shaders/treeTrunkShader.xml"/>
     <File fileId="14" filename="../textures/appleBlossom_diffuse.png"/>
     <File fileId="17" filename="../textures/appleFruit_diffuse.png"/>
     <File fileId="18" filename="../textures/appleFruit_specular.png"/>
+    <File fileId="13" filename="../textures/appleLeavesAutumn_diffuse.png"/>
+    <File fileId="10" filename="../textures/appleLeaves_diffuse.png"/>
     <File fileId="15" filename="../textures/orchardFruitYoung_diffuse.png"/>
     <File fileId="16" filename="../textures/orchardFruitYoung_specular.png"/>
-    <File fileId="13" filename="../textures/orchardLeavesAutumn_diffuse.png"/>
-    <File fileId="7" filename="../textures/orchardLeaves_diffuse.png"/>
-    <File fileId="8" filename="../textures/orchardLeaves_normal.png"/>
-    <File fileId="9" filename="../textures/orchardLeaves_specular.png"/>
+    <File fileId="11" filename="../textures/orchardLeaves_normal.png"/>
+    <File fileId="12" filename="../textures/orchardLeaves_specular.png"/>
   </Files>
 
 
@@ -31,54 +31,65 @@
       <Glossmap fileId="3"/>
       <Custommap name="mParallaxMap" fileId="6"/>
     </Material>
-    <Material name="blossoms_mat" materialId="8" customShaderId="10" customShaderVariation="wind_vertexOffset_hideUVShift_uvBasedSections">
+    <Material name="barkWind_mat" materialId="6" customShaderId="7" customShaderVariation="wind">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+      <CustomParameter name="windFrequency" value="1.2"/>
+    </Material>
+    <Material name="blossoms_mat" materialId="9" customShaderId="7" customShaderVariation="wind">
       <Texture fileId="14"/>
-      <Normalmap fileId="8"/>
-      <Glossmap fileId="9"/>
+      <Normalmap fileId="11"/>
+      <Glossmap fileId="12"/>
+      <CustomParameter name="windFrequency" value="1.2"/>
     </Material>
-    <Material name="fruit_mat" materialId="10" customShaderId="10">
+    <Material name="fruit_mat" materialId="11" customShaderId="7" customShaderVariation="wind">
       <Texture fileId="17"/>
-      <Normalmap fileId="8"/>
+      <Normalmap fileId="11"/>
       <Glossmap fileId="18"/>
+      <CustomParameter name="windFrequency" value="1.2"/>
     </Material>
-    <Material name="fruitYoung_mat" materialId="9" customShaderId="10">
+    <Material name="fruitYoung_mat" materialId="10" customShaderId="7" customShaderVariation="wind">
       <Texture fileId="15"/>
-      <Normalmap fileId="8"/>
+      <Normalmap fileId="11"/>
       <Glossmap fileId="16"/>
+      <CustomParameter name="windFrequency" value="1.2"/>
     </Material>
-    <Material name="leaves_mat" materialId="6" customShaderId="10" customShaderVariation="wind_vertexOffset_hideUVShift_uvBasedSections">
-      <Texture fileId="7"/>
-      <Normalmap fileId="8"/>
-      <Glossmap fileId="9"/>
+    <Material name="leaves_mat" materialId="7" customShaderId="7" customShaderVariation="wind">
+      <Texture fileId="10"/>
+      <Normalmap fileId="11"/>
+      <Glossmap fileId="12"/>
+      <CustomParameter name="windFrequency" value="1.2"/>
     </Material>
-    <Material name="leavesAutumn_mat" materialId="7" customShaderId="10" customShaderVariation="wind_vertexOffset_hideUVShift_uvBasedSections">
+    <Material name="leavesAutumn_mat" materialId="8" customShaderId="7" customShaderVariation="wind">
       <Texture fileId="13"/>
-      <Normalmap fileId="8"/>
-      <Glossmap fileId="9"/>
+      <Normalmap fileId="11"/>
+      <Glossmap fileId="12"/>
+      <CustomParameter name="windFrequency" value="1.2"/>
     </Material>
   </Materials>
-
-
-  <PerInstanceMaterialParameters>
-  </PerInstanceMaterialParameters>
 
 
   <Shapes externalShapesFile="appleTree3.i3d.shapes">
   </Shapes>
 
   <Scene>
-    <TransformGroup name="appleTree3" clipDistance="400" nodeId="19">
-      <Shape name="trunk" shapeId="1" static="true" collisionFilterMask="0xfffffbff" nodeId="20" castsShadows="true" receiveShadows="true" materialIds="5"/>
-      <Shape name="branches" shapeId="2" nodeId="21" castsShadows="true" receiveShadows="true" materialIds="5"/>
-      <TransformGroup name="leaves" nodeId="22">
-        <Shape name="leavesGreen" shapeId="3" nodeId="23" castsShadows="true" receiveShadows="true" materialIds="6"/>
-        <Shape name="leavesAutumn" shapeId="3" nodeId="24" castsShadows="true" receiveShadows="true" materialIds="7"/>
-        <Shape name="leavesGreenSparse" shapeId="4" nodeId="25" castsShadows="true" receiveShadows="true" materialIds="6"/>
-        <Shape name="leavesAutumnSparse" shapeId="4" nodeId="26" castsShadows="true" receiveShadows="true" materialIds="7"/>
+    <TransformGroup name="appleTree3" clipDistance="400" nodeId="22">
+      <Shape name="trunk" shapeId="1" static="true" collisionFilterMask="0xfffffbff" nodeId="23" castsShadows="true" receiveShadows="true" materialIds="5"/>
+      <TransformGroup name="branchesLod" lodDistance="0 70" lodBlending="false" nodeId="24">
+        <Shape name="branches" shapeId="2" nodeId="25" castsShadows="true" receiveShadows="true" materialIds="6"/>
+        <Shape name="fillTwigs" shapeId="3" nodeId="26" castsShadows="true" receiveShadows="true" materialIds="6"/>
+        <Shape name="branchesFar" shapeId="4" nodeId="27" castsShadows="true" receiveShadows="true" materialIds="6"/>
       </TransformGroup>
-      <Shape name="blossoms" shapeId="5" nodeId="27" castsShadows="true" receiveShadows="true" materialIds="8"/>
-      <Shape name="fruitsYoung" shapeId="6" clipDistance="150" nodeId="28" castsShadows="false" receiveShadows="true" materialIds="9"/>
-      <Shape name="fruitsRipe" shapeId="7" clipDistance="150" nodeId="29" castsShadows="false" receiveShadows="true" materialIds="10"/>
+      <TransformGroup name="leaves" nodeId="28">
+        <Shape name="leavesGreen" shapeId="5" nodeId="29" castsShadows="true" receiveShadows="true" materialIds="7"/>
+        <Shape name="leavesAutumn" shapeId="5" nodeId="30" castsShadows="true" receiveShadows="true" materialIds="8"/>
+        <Shape name="leavesGreenSparse" shapeId="6" nodeId="31" castsShadows="true" receiveShadows="true" materialIds="7"/>
+        <Shape name="leavesAutumnSparse" shapeId="6" nodeId="32" castsShadows="true" receiveShadows="true" materialIds="8"/>
+      </TransformGroup>
+      <Shape name="blossoms" shapeId="7" nodeId="33" castsShadows="true" receiveShadows="true" materialIds="9"/>
+      <Shape name="fruitsYoung" shapeId="8" clipDistance="45" nodeId="34" castsShadows="false" receiveShadows="true" materialIds="10"/>
+      <Shape name="fruitsRipe" shapeId="9" clipDistance="45" nodeId="35" castsShadows="false" receiveShadows="true" materialIds="11"/>
     </TransformGroup>
   </Scene>
 

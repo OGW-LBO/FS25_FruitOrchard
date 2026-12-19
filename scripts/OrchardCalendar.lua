@@ -4,7 +4,8 @@ OrchardCalendar.NUM_PERIODS = 12
 OrchardCalendar.FIRST_YIELD_AGE = 0
 OrchardCalendar.FULL_YIELD_AGE = 12
 OrchardCalendar.YIELD_BY_YEAR = { 0.3, 0.7 }
-OrchardCalendar.MIN_SCALE = 0.7
+OrchardCalendar.FULL_SIZE_AGE = 36
+OrchardCalendar.MIN_SCALE = 0.6
 
 OrchardCalendar.LEAVES_NONE = 0
 OrchardCalendar.LEAVES_GREEN_SPARSE = 1
@@ -49,6 +50,10 @@ function OrchardCalendar.getCurrentPeriod()
         return FruitOrchard.previewPeriod
     end
 
+    if OrchardTestHarvest.period ~= nil then
+        return OrchardTestHarvest.period
+    end
+
     local environment = g_currentMission ~= nil and g_currentMission.environment or nil
     if environment == nil or environment.currentPeriod == nil then
         return nil
@@ -67,7 +72,7 @@ function OrchardCalendar.getYieldFactor(age)
 end
 
 function OrchardCalendar.getScale(age)
-    local growth = math.min(age / OrchardCalendar.FULL_YIELD_AGE, 1)
+    local growth = math.min(age / OrchardCalendar.FULL_SIZE_AGE, 1)
     return OrchardCalendar.MIN_SCALE + (1 - OrchardCalendar.MIN_SCALE) * growth
 end
 

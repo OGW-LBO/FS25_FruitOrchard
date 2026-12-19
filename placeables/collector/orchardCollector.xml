@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<placeable type="orchardCollector">
+    <storeData>
+        <name>$l10n_fruitOrchard_store_collector</name>
+        <functions>
+            <function>$l10n_fruitOrchard_function_collector</function>
+        </functions>
+        <image>textures/store_collector.png</image>
+        <price>1500</price>
+        <dailyUpkeep>3</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>decoration</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>cultivation</tab>
+        </brush>
+    </storeData>
+
+    <base>
+        <filename>placeables/collector/orchardCollector.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas>
+            <testArea startNode="testAreaStart01" endNode="testAreaEnd01" />
+            <testArea startNode="roofTestAreaStart01" endNode="roofTestAreaEnd01" />
+        </testAreas>
+        <sounds>
+            <place template="smallImp" />
+        </sounds>
+    </placement>
+
+    <clearAreas>
+        <clearArea startNode="clearAreaStart01" widthNode="clearAreaWidth01" heightNode="clearAreaHeight01" />
+        <clearArea startNode="roofClearAreaStart01" widthNode="roofClearAreaWidth01" heightNode="roofClearAreaHeight01" />
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="5" maxSlope="45" maxEdgeAngle="30">
+        <levelAreas>
+            <levelArea startNode="levelAreaStart01" widthNode="levelAreaWidth01" heightNode="levelAreaHeight01" />
+            <levelArea startNode="roofLevelAreaStart01" widthNode="roofLevelAreaWidth01" heightNode="roofLevelAreaHeight01" />
+        </levelAreas>
+    </leveling>
+
+    <indoorAreas>
+        <indoorArea startNode="indoorAreaStart01" widthNode="indoorAreaWidth01" heightNode="indoorAreaHeight01" />
+    </indoorAreas>
+
+    <ai>
+        <updateAreas>
+            <updateArea startNode="testAreaStart01" endNode="testAreaEnd01" />
+            <updateArea startNode="roofTestAreaStart01" endNode="roofTestAreaEnd01" />
+        </updateAreas>
+    </ai>
+
+    <hotspots>
+        <hotspot type="UNLOADING" teleportNode="teleportNode" />
+    </hotspots>
+
+    <orchardCollector collectNode="collectCenter" collectRadius="5" roofNode="roof">
+        <orchardCollectorRoofConfigurations title="$l10n_fruitOrchard_configuration_roof">
+            <orchardCollectorRoofConfiguration name="$l10n_fruitOrchard_configuration_roofNone" isDefault="true" saveId="NONE" />
+            <orchardCollectorRoofConfiguration name="$l10n_fruitOrchard_configuration_roofOn" roof="true" price="2500" dailyUpkeep="2" saveId="ROOF" />
+        </orchardCollectorRoofConfigurations>
+    </orchardCollector>
+
+    <i3dMappings>
+        <i3dMapping id="clearAreaStart01" node="0>0|0" />
+        <i3dMapping id="clearAreaWidth01" node="0>0|0|0" />
+        <i3dMapping id="clearAreaHeight01" node="0>0|0|1" />
+        <i3dMapping id="levelAreaStart01" node="0>1|0" />
+        <i3dMapping id="levelAreaWidth01" node="0>1|0|0" />
+        <i3dMapping id="levelAreaHeight01" node="0>1|0|1" />
+        <i3dMapping id="testAreaStart01" node="0>2|0" />
+        <i3dMapping id="testAreaEnd01" node="0>2|0|0" />
+        <i3dMapping id="collectCenter" node="0>3" />
+        <i3dMapping id="roof" node="0>7" />
+        <i3dMapping id="roofClearAreaStart01" node="0>7|3|0" />
+        <i3dMapping id="roofClearAreaWidth01" node="0>7|3|0|0" />
+        <i3dMapping id="roofClearAreaHeight01" node="0>7|3|0|1" />
+        <i3dMapping id="roofLevelAreaStart01" node="0>7|4|0" />
+        <i3dMapping id="roofLevelAreaWidth01" node="0>7|4|0|0" />
+        <i3dMapping id="roofLevelAreaHeight01" node="0>7|4|0|1" />
+        <i3dMapping id="roofTestAreaStart01" node="0>7|5|0" />
+        <i3dMapping id="roofTestAreaEnd01" node="0>7|5|0|0" />
+        <i3dMapping id="indoorAreaStart01" node="0>7|6|0" />
+        <i3dMapping id="indoorAreaWidth01" node="0>7|6|0|0" />
+        <i3dMapping id="indoorAreaHeight01" node="0>7|6|0|1" />
+        <i3dMapping id="teleportNode" node="0>8" />
+    </i3dMappings>
+</placeable>

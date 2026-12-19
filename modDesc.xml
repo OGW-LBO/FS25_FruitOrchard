@@ -8,42 +8,114 @@
         <fr>Verger</fr>
     </title>
     <description>
-        <de><![CDATA[Obstbäume für den eigenen Hof: Apfel, Kirsche, Pflaume und Birne als Einzelbaum, als Reihe mit 10 Bäumen oder als gemischte Streuobstwiese mit 12 Bäumen. Zu finden im Bauen-Menü unter Produktion, Anbau.
+        <de><![CDATA[Obstbäume für den eigenen Hof: Apfel, Kirsche, Pflaume und Birne als Einzelbaum, als Reihe mit 10 Bäumen oder als Streuobstwiese mit 6, 12 oder 24 Bäumen, gemischt oder nur mit einer Obstsorte. Das Obst wächst sichtbar am Baum und wird in Großkisten geerntet.
 
-- Die Bäume wachsen über die Jahre und folgen den Jahreszeiten mit Blüte, jungen Früchten, reifem Obst und Laubfärbung. Voller Ertrag ab dem dritten Standjahr.
-- Düngen mit Spritze, Düngerstreuer, Güllefass oder Miststreuer hält die Bäume gepflegt und den Ertrag hoch.
-- Ernte: Obst-Großkisten aus dem Shop (Paletten) in bis zu 5 m Abstand zum Stamm füllen sich zur Erntezeit von selbst. Die Erntehelfer bekommen Lohn je Liter.
-- Verkauf an jeder Verkaufsstelle der Karte, die Obst annimmt, oder an der Obst-Annahme aus dem Shop. Die leere Kiste bleibt stehen und lässt sich wiederverwenden.
-- Zu Fuß am Baum zeigt eine Infobox Anlage, Standjahr, Pflege und Stand. Einzelne Bäume lassen sich fällen.
-- Hinweise oben rechts, wenn eine Anlage Dünger braucht oder für reifes Obst keine freie Kiste steht.
-- Der Boden unter den Bäumen bleibt frei nutzbar: Gras mähen, düngen und weiter bewirtschaften wie bisher.
-- Einstellung Obstertrag (Gering, Normal, Hoch) im Menü unter Einstellungen. Eine Hilfeseite steht im Hilfe-Menü.
+So funktioniert es:
 
-Mod für den Landwirtschafts-Simulator 25. Läuft im Einzelspieler, im Multiplayer und auf dem Dedicated Server. Server und alle Spieler brauchen dieselbe Version.]]></de>
-        <en><![CDATA[Fruit trees for your farm: apple, cherry, plum and pear as a single tree, as a row of 10 trees or as a mixed meadow orchard with 12 trees. Found in the construction menu under Production, Cultivation.
+1. Bäume pflanzen
+Im Bauen-Menü unter Produktion, Anbau. Bei der Streuobstwiese wählst du beim Kauf die Sorte: gemischt oder nur Apfel, Kirsche, Pflaume oder Birne. Der Boden wird nicht eingeebnet, unter den Bäumen kannst du weiter mähen und düngen.
 
-- The trees grow over the years and follow the seasons with blossom, young fruit, ripe fruit and autumn leaves. Full yield from the third year on.
-- Fertilizing with a sprayer, fertilizer spreader, slurry tanker or manure spreader keeps the trees in good care and the yield high.
-- Harvest: fruit bins from the shop (pallets) within 5 m of the trunk fill up by themselves at harvest time. The pickers are paid per liter.
-- Sell at any selling point of the map that takes fruit, or at the fruit selling point from the shop. The empty bin stays and can be used again.
-- On foot at a tree, an info box shows the orchard, year, care and status. Single trees can be felled.
+2. Wachsen lassen
+Junge Bäume starten klein und wachsen über drei Standjahre zu voller Größe. Der Ertrag wächst mit: etwa ein Drittel im ersten Jahr, gut zwei Drittel im zweiten, ab dem dritten Jahr voller Ertrag. Die Bäume folgen den Jahreszeiten mit Blüte, jungen Früchten, reifem Obst, Herbstlaub und kahlen Ästen im Winter.
+
+3. Pflegen
+Von März bis September sinkt die Pflege jeden Monat. Mineraldünger, Flüssigdünger, Gülle, Mist oder Gärreste mit dem passenden Gerät über die Bäume ausbringen, dann steht die Pflege wieder auf voll. Kalk wirkt nicht. Ungepflegt trägt ein Baum nur die Hälfte. Ein Bienenstock aus dem Spiel in der Nähe bringt bis zu 10 % mehr Ertrag.
+
+4. Großkisten kaufen
+Die Obst-Großkiste gibt es im Shop unter Paletten. Sie fasst 1000 Liter und nimmt immer nur eine Sorte auf. Du kaufst sie einmal und benutzt sie immer wieder.
+
+5. Kisten aufstellen
+Stell die leeren Kisten in höchstens 5 m Abstand neben die Bäume. Zur Erntezeit pflücken die Erntehelfer von selbst und füllen die nächste Kiste zuerst. Sie bekommen dafür Lohn je Liter. Erntezeit: Kirschen im Juni und Juli, Pflaumen und Birnen im August und September, Äpfel im September und Oktober. Was am Ende der Erntezeit noch am Baum hängt, verdirbt.
+
+6. Oder die Obst-Sammelstelle nutzen
+Statt Kisten an jeden Baum zu stellen, setzt du eine Obst-Sammelstelle aus dem Bauen-Menü. Sie nimmt das Obst aller eigenen Anlagen auf, deren Rand höchstens 75 m entfernt ist. Die Kisten stellst du auf ihr Podest, dort werden sie je Sorte gefüllt. Kisten direkt am Baum werden zuerst gefüllt. Wahlweise mit hohem, offenem Satteldach: darunter bleibt es trocken, und Telelader oder Frontlader kommen bequem an die Kisten. Nach dem Setzen zeigt eine Meldung, welche Anlagen verbunden sind und wie weit die übrigen entfernt sind. Mehrere Sammelstellen sind möglich, jede Anlage bleibt bei der zuerst gesetzten in Reichweite.
+
+7. Verkaufen
+Volle Kisten zu einer Verkaufsstelle der Karte bringen, die Obst annimmt, und dort abstellen wie eine Palette. Hat die Karte keine, gibt es im Shop die Obst-Annahme. Bezahlt wird nur das Obst, die leere Kiste bleibt stehen.
+
+8. Kiste zurückbringen
+Die leere Kiste wieder neben die Bäume oder auf die Sammelstelle stellen. Ab dann geht es von vorn los.
+
+Außerdem:
+- Zu Fuß am Baum zeigt eine Infobox Anlage, Standjahr, Pflege und Stand. Mit der angezeigten Taste lässt sich ein einzelner Baum fällen. Eine ganze Anlage verkaufst du im Bauen-Menü.
+- Hinweise oben rechts, wenn eine Anlage Dünger braucht oder für reifes Obst keine freie Kiste bereitsteht.
+- Sammelstelle und Streuobstwiesen stehen auf der Karte im ESC-Menü und lassen sich dort mit Besuchen direkt anspringen.
+- Einstellung Obstertrag (Gering, Normal, Hoch) unter Einstellungen, im Mehrspieler nur durch den Admin.
+- Alles noch einmal im Spiel unter ESC, Hilfe, Obstplantage.
+
+Mod für den Landwirtschafts-Simulator 25. Läuft auf jeder Karte, im Einzelspieler, im Mehrspieler und auf dem Dedicated Server. Server und alle Spieler brauchen dieselbe Version.]]></de>
+        <en><![CDATA[Fruit trees for your farm: apple, cherry, plum and pear as a single tree, as a row of 10 trees or as a meadow orchard with 6, 12 or 24 trees, mixed or with a single fruit. The fruit grows visibly on the tree and is harvested into bins.
+
+How it works:
+
+1. Plant trees
+In the construction menu under Production, Cultivation. For the meadow orchard you choose the fruit when buying: mixed or only apple, cherry, plum or pear. The ground is not leveled, you can keep mowing and fertilizing under the trees.
+
+2. Let them grow
+Young trees start small and grow to full size over three years. The yield grows with them: about a third in the first year, two thirds in the second, full yield from the third year on. The trees follow the seasons with blossom, young fruit, ripe fruit, autumn leaves and bare branches in winter.
+
+3. Take care
+From March to September the care level drops every month. Spread mineral fertilizer, liquid fertilizer, slurry, manure or digestate over the trees with the matching machine and the care is full again. Lime has no effect. Without care a tree bears only half. A beehive from the game nearby adds up to 10 % yield.
+
+4. Buy bins
+The fruit bin is in the shop under Pallets. It holds 1000 liters and always takes only one fruit. You buy it once and use it again and again.
+
+5. Place the bins
+Put the empty bins within 5 m of the trees. At harvest time the pickers work by themselves and fill the nearest bin first. They are paid per liter. Harvest time: cherries in June and July, plums and pears in August and September, apples in September and October. Fruit still on the tree at the end of the harvest time spoils.
+
+6. Or use the fruit collection point
+Instead of placing bins at every tree, set up a fruit collection point from the construction menu. It takes the fruit of all own orchards whose edge is up to 75 m away. Put the bins on its platform, they are filled by fruit there. Bins right at a tree are filled first. Optionally with a high, open gable roof: it stays dry underneath and telehandlers or front loaders reach the bins easily. After placing, a notice shows which orchards are linked and how far away the others are. Several collection points are possible, each orchard stays with the first one placed in range.
+
+7. Sell
+Bring full bins to a selling point of the map that takes fruit and drop them like a pallet. If the map has none, the fruit selling point is in the shop. Only the fruit is paid, the empty bin stays.
+
+8. Bring the bin back
+Put the empty bin next to the trees or on the collection point again, and it starts over.
+
+Also:
+- On foot at a tree, an info box shows the orchard, year, care and status. Single trees can be felled with the shown key. A whole orchard is sold in the construction menu.
 - Notices in the top right when an orchard needs fertilizer or no free bin is there for ripe fruit.
-- The ground under the trees stays usable: mow grass, fertilize and keep working it as before.
-- Fruit yield setting (Low, Normal, High) in the settings menu. A help page is in the help menu.
+- Collection points and meadow orchards are on the map in the ESC menu and can be reached directly with Visit.
+- Fruit yield setting (Low, Normal, High) in the settings, in multiplayer for the admin only.
+- Everything again in game under ESC, Help, Fruit orchard.
 
-Mod for Farming Simulator 25. Works in single player, multiplayer and on dedicated servers. The server and all players need the same version.]]></en>
-        <fr><![CDATA[Des arbres fruitiers pour votre ferme : pommier, cerisier, prunier et poirier, en arbre seul, en rangée de 10 arbres ou en verger haute tige mélangé de 12 arbres. Disponible dans le menu de construction sous Production, Culture.
+Mod for Farming Simulator 25. Works on any map, in single player, multiplayer and on dedicated servers. The server and all players need the same version.]]></en>
+        <fr><![CDATA[Des arbres fruitiers pour votre ferme : pommier, cerisier, prunier et poirier, en arbre seul, en rangée de 10 arbres ou en verger haute tige de 6, 12 ou 24 arbres, mélangé ou d'une seule espèce. Les fruits poussent visiblement sur l'arbre et sont récoltés dans des palox.
 
-- Les arbres grandissent au fil des années et suivent les saisons : floraison, jeunes fruits, fruits mûrs et feuillage d'automne. Rendement complet à partir de la troisième année.
-- Fertiliser avec un pulvérisateur, un épandeur d'engrais, une tonne à lisier ou un épandeur à fumier garde les arbres en bon état et le rendement élevé.
-- Récolte : les palox de la boutique (palettes) placés à moins de 5 m du tronc se remplissent seuls à la récolte. Les cueilleurs sont payés au litre.
-- Vente à tout point de vente de la carte qui accepte les fruits, ou au point de vente de fruits de la boutique. Le palox vide reste sur place et peut resservir.
-- À pied près d'un arbre, une fenêtre d'info montre le verger, l'année, l'entretien et l'état. Chaque arbre peut être abattu.
+Comment ça marche :
+
+1. Planter
+Dans le menu de construction sous Production, Culture. Pour le verger haute tige, l'espèce se choisit à l'achat : mélangé ou seulement pommier, cerisier, prunier ou poirier. Le sol n'est pas nivelé, vous pouvez continuer à faucher et fertiliser sous les arbres.
+
+2. Laisser pousser
+Les jeunes arbres commencent petits et atteignent leur taille adulte en trois ans. Le rendement suit : environ un tiers la première année, deux tiers la deuxième, rendement complet dès la troisième. Les arbres suivent les saisons : floraison, jeunes fruits, fruits mûrs, feuillage d'automne et branches nues en hiver.
+
+3. Entretenir
+De mars à septembre, l'entretien baisse chaque mois. Épandre de l'engrais minéral, de l'engrais liquide, du lisier, du fumier ou du digestat sur les arbres avec la machine adaptée remet l'entretien au maximum. La chaux n'a pas d'effet. Sans entretien, un arbre ne porte que la moitié. Une ruche du jeu à proximité apporte jusqu'à 10 % de rendement en plus.
+
+4. Acheter des palox
+Le palox à fruits se trouve dans la boutique sous Palettes. Il contient 1000 litres et ne prend qu'une seule espèce. Vous l'achetez une fois et le réutilisez sans cesse.
+
+5. Poser les palox
+Posez les palox vides à moins de 5 m des arbres. À la récolte, les cueilleurs travaillent seuls et remplissent d'abord le palox le plus proche. Ils sont payés au litre. Récolte : cerises en juin et juillet, prunes et poires en août et septembre, pommes en septembre et octobre. Les fruits encore sur l'arbre à la fin de la récolte sont perdus.
+
+6. Ou utiliser le point de collecte
+Au lieu de poser des palox à chaque arbre, installez un point de collecte de fruits depuis le menu de construction. Il reçoit les fruits de tous vos vergers dont le bord est à 75 m au plus. Posez les palox sur son plancher, ils y sont remplis par espèce. Les palox posés près d'un arbre sont remplis en premier. En option avec un toit à deux pans haut et ouvert : dessous, tout reste au sec et télescopiques ou chargeurs frontaux accèdent facilement aux palox. Après la pose, un message indique les vergers reliés et la distance des autres. Plusieurs points de collecte sont possibles, chaque verger reste lié au premier posé à portée.
+
+7. Vendre
+Amenez les palox pleins à un point de vente de la carte qui accepte les fruits et déposez-les comme une palette. Si la carte n'en a pas, le point de vente de fruits est dans la boutique. Seuls les fruits sont payés, le palox vide reste sur place.
+
+8. Ramener le palox
+Reposez le palox vide près des arbres ou sur le point de collecte, et tout recommence.
+
+En plus :
+- À pied près d'un arbre, une fenêtre d'info montre le verger, l'année, l'entretien et l'état. Un arbre seul peut être abattu avec la touche affichée. Un verger entier se vend dans le menu de construction.
 - Des messages en haut à droite quand un verger a besoin d'engrais ou qu'aucun palox libre n'attend les fruits mûrs.
-- Le sol sous les arbres reste utilisable : faucher l'herbe, fertiliser et continuer à l'exploiter comme avant.
-- Réglage du rendement des fruits (Faible, Normal, Élevé) dans le menu des paramètres. Une page d'aide se trouve dans le menu d'aide.
+- Les points de collecte et les vergers haute tige figurent sur la carte du menu ÉCHAP et se rejoignent directement avec Visiter.
+- Réglage du rendement des fruits (Faible, Normal, Élevé) dans les paramètres, en multijoueur par l'admin seulement.
+- Tout est aussi expliqué en jeu sous ÉCHAP, Aide, Verger.
 
-Mod pour Farming Simulator 25. Fonctionne en solo, en multijoueur et sur serveur dédié. Le serveur et tous les joueurs ont besoin de la même version.]]></fr>
+Mod pour Farming Simulator 25. Fonctionne sur toutes les cartes, en solo, en multijoueur et sur serveur dédié. Le serveur et tous les joueurs ont besoin de la même version.]]></fr>
     </description>
     <iconFilename>icon_FruitOrchard.dds</iconFilename>
     <multiplayer supported="true"/>
@@ -53,10 +125,16 @@ Mod pour Farming Simulator 25. Fonctionne en solo, en multijoueur et sur serveur
         <sourceFile filename="scripts/FruitOrchard.lua"/>
         <sourceFile filename="scripts/OrchardFillTypes.lua"/>
         <sourceFile filename="scripts/OrchardCare.lua"/>
+        <sourceFile filename="scripts/OrchardBees.lua"/>
         <sourceFile filename="scripts/OrchardWages.lua"/>
         <sourceFile filename="scripts/OrchardHarvest.lua"/>
         <sourceFile filename="scripts/OrchardNotices.lua"/>
+        <sourceFile filename="scripts/OrchardCollectors.lua"/>
+        <sourceFile filename="scripts/OrchardTestHarvest.lua"/>
+        <sourceFile filename="scripts/OrchardAging.lua"/>
         <sourceFile filename="scripts/OrchardTreeState.lua"/>
+        <sourceFile filename="scripts/placeables/OrchardMeadowConfig.lua"/>
+        <sourceFile filename="scripts/placeables/OrchardHotspot.lua"/>
         <sourceFile filename="scripts/events/OrchardFellTreeEvent.lua"/>
         <sourceFile filename="scripts/OrchardFelling.lua"/>
         <sourceFile filename="scripts/OrchardInfo.lua"/>
@@ -65,15 +143,21 @@ Mod pour Farming Simulator 25. Fonctionne en solo, en multijoueur et sur serveur
         <sourceFile filename="scripts/settings/OrchardSettingsRows.lua"/>
         <sourceFile filename="scripts/events/OrchardSettingsEvent.lua"/>
         <sourceFile filename="scripts/events/OrchardNoticeEvent.lua"/>
+        <sourceFile filename="scripts/events/OrchardTestHarvestEvent.lua"/>
+        <sourceFile filename="scripts/events/OrchardAgeEvent.lua"/>
     </extraSourceFiles>
 
     <placeableSpecializations>
         <specialization name="fruitOrchard" className="PlaceableFruitOrchard" filename="scripts/placeables/PlaceableFruitOrchard.lua"/>
+        <specialization name="orchardCollector" className="PlaceableOrchardCollector" filename="scripts/placeables/PlaceableOrchardCollector.lua"/>
     </placeableSpecializations>
 
     <placeableTypes>
         <type name="fruitOrchard" parent="simplePlaceable" filename="$dataS/scripts/placeables/Placeable.lua">
             <specialization name="fruitOrchard"/>
+        </type>
+        <type name="orchardCollector" parent="simplePlaceable" filename="$dataS/scripts/placeables/Placeable.lua">
+            <specialization name="orchardCollector"/>
         </type>
     </placeableTypes>
 
@@ -86,9 +170,12 @@ Mod pour Farming Simulator 25. Fonctionne en solo, en multijoueur et sur serveur
         <storeItem xmlFilename="placeables/row/plumRow.xml"/>
         <storeItem xmlFilename="placeables/single/pearSingle.xml"/>
         <storeItem xmlFilename="placeables/row/pearRow.xml"/>
+        <storeItem xmlFilename="placeables/meadow/orchardMeadowSmall.xml"/>
         <storeItem xmlFilename="placeables/meadow/orchardMeadow.xml"/>
+        <storeItem xmlFilename="placeables/meadow/orchardMeadowLarge.xml"/>
         <storeItem xmlFilename="xml/bins/orchardBin.xml"/>
         <storeItem xmlFilename="xml/sellingPoint/orchardSellingPoint.xml"/>
+        <storeItem xmlFilename="placeables/collector/orchardCollector.xml"/>
     </storeItems>
 
     <helpLines>
@@ -115,6 +202,10 @@ Mod pour Farming Simulator 25. Fonctionne en solo, en multijoueur et sur serveur
                 <paragraph>
                     <title text="$l10n_fruitOrchard_help_harvest3Title"/>
                     <text text="$l10n_fruitOrchard_help_harvest3Text"/>
+                </paragraph>
+                <paragraph>
+                    <title text="$l10n_fruitOrchard_help_harvest4Title"/>
+                    <text text="$l10n_fruitOrchard_help_harvest4Text"/>
                 </paragraph>
             </page>
             <page id="fruitOrchard_selling" title="$l10n_fruitOrchard_help_selling" iconSliceId="basicEconomy_makingMoney">
@@ -183,9 +274,29 @@ Mod pour Farming Simulator 25. Fonctionne en solo, en multijoueur et sur serveur
             <fr>Rangée de poiriers (10 arbres)</fr>
         </text>
         <text name="fruitOrchard_store_meadow">
-            <de>Streuobstwiese (12 Bäume)</de>
-            <en>Meadow orchard (12 trees)</en>
-            <fr>Verger haute tige (12 arbres)</fr>
+            <de>Streuobstwiese Mittel (12 Bäume)</de>
+            <en>Meadow orchard medium (12 trees)</en>
+            <fr>Verger haute tige moyen (12 arbres)</fr>
+        </text>
+        <text name="fruitOrchard_store_meadowSmall">
+            <de>Streuobstwiese Klein (6 Bäume)</de>
+            <en>Meadow orchard small (6 trees)</en>
+            <fr>Verger haute tige petit (6 arbres)</fr>
+        </text>
+        <text name="fruitOrchard_store_meadowLarge">
+            <de>Streuobstwiese Groß (24 Bäume)</de>
+            <en>Meadow orchard large (24 trees)</en>
+            <fr>Verger haute tige grand (24 arbres)</fr>
+        </text>
+        <text name="fruitOrchard_configuration_fruit">
+            <de>Obstsorte</de>
+            <en>Fruit</en>
+            <fr>Espèce fruitière</fr>
+        </text>
+        <text name="fruitOrchard_configuration_mixed">
+            <de>Gemischt</de>
+            <en>Mixed</en>
+            <fr>Mélangé</fr>
         </text>
         <text name="fruitOrchard_action_fellTree">
             <de>%s fällen</de>
@@ -227,6 +338,11 @@ Mod pour Farming Simulator 25. Fonctionne en solo, en multijoueur et sur serveur
             <en>Status</en>
             <fr>État</fr>
         </text>
+        <text name="fruitOrchard_info_bees">
+            <de>Bestäubung durch Bienen</de>
+            <en>Bee pollination</en>
+            <fr>Pollinisation par les abeilles</fr>
+        </text>
         <text name="fruitOrchard_info_ripe">
             <de>Reif, %d l am Baum</de>
             <en>Ripe, %d l on the tree</en>
@@ -256,6 +372,116 @@ Mod pour Farming Simulator 25. Fonctionne en solo, en multijoueur et sur serveur
             <de>Wachstum</de>
             <en>Growing</en>
             <fr>Croissance</fr>
+        </text>
+        <text name="fruitOrchard_configuration_roof">
+            <de>Überdachung</de>
+            <en>Roof</en>
+            <fr>Toiture</fr>
+        </text>
+        <text name="fruitOrchard_configuration_roofNone">
+            <de>Ohne Dach</de>
+            <en>Without roof</en>
+            <fr>Sans toit</fr>
+        </text>
+        <text name="fruitOrchard_configuration_roofOn">
+            <de>Mit Dach</de>
+            <en>With roof</en>
+            <fr>Avec toit</fr>
+        </text>
+        <text name="fruitOrchard_info_collectorAt">
+            <de>%s, an der Anlage</de>
+            <en>%s, at the orchard</en>
+            <fr>%s, au verger</fr>
+        </text>
+        <text name="fruitOrchard_info_orchardGroup">
+            <de>%s (%d)</de>
+            <en>%s (%d)</en>
+            <fr>%s (%d)</fr>
+        </text>
+        <text name="fruitOrchard_info_moreOrchards">
+            <de>%d weitere Anlagen</de>
+            <en>%d more orchards</en>
+            <fr>%d autres vergers</fr>
+        </text>
+        <text name="fruitOrchard_store_collector">
+            <de>Obst-Sammelstelle</de>
+            <en>Fruit collection point</en>
+            <fr>Point de collecte de fruits</fr>
+        </text>
+        <text name="fruitOrchard_function_collector">
+            <de>Erntehelfer bringen das Obst aller eigenen Obstanlagen bis 75 m Entfernung hierher. Gekaufte Großkisten auf dem Podest werden je Sorte gefüllt</de>
+            <en>Pickers bring the fruit of all own orchards up to 75 m away here. Bought bins on the platform are filled by fruit</en>
+            <fr>Les cueilleurs apportent ici les fruits de tous vos vergers jusqu'à 75 m. Les palox achetés posés sur le plancher sont remplis par fruit</fr>
+        </text>
+        <text name="fruitOrchard_notice_collectorLinked">
+            <de>%s versorgt: %s</de>
+            <en>%s serves: %s</en>
+            <fr>%s dessert : %s</fr>
+        </text>
+        <text name="fruitOrchard_notice_collectorNone">
+            <de>%s: keine eigene Obstanlage in %d m Reichweite</de>
+            <en>%s: no own orchard within %d m</en>
+            <fr>%s : aucun verger à vous dans un rayon de %d m</fr>
+        </text>
+        <text name="fruitOrchard_notice_collectorUnused">
+            <de>%s bleibt ungenutzt: Die Anlagen in Reichweite liefern schon an %s</de>
+            <en>%s stays unused: the orchards in range already deliver to %s</en>
+            <fr>%s reste inutilisé : les vergers à portée livrent déjà à %s</fr>
+        </text>
+        <text name="fruitOrchard_notice_collectorElsewhere">
+            <de>%s liefert weiter an %s</de>
+            <en>%s keeps delivering to %s</en>
+            <fr>%s continue de livrer à %s</fr>
+        </text>
+        <text name="fruitOrchard_notice_collectorOutside">
+            <de>Ohne Sammelstelle: %s – %d m entfernt</de>
+            <en>Without collection point: %s – %d m away</en>
+            <fr>Sans point de collecte : %s – à %d m</fr>
+        </text>
+        <text name="fruitOrchard_info_collector">
+            <de>Sammelstelle</de>
+            <en>Collection point</en>
+            <fr>Point de collecte</fr>
+        </text>
+        <text name="fruitOrchard_info_collectorNone">
+            <de>keine in Reichweite</de>
+            <en>none in range</en>
+            <fr>aucun à portée</fr>
+        </text>
+        <text name="fruitOrchard_info_collectorValue">
+            <de>%s, %d m</de>
+            <en>%s, %d m</en>
+            <fr>%s, %d m</fr>
+        </text>
+        <text name="fruitOrchard_info_range">
+            <de>Reichweite</de>
+            <en>Range</en>
+            <fr>Portée</fr>
+        </text>
+        <text name="fruitOrchard_info_bins">
+            <de>Kisten auf dem Platz</de>
+            <en>Bins on the deck</en>
+            <fr>Palox sur la plateforme</fr>
+        </text>
+        <text name="fruitOrchard_info_orchards">
+            <de>Obstanlagen</de>
+            <en>Orchards</en>
+            <fr>Vergers</fr>
+        </text>
+        <text name="fruitOrchard_info_orchardValue">
+            <de>%d Bäume, %d l am Baum</de>
+            <en>%d trees, %d l on the trees</en>
+            <fr>%d arbres, %d l sur les arbres</fr>
+        </text>
+        <text name="fruitOrchard_help_harvest4Title">
+            <de>Obst-Sammelstelle</de>
+            <en>Fruit collection point</en>
+            <fr>Point de collecte de fruits</fr>
+        </text>
+        <text name="fruitOrchard_help_harvest4Text">
+            <de>Die Obst-Sammelstelle aus dem Bauen-Menü nimmt das Obst aller eigenen Anlagen auf, deren Rand höchstens 75 m entfernt ist. Gekaufte Großkisten auf ihrem Podest werden je Sorte gefüllt, eine Kiste nimmt nur eine Sorte. Volle Kisten abholen und verkaufen, leere zurückbringen. Steht keine freie Kiste bereit, bleibt das Obst am Baum und eine Meldung erscheint. Kisten direkt am Baum werden zuerst gefüllt. Mehrere Sammelstellen sind möglich. Jede Anlage bleibt bei der zuerst gesetzten Sammelstelle in Reichweite, eine neue bekommt nur Anlagen ohne Sammelstelle. Obst und Kisten anderer Höfe bleiben getrennt. Im Shop wahlweise mit einem hohen, offenen Satteldach. Darunter bleibt es bei Regen und Schnee trocken, Telelader und Frontlader kommen bequem an die Kisten. Nach dem Setzen zeigt eine Meldung, welche Anlagen verbunden sind und wie weit die übrigen entfernt sind.</de>
+            <en>The fruit collection point from the construction menu takes the fruit of all own orchards whose edge is no more than 75 m away. Bought bins on its platform are filled by fruit, each bin takes one fruit only. Pick up full bins and sell them, bring empty ones back. Without a free bin the fruit stays on the tree and a notice appears. Bins right at the tree are filled first. Several collection points are possible. Each orchard stays with the first placed collection point in range, a new one only gets orchards without a collection point. Fruit and bins of other farms stay separate. Optionally with a high, open gable roof in the shop. It stays dry underneath in rain and snow, telehandlers and front loaders reach the bins easily. After placing, a notice shows which orchards are linked and how far away the others are.</en>
+            <fr>Le point de collecte de fruits du menu de construction reçoit les fruits de tous vos vergers dont le bord est à 75 m au plus. Les palox achetés posés sur son plancher sont remplis par fruit, chaque palox ne prend qu'un seul fruit. Récupérez les palox pleins pour les vendre et ramenez les vides. Sans palox libre, les fruits restent sur l'arbre et un message s'affiche. Les palox placés au pied des arbres sont remplis en premier. Plusieurs points de collecte sont possibles. Chaque verger reste au premier point de collecte posé à portée, un nouveau ne reçoit que les vergers sans point de collecte. Les fruits et palox des autres fermes restent séparés. En option avec un toit à deux pans haut et ouvert. Dessous, tout reste au sec sous la pluie et la neige, et télescopiques et chargeurs frontaux accèdent facilement aux palox. Après la pose, un message indique les vergers reliés et la distance des autres.</fr>
         </text>
         <text name="fruitOrchard_store_sellingPoint">
             <de>Obst-Annahme</de>
@@ -313,9 +539,9 @@ Mod pour Farming Simulator 25. Fonctionne en solo, en multijoueur et sur serveur
             <fr>Planter des arbres</fr>
         </text>
         <text name="fruitOrchard_help_planting1Text">
-            <de>Einzelbaum, Reihe oder Streuobstwiese im Bauen-Menü unter Produktion, Anbau kaufen. Im ersten Standjahr trägt ein Baum etwa ein Drittel, im zweiten gut zwei Drittel, ab dem dritten Jahr den vollen Ertrag.</de>
-            <en>Buy a single tree, a row or a meadow orchard in the construction menu under Production, Cultivation. In its first year a tree bears about a third, in the second year about two thirds, from the third year on the full yield.</en>
-            <fr>Achetez un arbre seul, une rangée ou un verger dans le menu de construction sous Production, Culture. La première année, un arbre donne environ un tiers, la deuxième environ deux tiers, puis le rendement complet dès la troisième année.</fr>
+            <de>Einzelbaum, Reihe oder Streuobstwiese im Bauen-Menü unter Produktion, Anbau kaufen. Die Streuobstwiese gibt es mit 6, 12 oder 24 Bäumen, die Obstsorte wird beim Kauf gewählt: gemischt oder nur Apfel, Kirsche, Pflaume oder Birne. Im ersten Standjahr trägt ein Baum etwa ein Drittel, im zweiten gut zwei Drittel, ab dem dritten Jahr den vollen Ertrag.</de>
+            <en>Buy a single tree, a row or a meadow orchard in the construction menu under Production, Cultivation. The meadow orchard comes with 6, 12 or 24 trees, the fruit is chosen when buying: mixed or only apple, cherry, plum or pear. In its first year a tree bears about a third, in the second year about two thirds, from the third year on the full yield.</en>
+            <fr>Achetez un arbre seul, une rangée ou un verger dans le menu de construction sous Production, Culture. Le verger haute tige existe avec 6, 12 ou 24 arbres, l'espèce se choisit à l'achat : mélangé ou seulement pommier, cerisier, prunier ou poirier. La première année, un arbre donne environ un tiers, la deuxième environ deux tiers, puis le rendement complet dès la troisième année.</fr>
         </text>
         <text name="fruitOrchard_help_planting2Title">
             <de>Düngen</de>
@@ -323,9 +549,9 @@ Mod pour Farming Simulator 25. Fonctionne en solo, en multijoueur et sur serveur
             <fr>Fertiliser</fr>
         </text>
         <text name="fruitOrchard_help_planting2Text">
-            <de>Die Pflege sinkt von März bis September jeden Monat. Mineraldünger, Flüssigdünger, Gülle, Mist oder Gärreste über die Bäume ausbringen hebt sie wieder auf voll. Kalk wirkt nicht. Volle Pflege gibt den ganzen Ertrag, ohne Pflege trägt ein Baum nur die Hälfte.</de>
-            <en>Care drops every month from March to September. Spreading mineral fertilizer, liquid fertilizer, slurry, manure or digestate over the trees raises it to full again. Lime has no effect. Full care gives the whole yield, without care a tree bears only half.</en>
-            <fr>L'entretien baisse chaque mois de mars à septembre. Épandre de l'engrais minéral, de l'engrais liquide, du lisier, du fumier ou du digestat sur les arbres le remonte au maximum. La chaux n'a pas d'effet. Un entretien complet donne tout le rendement, sans entretien un arbre ne donne que la moitié.</fr>
+            <de>Die Pflege sinkt von März bis September jeden Monat. Mineraldünger, Flüssigdünger, Gülle, Mist oder Gärreste über die Bäume ausbringen hebt sie wieder auf voll. Kalk wirkt nicht. Volle Pflege gibt den ganzen Ertrag, ohne Pflege trägt ein Baum nur die Hälfte. Ein Bienenstock aus dem Spiel in der Nähe bringt bis zu 10 % mehr Ertrag.</de>
+            <en>Care drops every month from March to September. Spreading mineral fertilizer, liquid fertilizer, slurry, manure or digestate over the trees raises it to full again. Lime has no effect. Full care gives the whole yield, without care a tree bears only half. A beehive from the game nearby adds up to 10 % more yield.</en>
+            <fr>L'entretien baisse chaque mois de mars à septembre. Épandre de l'engrais minéral, de l'engrais liquide, du lisier, du fumier ou du digestat sur les arbres le remonte au maximum. La chaux n'a pas d'effet. Un entretien complet donne tout le rendement, sans entretien un arbre ne donne que la moitié. Une ruche du jeu à proximité ajoute jusqu'à 10 % de rendement.</fr>
         </text>
         <text name="fruitOrchard_help_harvest">
             <de>Ernte und Kisten</de>
@@ -378,9 +604,9 @@ Mod pour Farming Simulator 25. Fonctionne en solo, en multijoueur et sur serveur
             <fr>Près de l'arbre</fr>
         </text>
         <text name="fruitOrchard_help_trees1Text">
-            <de>Zu Fuß an einem eigenen Baum zeigt eine Infobox die Anlage, den Baum, das Standjahr, die Pflege und den Stand. Mit der angezeigten Taste lässt sich der Baum fällen. Ist der letzte Baum einer Anlage gefällt, verschwindet die ganze Anlage ohne Erstattung.</de>
-            <en>On foot at one of your trees, an info box shows the orchard, the tree, the year, the care and the status. The shown key fells the tree. When the last tree of an orchard is felled, the whole orchard is removed without a refund.</en>
-            <fr>À pied près d'un de vos arbres, une fenêtre d'info montre le verger, l'arbre, l'année, l'entretien et l'état. La touche affichée abat l'arbre. Quand le dernier arbre d'un verger est abattu, tout le verger disparaît sans remboursement.</fr>
+            <de>Zu Fuß an einem eigenen Baum zeigt eine Infobox die Anlage, den Baum, das Standjahr, die Pflege und den Stand. Mit der angezeigten Taste lässt sich der Baum fällen. Ist der letzte Baum einer Anlage gefällt, verschwindet die ganze Anlage ohne Erstattung. Eine ganze Anlage verkaufst du im Bauen-Menü mit einem Klick.</de>
+            <en>On foot at one of your trees, an info box shows the orchard, the tree, the year, the care and the status. The shown key fells the tree. When the last tree of an orchard is felled, the whole orchard is removed without a refund. A whole orchard is sold with one click in the construction menu.</en>
+            <fr>À pied près d'un de vos arbres, une fenêtre d'info montre le verger, l'arbre, l'année, l'entretien et l'état. La touche affichée abat l'arbre. Quand le dernier arbre d'un verger est abattu, tout le verger disparaît sans remboursement. Un verger entier se vend d'un clic dans le menu de construction.</fr>
         </text>
         <text name="fruitOrchard_help_trees2Title">
             <de>Einstellung</de>
@@ -407,10 +633,25 @@ Mod pour Farming Simulator 25. Fonctionne en solo, en multijoueur et sur serveur
             <en>%s needs fertilizer (care %d %%)</en>
             <fr>%s a besoin d'engrais (entretien %d %%)</fr>
         </text>
+        <text name="fruitOrchard_notice_noBinFruit">
+            <de>%s: keine freie Obst-Großkiste für %s am Baum oder an der Sammelstelle</de>
+            <en>%s: no free fruit bin for %s at the trees or at the collection point</en>
+            <fr>%s : aucun palox libre pour %s près des arbres ou au point de collecte</fr>
+        </text>
+        <text name="fruitOrchard_notice_noBinAt">
+            <de>%s: keine freie Obst-Großkiste für %s am Baum oder an %s</de>
+            <en>%s: no free fruit bin for %s at the trees or at %s</en>
+            <fr>%s : aucun palox libre pour %s près des arbres ou à %s</fr>
+        </text>
+        <text name="fruitOrchard_notice_noBinTree">
+            <de>%s: keine freie Obst-Großkiste für %s am Baum, keine Sammelstelle in Reichweite</de>
+            <en>%s: no free fruit bin for %s at the trees, no collection point in range</en>
+            <fr>%s : aucun palox libre pour %s près des arbres, aucun point de collecte à portée</fr>
+        </text>
         <text name="fruitOrchard_notice_noBin">
-            <de>%s: keine freie Obst-Großkiste für reifes Obst</de>
-            <en>%s: no free fruit bin for ripe fruit</en>
-            <fr>%s : aucun palox libre pour les fruits mûrs</fr>
+            <de>%s: keine freie Obst-Großkiste am Baum oder an der Sammelstelle</de>
+            <en>%s: no free fruit bin at the trees or at the collection point</en>
+            <fr>%s : aucun palox libre près des arbres ou au point de collecte</fr>
         </text>
         <text name="fruitOrchard_store_bin">
             <de>Obst-Großkiste</de>
@@ -418,9 +659,9 @@ Mod pour Farming Simulator 25. Fonctionne en solo, en multijoueur et sur serveur
             <fr>Palox à fruits</fr>
         </text>
         <text name="fruitOrchard_function_bin">
-            <de>Leere Großkiste für Äpfel, Kirschen, Pflaumen und Birnen. Neben einen Obstbaum gestellt, füllt sie sich zur Erntezeit von selbst</de>
-            <en>Empty bin for apples, cherries, plums and pears. Placed next to a fruit tree, it fills up by itself at harvest time</en>
-            <fr>Palox vide pour pommes, cerises, prunes et poires. Placé à côté d'un arbre fruitier, il se remplit seul à la récolte</fr>
+            <de>Leere Großkiste für Äpfel, Kirschen, Pflaumen und Birnen. Neben einen Obstbaum oder auf eine Obst-Sammelstelle gestellt, füllt sie sich zur Erntezeit von selbst</de>
+            <en>Empty bin for apples, cherries, plums and pears. Placed next to a fruit tree or on a fruit collection point, it fills up by itself at harvest time</en>
+            <fr>Palox vide pour pommes, cerises, prunes et poires. Placé à côté d'un arbre fruitier ou sur un point de collecte, il se remplit seul à la récolte</fr>
         </text>
         <text name="fruitOrchard_fillType_apple">
             <de>Äpfel</de>

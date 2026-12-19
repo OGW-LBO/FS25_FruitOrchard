@@ -6,6 +6,8 @@ OrchardSettingsRows.numAttempts = 0
 OrchardSettingsRows.header = nil
 OrchardSettingsRows.row = nil
 OrchardSettingsRows.isHooked = false
+OrchardSettingsRows.loggedState = nil
+OrchardSettingsRows.canEdit = nil
 
 local function getTexts()
     local texts = {}
@@ -43,6 +45,7 @@ local function createRow(page, layout)
     option.id = "fruitOrchard_yield"
     option.target = OrchardSettingsRows
     option.onClickCallback = function(_, state)
+        Logging.info("FruitOrchard: yield row clicked, new state %s", tostring(state))
         OrchardSettings.requestChange(state)
     end
     option:setTexts(getTexts())
@@ -76,9 +79,33 @@ function OrchardSettingsRows.refresh()
     end
 
     local canEdit = OrchardSettings.getCanEdit()
+    OrchardSettingsRows.canEdit = canEdit
     row.option:setState(OrchardSettings.yieldLevel)
     row.option:setDisabled(not canEdit)
     row.option:setCanChangeState(canEdit)
+    OrchardSettingsRows.logState(canEdit)
+end
+
+function OrchardSettingsRows.logState(canEdit)
+    local row = OrchardSettingsRows.row
+    local parent = row.box.parent
+    local isAttached = false
+    if parent ~= nil and parent.elements ~= nil then
+        for _, element in ipairs(parent.elements) do
+            if element == row.box then
+                isAttached = true
+                break
+            end
+        end
+    end
+
+    local state = string.format("can edit %s, server %s, admin %s, level %d, row in menu %s, disabled %s",
+        tostring(canEdit), tostring(OrchardSettings.getIsServer()), tostring(g_currentMission ~= nil and g_currentMission.isMasterUser == true),
+        OrchardSettings.yieldLevel, tostring(isAttached), tostring(row.option.disabled))
+    if state ~= OrchardSettingsRows.loggedState then
+        OrchardSettingsRows.loggedState = state
+        Logging.info("FruitOrchard: yield row %s", state)
+    end
 end
 
 function OrchardSettingsRows.create()
@@ -115,8 +142,18 @@ function OrchardSettingsRows.create()
 end
 
 function OrchardSettingsRows.update()
-    if g_dedicatedServer ~= nil or OrchardSettingsRows.header ~= nil
-            or OrchardSettingsRows.numAttempts >= OrchardSettingsRows.MAX_ATTEMPTS then
+    if g_dedicatedServer ~= nil then
+        return
+    end
+
+    if OrchardSettingsRows.header ~= nil then
+        if OrchardSettings.getCanEdit() ~= OrchardSettingsRows.canEdit then
+            OrchardSettingsRows.refresh()
+        end
+        return
+    end
+
+    if OrchardSettingsRows.numAttempts >= OrchardSettingsRows.MAX_ATTEMPTS then
         return
     end
 

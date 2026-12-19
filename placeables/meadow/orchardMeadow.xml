@@ -47,23 +47,35 @@
         </updateAreas>
     </ai>
 
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" teleportNode="teleportNode" />
+    </hotspots>
+
     <fruitOrchard>
-        <tree fruit="APPLE" position="-9.81 0 -14.96" rotY="65" />
-        <tree fruit="CHERRY" position="0.69 0 -13.60" rotY="277" />
-        <tree fruit="PLUM" position="9.02 0 -14.05" rotY="113" />
-        <tree fruit="PEAR" position="-9.18 0 -3.91" rotY="228" />
-        <tree fruit="APPLE" position="-0.19 0 -5.02" rotY="258" />
-        <tree fruit="CHERRY" position="10.46 0 -5.17" rotY="253" />
-        <tree fruit="PLUM" position="-10.65 0 3.64" rotY="209" />
-        <tree fruit="PEAR" position="0.99 0 4.63" rotY="234" />
-        <tree fruit="APPLE" position="8.56 0 6.31" rotY="219" />
-        <tree fruit="CHERRY" position="-9.65 0 14.55" rotY="32" />
-        <tree fruit="PLUM" position="1.02 0 13.87" rotY="119" />
-        <tree fruit="PEAR" position="10.55 0 16.15" rotY="69" />
+        <fruitOrchardFruitConfigurations title="$l10n_fruitOrchard_configuration_fruit">
+            <fruitOrchardFruitConfiguration name="$l10n_fruitOrchard_configuration_mixed" isDefault="true" saveId="MIXED" />
+            <fruitOrchardFruitConfiguration name="$l10n_fruitOrchard_fillType_apple" fruit="APPLE" saveId="APPLE" />
+            <fruitOrchardFruitConfiguration name="$l10n_fruitOrchard_fillType_cherry" fruit="CHERRY" saveId="CHERRY" />
+            <fruitOrchardFruitConfiguration name="$l10n_fruitOrchard_fillType_plum" fruit="PLUM" saveId="PLUM" />
+            <fruitOrchardFruitConfiguration name="$l10n_fruitOrchard_fillType_pear" fruit="PEAR" saveId="PEAR" />
+        </fruitOrchardFruitConfigurations>
+        <tree fruit="CHERRY" position="9.53 0 -14.98" rotY="115" />
+        <tree fruit="APPLE" position="-1.71 0 -13.09" rotY="346" />
+        <tree fruit="PEAR" position="-9.48 0 -9.71" rotY="54" />
+        <tree fruit="PLUM" position="4.97 0 -8.12" rotY="183" />
+        <tree fruit="CHERRY" position="-2.25 0 -4.08" rotY="251" />
+        <tree fruit="CHERRY" position="4.91 0 0.01" rotY="125" />
+        <tree fruit="APPLE" position="-8.98 0 0.73" rotY="88" />
+        <tree fruit="PLUM" position="-1.86 0 5.01" rotY="189" />
+        <tree fruit="PLUM" position="9.24 0 6.76" rotY="89" />
+        <tree fruit="PEAR" position="-8.81 0 11.95" rotY="79" />
+        <tree fruit="APPLE" position="1.77 0 12.80" rotY="62" />
+        <tree fruit="PEAR" position="9.71 0 14.91" rotY="118" />
     </fruitOrchard>
 
     <i3dMappings>
         <i3dMapping id="testAreaStart01" node="0>0|0" />
         <i3dMapping id="testAreaEnd01" node="0>0|0|0" />
+        <i3dMapping id="teleportNode" node="0>1" />
     </i3dMappings>
 </placeable>

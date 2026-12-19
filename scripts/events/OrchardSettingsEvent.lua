@@ -51,13 +51,18 @@ end
 function OrchardSettingsEvent:run(connection)
     if connection:getIsServer() then
         if self.type == OrchardSettingsEvent.TYPE_SNAPSHOT then
+            Logging.info("FruitOrchard: yield level %d received from the server", self.level)
             OrchardSettings.applyLevel(self.level)
         end
     elseif self.type == OrchardSettingsEvent.TYPE_REQUEST then
         connection:sendEvent(OrchardSettingsEvent.newSnapshot())
     elseif self.type == OrchardSettingsEvent.TYPE_CHANGE then
-        local hasChanged = getIsAdmin(connection) and OrchardSettings.changeOnServer(self.level)
-        if not hasChanged then
+        local isAdmin = getIsAdmin(connection)
+        local hasChanged = isAdmin and OrchardSettings.changeOnServer(self.level)
+        if hasChanged then
+            Logging.info("FruitOrchard: yield level changed to %d by an admin", OrchardSettings.yieldLevel)
+        else
+            Logging.info("FruitOrchard: yield change to level %d refused (%s)", self.level, isAdmin and "same level" or "no admin rights")
             connection:sendEvent(OrchardSettingsEvent.newSnapshot())
         end
     end

@@ -11,6 +11,7 @@ _trees.py
 _models.py
 _generate.py
 _etappe5.py
+_dds.py
 _binary.ps1
 _editor.xml
 textures/*.png
@@ -19,3 +20,8 @@ veroeffentlichung_*.txt
 *.tmp
 __pycache__/
 screenshots/
+_collector.py
+_foliage.py
+_meadows.py
+_*.jpg
+_bilder_portal/

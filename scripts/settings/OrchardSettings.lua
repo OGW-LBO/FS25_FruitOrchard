@@ -91,6 +91,7 @@ end
 
 function OrchardSettings.requestChange(level)
     if not OrchardSettings.getCanEdit() then
+        Logging.info("FruitOrchard: yield change to level %s not sent, no admin rights", tostring(level))
         OrchardSettingsRows.refresh()
         return
     end
@@ -98,6 +99,7 @@ function OrchardSettings.requestChange(level)
     if OrchardSettings.getIsServer() then
         OrchardSettings.changeOnServer(level)
     else
+        Logging.info("FruitOrchard: yield change to level %s sent to the server", tostring(level))
         g_client:getServerConnection():sendEvent(OrchardSettingsEvent.newChange(level))
     end
 end

@@ -5,12 +5,17 @@ PlaceableFruitOrchard.SPEC_TABLE_NAME = "spec_" .. PlaceableFruitOrchard.SPEC_NA
 PlaceableFruitOrchard.MAX_TREES = 255
 PlaceableFruitOrchard.SAVEGAME_VERSION = 4
 PlaceableFruitOrchard.PART_NAMES = {
-    "leavesGreen", "leavesAutumn", "leavesGreenSparse", "leavesAutumnSparse", "blossoms", "fruitsYoung", "fruitsRipe"
+    "fillTwigs", "leavesGreen", "leavesAutumn", "leavesGreenSparse", "leavesAutumnSparse", "blossoms", "fruitsYoung",
+    "fruitsRipe"
 }
 PlaceableFruitOrchard.missingFillTypesReported = false
 
 function PlaceableFruitOrchard.prerequisitesPresent(specializations)
     return true
+end
+
+function PlaceableFruitOrchard.initSpecialization()
+    OrchardMeadowConfig.register()
 end
 
 function PlaceableFruitOrchard.registerFunctions(placeableType)
@@ -31,6 +36,7 @@ function PlaceableFruitOrchard.registerEventListeners(placeableType)
     SpecializationUtil.registerEventListener(placeableType, "onLoad", PlaceableFruitOrchard)
     SpecializationUtil.registerEventListener(placeableType, "onDelete", PlaceableFruitOrchard)
     SpecializationUtil.registerEventListener(placeableType, "onFinalizePlacement", PlaceableFruitOrchard)
+    SpecializationUtil.registerEventListener(placeableType, "onPostFinalizePlacement", PlaceableFruitOrchard)
     SpecializationUtil.registerEventListener(placeableType, "onPeriodChanged", PlaceableFruitOrchard)
     SpecializationUtil.registerEventListener(placeableType, "onReadStream", PlaceableFruitOrchard)
     SpecializationUtil.registerEventListener(placeableType, "onWriteStream", PlaceableFruitOrchard)
@@ -43,6 +49,7 @@ function PlaceableFruitOrchard.registerXMLPaths(schema, basePath)
     schema:register(XMLValueType.STRING, basePath .. ".fruitOrchard.tree(?)#fruit", "Fruit of the tree")
     schema:register(XMLValueType.VECTOR_TRANS, basePath .. ".fruitOrchard.tree(?)#position", "Tree position relative to the placeable")
     schema:register(XMLValueType.ANGLE, basePath .. ".fruitOrchard.tree(?)#rotY", "Tree rotation around the Y axis", 0)
+    OrchardMeadowConfig.registerXMLPaths(schema, basePath)
     schema:setXMLSpecializationType()
 end
 
@@ -76,6 +83,7 @@ function PlaceableFruitOrchard:onLoad(savegame)
 
     spec.trees = {}
     spec.sharedLoadRequestIds = {}
+    spec.teleportNode = OrchardHotspot.loadTeleportNode(self)
     spec.isInPhysics = false
     spec.bounds = nil
     spec.careDirtyFlag = self:getNextDirtyFlag()
@@ -86,13 +94,14 @@ function PlaceableFruitOrchard:onLoad(savegame)
         Logging.warning("FruitOrchard: fill types were not checked before the first orchard was loaded")
     end
 
+    local configuredFruitName = OrchardMeadowConfig.getFruitName(self)
     self.xmlFile:iterate("placeable.fruitOrchard.tree", function(_, key)
         if #spec.trees >= PlaceableFruitOrchard.MAX_TREES then
             Logging.xmlWarning(self.xmlFile, "Too many orchard trees, ignoring '%s'", key)
             return
         end
 
-        local fruitName = self.xmlFile:getValue(key .. "#fruit")
+        local fruitName = configuredFruitName or self.xmlFile:getValue(key .. "#fruit")
         local fruit = FruitOrchard.getFruit(fruitName)
         if fruit == nil then
             Logging.xmlWarning(self.xmlFile, "Unknown orchard fruit '%s' at '%s'", tostring(fruitName), key)
@@ -177,6 +186,10 @@ function PlaceableFruitOrchard:onFinalizePlacement()
     self:updateOrchardVisuals()
 end
 
+function PlaceableFruitOrchard:onPostFinalizePlacement()
+    OrchardHotspot.placeTeleportOnTerrain(self, self[PlaceableFruitOrchard.SPEC_TABLE_NAME].teleportNode)
+end
+
 function PlaceableFruitOrchard:alignOrchardTreesToTerrain()
     local spec = self[PlaceableFruitOrchard.SPEC_TABLE_NAME]
 
@@ -253,6 +266,7 @@ function PlaceableFruitOrchard:updateOrchardTreeVisual(tree, period)
 
     local leaves = state.leaves
     local visibility = {
+        fillTwigs = leaves == OrchardCalendar.LEAVES_GREEN or leaves == OrchardCalendar.LEAVES_AUTUMN,
         leavesGreen = leaves == OrchardCalendar.LEAVES_GREEN,
         leavesAutumn = leaves == OrchardCalendar.LEAVES_AUTUMN,
         leavesGreenSparse = leaves == OrchardCalendar.LEAVES_GREEN_SPARSE,
@@ -363,7 +377,7 @@ function PlaceableFruitOrchard:getOrchardTreeYieldFactor(tree)
         return 0
     end
 
-    return OrchardCalendar.getYieldFactor(tree.age) * OrchardCare.getYieldFactor(tree.care)
+    return OrchardCalendar.getYieldFactor(tree.age) * OrchardCare.getYieldFactor(tree.care) * OrchardBees.getYieldFactor(tree)
 end
 
 function PlaceableFruitOrchard:getOrchardBounds()

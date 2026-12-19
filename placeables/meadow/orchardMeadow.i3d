@@ -21,6 +21,7 @@
           <TransformGroup name="testAreaEnd01" translation="25.00 4 35.00" nodeId="4"/>
         </TransformGroup>
       </TransformGroup>
+      <TransformGroup name="teleportNode" translation="0 0 -18.50" nodeId="5"/>
     </TransformGroup>
   </Scene>
 

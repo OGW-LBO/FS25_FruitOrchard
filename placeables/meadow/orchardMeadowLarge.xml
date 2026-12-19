@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<placeable type="fruitOrchard">
+    <storeData>
+        <name>$l10n_fruitOrchard_store_meadowLarge</name>
+        <functions>
+            <function>$l10n_fruitOrchard_function</function>
+        </functions>
+        <image>textures/store_meadowLarge.png</image>
+        <price>2800</price>
+        <dailyUpkeep>4</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>decoration</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>cultivation</tab>
+        </brush>
+    </storeData>
+
+    <base>
+        <filename>placeables/meadow/orchardMeadowLarge.i3d</filename>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas>
+            <testArea startNode="testAreaStart01" endNode="testAreaEnd01" />
+        </testAreas>
+        <sounds>
+            <place template="foliageBig" />
+        </sounds>
+    </placement>
+
+    <clearAreas/>
+
+    <leveling/>
+
+    <indoorAreas/>
+
+    <ai>
+        <updateAreas>
+            <updateArea startNode="testAreaStart01" endNode="testAreaEnd01" />
+        </updateAreas>
+    </ai>
+
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" teleportNode="teleportNode" />
+    </hotspots>
+
+    <fruitOrchard>
+        <fruitOrchardFruitConfigurations title="$l10n_fruitOrchard_configuration_fruit">
+            <fruitOrchardFruitConfiguration name="$l10n_fruitOrchard_configuration_mixed" isDefault="true" saveId="MIXED" />
+            <fruitOrchardFruitConfiguration name="$l10n_fruitOrchard_fillType_apple" fruit="APPLE" saveId="APPLE" />
+            <fruitOrchardFruitConfiguration name="$l10n_fruitOrchard_fillType_cherry" fruit="CHERRY" saveId="CHERRY" />
+            <fruitOrchardFruitConfiguration name="$l10n_fruitOrchard_fillType_plum" fruit="PLUM" saveId="PLUM" />
+            <fruitOrchardFruitConfiguration name="$l10n_fruitOrchard_fillType_pear" fruit="PEAR" saveId="PEAR" />
+        </fruitOrchardFruitConfigurations>
+        <tree fruit="APPLE" position="-6.30 0 -24.83" rotY="206" />
+        <tree fruit="PLUM" position="-13.99 0 -21.88" rotY="55" />
+        <tree fruit="PEAR" position="7.89 0 -20.19" rotY="250" />
+        <tree fruit="APPLE" position="-0.16 0 -17.43" rotY="175" />
+        <tree fruit="PEAR" position="14.34 0 -14.70" rotY="222" />
+        <tree fruit="PEAR" position="6.77 0 -11.89" rotY="130" />
+        <tree fruit="CHERRY" position="-12.35 0 -11.31" rotY="257" />
+        <tree fruit="PEAR" position="-4.21 0 -8.00" rotY="96" />
+        <tree fruit="PLUM" position="13.72 0 -6.35" rotY="331" />
+        <tree fruit="APPLE" position="-14.79 0 -3.37" rotY="317" />
+        <tree fruit="CHERRY" position="3.51 0 -2.83" rotY="328" />
+        <tree fruit="APPLE" position="-7.13 0 -0.45" rotY="281" />
+        <tree fruit="PLUM" position="14.47 0 1.83" rotY="145" />
+        <tree fruit="APPLE" position="-1.35 0 5.18" rotY="140" />
+        <tree fruit="CHERRY" position="-14.49 0 5.95" rotY="6" />
+        <tree fruit="CHERRY" position="7.15 0 6.53" rotY="336" />
+        <tree fruit="PLUM" position="14.61 0 10.14" rotY="29" />
+        <tree fruit="CHERRY" position="-8.68 0 12.04" rotY="222" />
+        <tree fruit="APPLE" position="-0.24 0 14.04" rotY="358" />
+        <tree fruit="PLUM" position="10.64 0 17.58" rotY="230" />
+        <tree fruit="PEAR" position="-14.24 0 20.48" rotY="150" />
+        <tree fruit="PEAR" position="-4.15 0 22.22" rotY="41" />
+        <tree fruit="CHERRY" position="4.30 0 24.46" rotY="89" />
+        <tree fruit="PLUM" position="14.33 0 24.79" rotY="241" />
+    </fruitOrchard>
+
+    <i3dMappings>
+        <i3dMapping id="testAreaStart01" node="0>0|0" />
+        <i3dMapping id="testAreaEnd01" node="0>0|0|0" />
+        <i3dMapping id="teleportNode" node="0>1" />
+    </i3dMappings>
+</placeable>

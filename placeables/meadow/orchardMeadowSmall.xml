@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<placeable type="fruitOrchard">
+    <storeData>
+        <name>$l10n_fruitOrchard_store_meadowSmall</name>
+        <functions>
+            <function>$l10n_fruitOrchard_function</function>
+        </functions>
+        <image>textures/store_meadowSmall.png</image>
+        <price>700</price>
+        <dailyUpkeep>1</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>decoration</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>cultivation</tab>
+        </brush>
+    </storeData>
+
+    <base>
+        <filename>placeables/meadow/orchardMeadowSmall.i3d</filename>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas>
+            <testArea startNode="testAreaStart01" endNode="testAreaEnd01" />
+        </testAreas>
+        <sounds>
+            <place template="foliageBig" />
+        </sounds>
+    </placement>
+
+    <clearAreas/>
+
+    <leveling/>
+
+    <indoorAreas/>
+
+    <ai>
+        <updateAreas>
+            <updateArea startNode="testAreaStart01" endNode="testAreaEnd01" />
+        </updateAreas>
+    </ai>
+
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" teleportNode="teleportNode" />
+    </hotspots>
+
+    <fruitOrchard>
+        <fruitOrchardFruitConfigurations title="$l10n_fruitOrchard_configuration_fruit">
+            <fruitOrchardFruitConfiguration name="$l10n_fruitOrchard_configuration_mixed" isDefault="true" saveId="MIXED" />
+            <fruitOrchardFruitConfiguration name="$l10n_fruitOrchard_fillType_apple" fruit="APPLE" saveId="APPLE" />
+            <fruitOrchardFruitConfiguration name="$l10n_fruitOrchard_fillType_cherry" fruit="CHERRY" saveId="CHERRY" />
+            <fruitOrchardFruitConfiguration name="$l10n_fruitOrchard_fillType_plum" fruit="PLUM" saveId="PLUM" />
+            <fruitOrchardFruitConfiguration name="$l10n_fruitOrchard_fillType_pear" fruit="PEAR" saveId="PEAR" />
+        </fruitOrchardFruitConfigurations>
+        <tree fruit="APPLE" position="-3.69 0 -6.98" rotY="16" />
+        <tree fruit="CHERRY" position="7.43 0 -2.87" rotY="249" />
+        <tree fruit="PEAR" position="-10.60 0 -2.12" rotY="137" />
+        <tree fruit="PLUM" position="-0.13 0 0.91" rotY="216" />
+        <tree fruit="APPLE" position="-5.00 0 7.69" rotY="203" />
+        <tree fruit="CHERRY" position="8.40 0 7.98" rotY="99" />
+    </fruitOrchard>
+
+    <i3dMappings>
+        <i3dMapping id="testAreaStart01" node="0>0|0" />
+        <i3dMapping id="testAreaEnd01" node="0>0|0|0" />
+        <i3dMapping id="teleportNode" node="0>1" />
+    </i3dMappings>
+</placeable>
