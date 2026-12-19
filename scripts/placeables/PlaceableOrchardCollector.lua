@@ -24,6 +24,10 @@ function PlaceableOrchardCollector.registerFunctions(placeableType)
     SpecializationUtil.registerFunction(placeableType, "setCollectorOrder", PlaceableOrchardCollector.setCollectorOrder)
 end
 
+function PlaceableOrchardCollector.registerOverwrittenFunctions(placeableType)
+    SpecializationUtil.registerOverwrittenFunction(placeableType, "setPreviewPosition", PlaceableOrchardCollector.setPreviewPosition)
+end
+
 function PlaceableOrchardCollector.registerEventListeners(placeableType)
     SpecializationUtil.registerEventListener(placeableType, "onLoad", PlaceableOrchardCollector)
     SpecializationUtil.registerEventListener(placeableType, "onDelete", PlaceableOrchardCollector)
@@ -56,6 +60,10 @@ function PlaceableOrchardCollector:onLoad(savegame)
     spec.teleportNode = OrchardHotspot.loadTeleportNode(self)
     spec.isNew = savegame == nil
     spec.order = nil
+    spec.rangeRing = nil
+    if OrchardRangeMarkers.getIsPreview(self) then
+        spec.rangeRing = OrchardRangeMarkers.createRing(OrchardCollectors.REACH)
+    end
 
     local roofNode = self.xmlFile:getValue(key .. "#roofNode", nil, self.components, self.i3dMappings)
     if roofNode ~= nil and not PlaceableOrchardCollector.getHasRoof(self) then
@@ -165,6 +173,8 @@ function PlaceableOrchardCollector:onDelete()
     local spec = self[PlaceableOrchardCollector.SPEC_TABLE_NAME]
 
     OrchardCollectors.unregister(self)
+    OrchardRangeMarkers.removeRing(spec.rangeRing)
+    spec.rangeRing = nil
     spec.collectNode = nil
     spec.isNew = false
     spec.order = nil
@@ -182,6 +192,15 @@ end
 
 function PlaceableOrchardCollector:onPostFinalizePlacement()
     OrchardHotspot.placeTeleportOnTerrain(self, self[PlaceableOrchardCollector.SPEC_TABLE_NAME].teleportNode)
+end
+
+function PlaceableOrchardCollector:setPreviewPosition(superFunc, x, y, z, rotX, rotY, rotZ)
+    superFunc(self, x, y, z, rotX, rotY, rotZ)
+
+    local spec = self[PlaceableOrchardCollector.SPEC_TABLE_NAME]
+    if spec.rangeRing ~= nil then
+        OrchardRangeMarkers.placeRing(spec.rangeRing, self:getCollectorPosition())
+    end
 end
 
 function PlaceableOrchardCollector:getCollectorPosition()

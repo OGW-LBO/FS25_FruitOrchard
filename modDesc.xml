@@ -168,6 +168,7 @@ Mod pour Farming Simulator 25. Fonctionne sur toutes les cartes, en solo, en mul
         <sourceFile filename="scripts/OrchardTreeState.lua"/>
         <sourceFile filename="scripts/placeables/OrchardMeadowConfig.lua"/>
         <sourceFile filename="scripts/placeables/OrchardHotspot.lua"/>
+        <sourceFile filename="scripts/placeables/OrchardRangeMarkers.lua"/>
         <sourceFile filename="scripts/events/OrchardFellTreeEvent.lua"/>
         <sourceFile filename="scripts/OrchardFelling.lua"/>
         <sourceFile filename="scripts/OrchardInfo.lua"/>

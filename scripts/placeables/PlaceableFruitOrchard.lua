@@ -88,6 +88,10 @@ function PlaceableFruitOrchard:onLoad(savegame)
     spec.bounds = nil
     spec.careDirtyFlag = self:getNextDirtyFlag()
     spec.fruitDirtyFlag = self:getNextDirtyFlag()
+    spec.rangeRings = nil
+    if OrchardRangeMarkers.getIsPreview(self) then
+        spec.rangeRings = OrchardRangeMarkers.createCollectorRings(g_currentMission:getFarmId(), OrchardCollectors.REACH)
+    end
 
     if not OrchardFillTypes.isLoaded and not PlaceableFruitOrchard.missingFillTypesReported then
         PlaceableFruitOrchard.missingFillTypesReported = true
@@ -288,6 +292,8 @@ function PlaceableFruitOrchard:onDelete()
     local spec = self[PlaceableFruitOrchard.SPEC_TABLE_NAME]
 
     FruitOrchard.unregisterOrchard(self)
+    OrchardRangeMarkers.removeRings(spec.rangeRings)
+    spec.rangeRings = nil
     spec.isInPhysics = false
 
     if spec.sharedLoadRequestIds ~= nil then
