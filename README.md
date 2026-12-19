@@ -2,6 +2,17 @@
 
 Obstbäume für den eigenen Hof: Apfel, Kirsche, Pflaume und Birne als Einzelbaum, als Reihe mit 10 Bäumen oder als Streuobstwiese mit 6, 12 oder 24 Bäumen, gemischt oder nur mit einer Obstsorte. Echte Bäume statt Produktion: Das Obst wächst sichtbar am Baum, geerntet wird nur, was wirklich dranhängt.
 
+## Bilder
+
+![Obst-Sammelstelle mit Satteldach und vollen Kisten](docs/bilder/01_sammelstelle.jpg)
+
+| | |
+|---|---|
+| ![Streuobstwiese mit Sammelstelle](docs/bilder/02_streuobstwiese.jpg) <br> Streuobstwiese mit Sammelstelle | ![Ausgewachsene Bäume im Sommer](docs/bilder/03_baeume_sommer.jpg) <br> Ausgewachsene Bäume im Sommer |
+| ![Winter: Schnee auf dem Dach](docs/bilder/04_winter_sammelstelle.jpg) <br> Winter: Schnee auf dem Dach | ![Winter: kahle Äste mit Schnee](docs/bilder/05_winter_wiese.jpg) <br> Winter: kahle Äste mit Schnee |
+| ![Obst-Großkiste mit Äpfeln](docs/bilder/06_kiste_apfel.jpg) <br> Obst-Großkiste mit Äpfeln | ![Birnen und Kirschen](docs/bilder/07_kiste_birne_kirsche.jpg) <br> Birnen und Kirschen |
+| ![Pflaumen](docs/bilder/08_kiste_pflaume.jpg) <br> Pflaumen | ![Sammelstelle ohne und mit Dach](docs/bilder/09_podest_und_dach.jpg) <br> Sammelstelle ohne und mit Dach |
+
 ## So funktioniert es
 
 1. **Pflanzen:** im Bauen-Menü unter Produktion, Anbau. Der Boden wird nicht eingeebnet, darunter weiter mähen und düngen.
@@ -48,6 +59,17 @@ Bitte als [Issue](../../issues) melden, mit Version, Einzel- oder Mehrspieler un
 # Fruit Orchard
 
 Fruit trees for your farm: apple, cherry, plum and pear as a single tree, as a row of 10 trees or as a meadow orchard with 6, 12 or 24 trees, mixed or with a single fruit. Real trees instead of a production: the fruit grows visibly on the tree, only what really hangs there gets picked.
+
+## Pictures
+
+![Fruit collection point with gable roof and full bins](docs/bilder/01_sammelstelle.jpg)
+
+| | |
+|---|---|
+| ![Meadow orchard with collection point](docs/bilder/02_streuobstwiese.jpg) <br> Meadow orchard with collection point | ![Grown trees in summer](docs/bilder/03_baeume_sommer.jpg) <br> Grown trees in summer |
+| ![Winter: snow on the roof](docs/bilder/04_winter_sammelstelle.jpg) <br> Winter: snow on the roof | ![Winter: bare branches with snow](docs/bilder/05_winter_wiese.jpg) <br> Winter: bare branches with snow |
+| ![Fruit bin with apples](docs/bilder/06_kiste_apfel.jpg) <br> Fruit bin with apples | ![Pears and cherries](docs/bilder/07_kiste_birne_kirsche.jpg) <br> Pears and cherries |
+| ![Plums](docs/bilder/08_kiste_pflaume.jpg) <br> Plums | ![Collection point without and with roof](docs/bilder/09_podest_und_dach.jpg) <br> Collection point without and with roof |
 
 ## How it works
 
