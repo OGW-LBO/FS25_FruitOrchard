@@ -36,6 +36,17 @@ Volle Kisten zu einer Verkaufsstelle der Karte bringen, die Obst annimmt, und do
 8. Kiste zurückbringen
 Die leere Kiste wieder neben die Bäume oder auf die Sammelstelle stellen. Ab dann geht es von vorn los.
 
+Preise (Grundwerte, im Spiel je nach Schwierigkeit anders):
+- Kauf: Einzelbaum 120 €, Reihe mit 10 Bäumen 1.100 €, Streuobstwiese Klein 700 €, Mittel 1.400 €, Groß 2.800 €.
+- Unterhalt je Tag: Einzelbaum 1 €, Reihe 2 €, Streuobstwiese Klein 1 €, Mittel 2 €, Groß 4 €.
+- Obst-Großkiste 150 €, einmalig, ohne Unterhalt.
+- Obst-Sammelstelle 1.500 €, mit Dach 4.000 €. Unterhalt 3 € je Tag, mit Dach 5 €.
+- Obst-Annahme 3.000 €, Unterhalt 10 € je Tag.
+- Pflücklohn: 0,15 € je geerntetem Liter. Gebucht wird ab 20 €, der Rest beim Speichern.
+- Verkauf je 1000 Liter, also eine volle Kiste: Apfel 550 €, Birne 650 €, Pflaume 800 €, Kirsche 1.100 €. Je nach Monat bis 15 % mehr oder weniger, in der Erntezeit am niedrigsten.
+- Ertrag eines ausgewachsenen, gepflegten Baums im Jahr: Apfel 150 Liter, Birne 120, Pflaume 80, Kirsche 45. Mit der Einstellung Gering 70 %, mit Hoch 130 %.
+- Beispiel Apfelreihe, ausgewachsen und gedüngt: 1.500 Liter im Jahr bringen etwa 825 €, davon gehen 225 € Pflücklohn ab.
+
 Außerdem:
 - Zu Fuß am Baum zeigt eine Infobox Anlage, Standjahr, Pflege und Stand. Mit der angezeigten Taste lässt sich ein einzelner Baum fällen. Eine ganze Anlage verkaufst du im Bauen-Menü.
 - Hinweise oben rechts, wenn eine Anlage Dünger braucht oder für reifes Obst keine freie Kiste bereitsteht.
@@ -72,6 +83,17 @@ Bring full bins to a selling point of the map that takes fruit and drop them lik
 8. Bring the bin back
 Put the empty bin next to the trees or on the collection point again, and it starts over.
 
+Prices (base values, in game they change with the difficulty):
+- Buying: single tree 120 €, row of 10 trees 1,100 €, meadow orchard small 700 €, medium 1,400 €, large 2,800 €.
+- Upkeep per day: single tree 1 €, row 2 €, meadow orchard small 1 €, medium 2 €, large 4 €.
+- Fruit bin 150 €, once, no upkeep.
+- Fruit collection point 1,500 €, with roof 4,000 €. Upkeep 3 € per day, with roof 5 €.
+- Fruit selling point 3,000 €, upkeep 10 € per day.
+- Picking wage: 0.15 € per harvested liter. It is booked from 20 € on, the rest when saving.
+- Selling per 1000 liters, one full bin: apple 550 €, pear 650 €, plum 800 €, cherry 1,100 €. Up to 15 % more or less depending on the month, lowest at harvest time.
+- Yearly yield of a full-grown tree in good care: apple 150 liters, pear 120, plum 80, cherry 45. With the setting Low 70 %, with High 130 %.
+- Example apple row, full-grown and fertilized: 1,500 liters a year bring about 825 €, minus 225 € picking wage.
+
 Also:
 - On foot at a tree, an info box shows the orchard, year, care and status. Single trees can be felled with the shown key. A whole orchard is sold in the construction menu.
 - Notices in the top right when an orchard needs fertilizer or no free bin is there for ripe fruit.
@@ -107,6 +129,17 @@ Amenez les palox pleins à un point de vente de la carte qui accepte les fruits 
 
 8. Ramener le palox
 Reposez le palox vide près des arbres ou sur le point de collecte, et tout recommence.
+
+Prix (valeurs de base, en jeu ils varient selon la difficulté) :
+- Achat : arbre seul 120 €, rangée de 10 arbres 1 100 €, verger haute tige petit 700 €, moyen 1 400 €, grand 2 800 €.
+- Entretien par jour : arbre seul 1 €, rangée 2 €, verger haute tige petit 1 €, moyen 2 €, grand 4 €.
+- Palox à fruits 150 €, une seule fois, sans entretien.
+- Point de collecte de fruits 1 500 €, avec toit 4 000 €. Entretien 3 € par jour, avec toit 5 €.
+- Point de vente de fruits 3 000 €, entretien 10 € par jour.
+- Salaire de cueillette : 0,15 € par litre récolté. Il est comptabilisé à partir de 20 €, le reste à la sauvegarde.
+- Vente pour 1000 litres, soit un palox plein : pomme 550 €, poire 650 €, prune 800 €, cerise 1 100 €. Jusqu'à 15 % de plus ou de moins selon le mois, le plus bas pendant la récolte.
+- Rendement annuel d'un arbre adulte bien entretenu : pomme 150 litres, poire 120, prune 80, cerise 45. Avec le réglage Faible 70 %, avec Élevé 130 %.
+- Exemple rangée de pommiers, adulte et fertilisée : 1 500 litres par an rapportent environ 825 €, moins 225 € de salaire de cueillette.
 
 En plus :
 - À pied près d'un arbre, une fenêtre d'info montre le verger, l'année, l'entretien et l'état. Un arbre seul peut être abattu avec la touche affichée. Un verger entier se vend dans le menu de construction.

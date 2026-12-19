@@ -15,6 +15,16 @@ Obstbäume für den eigenen Hof: Apfel, Kirsche, Pflaume und Birne als Einzelbau
 
 Dazu: Infobox am Baum, einzelne Bäume fällen, Hinweise bei fehlendem Dünger oder voller Kiste, Sammelstelle und Streuobstwiesen auf der Karte mit Besuchen anspringen, Einstellung Obstertrag (Gering, Normal, Hoch). Ausführlich im Spiel unter ESC - Hilfe - Obstplantage.
 
+## Preise
+
+Grundwerte, im Spiel je nach Schwierigkeit anders.
+
+- **Kauf:** Einzelbaum 120 €, Reihe 1.100 €, Streuobstwiese 700 / 1.400 / 2.800 €, Obst-Großkiste 150 € (einmalig), Sammelstelle 1.500 € (mit Dach 4.000 €), Obst-Annahme 3.000 €.
+- **Unterhalt je Tag:** Einzelbaum 1 €, Reihe 2 €, Streuobstwiese 1 / 2 / 4 €, Sammelstelle 3 € (mit Dach 5 €), Obst-Annahme 10 €.
+- **Ernte:** Pflücklohn 0,15 € je Liter.
+- **Verkauf je volle Kiste (1000 Liter):** Apfel 550 €, Birne 650 €, Pflaume 800 €, Kirsche 1.100 €, je nach Monat bis 15 % mehr oder weniger.
+- **Ertrag je ausgewachsenem Baum und Jahr:** Apfel 150 l, Birne 120 l, Pflaume 80 l, Kirsche 45 l. Eine gedüngte Apfelreihe bringt so etwa 825 € im Jahr, abzüglich 225 € Pflücklohn.
+
 Eine einzige ZIP, keine weiteren Mods nötig, läuft auf jeder Karte, im Einzelspieler, im Mehrspieler und auf dem Dedicated Server.
 
 Das ist meine erste Mod mit eigener Grafik: Bäume, Früchte, Kisten und Sammelstelle sind selbst gebaut. Über Rückmeldungen freue ich mich.
@@ -51,6 +61,16 @@ Fruit trees for your farm: apple, cherry, plum and pear as a single tree, as a r
 8. **Bring back:** Put the empty bin next to the trees or on the collection point again, and it starts over.
 
 Also: info box at the tree, fell single trees, notices for missing fertilizer or full bins, reach collection points and meadow orchards on the map with Visit, fruit yield setting (Low, Normal, High). In detail in game under ESC - Help - Fruit orchard.
+
+## Prices
+
+Base values, in game they change with the difficulty.
+
+- **Buying:** single tree 120 €, row 1,100 €, meadow orchard 700 / 1,400 / 2,800 €, fruit bin 150 € (once), collection point 1,500 € (with roof 4,000 €), fruit selling point 3,000 €.
+- **Upkeep per day:** single tree 1 €, row 2 €, meadow orchard 1 / 2 / 4 €, collection point 3 € (with roof 5 €), fruit selling point 10 €.
+- **Harvest:** picking wage 0.15 € per liter.
+- **Selling per full bin (1000 liters):** apple 550 €, pear 650 €, plum 800 €, cherry 1,100 €, up to 15 % more or less depending on the month.
+- **Yield per full-grown tree and year:** apple 150 l, pear 120 l, plum 80 l, cherry 45 l. A fertilized apple row brings about 825 € a year, minus 225 € picking wage.
 
 One single ZIP, no other mods needed, works on any map, in single player, multiplayer and on dedicated servers.
 
