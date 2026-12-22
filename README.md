@@ -33,6 +33,10 @@ Jede Sorte im Jahreslauf: [Apfel](docs/bilder/11_jahreslauf_apfel.jpg), [Birne](
 
 Dazu: Infobox am Baum, einzelne Bäume fällen, Hinweise bei fehlendem Dünger oder voller Kiste, Sammelstelle und Streuobstwiesen auf der Karte mit Besuchen anspringen, Einstellungen für Obstertrag (Gering, Normal, Hoch) und Erntehelfer (Aus, An). Ausführlich im Spiel unter ESC - Hilfe - Obstplantage.
 
+## Zusammen mit dem Hofladen
+
+Obst, Saft und Marmelade lassen sich auch direkt am Hof verkaufen, mit meinem [Hofladen](https://github.com/OGW-LBO/FS25_LivingFarmShop), einer eigenen Mod. Dort bringt die Ware 40 % mehr als den Grundpreis. Der Laden nimmt loses Obst, volle Obstkisten, Saft und Marmelade. Steht ein Produkt der Mosterei auf Verteilen, holt er es jede Stunde selbst ab. Nötig ist er nicht, die Obstplantage läuft auch allein.
+
 ## Preise
 
 Grundwerte, im Spiel je nach Schwierigkeit anders.
@@ -102,6 +106,10 @@ Each fruit through the year: [apple](docs/bilder/11_jahreslauf_apfel.jpg), [pear
 10. **Finished goods:** stand in front of the building in small wooden crates, 50 liters in 24 bottles or 48 jars. You can carry the crates by hand and stack them. Any selling point that buys food on pallets takes juice and jam: in the base game the farmers market, the restaurant, the supermarket and the farmer kiosk, plus the fruit selling point.
 
 Also: info box at the tree, fell single trees, notices for missing fertilizer or full bins, reach collection points and meadow orchards on the map with Visit, settings for fruit yield (Low, Normal, High) and pickers (Off, On). In detail in game under ESC - Help - Fruit orchard.
+
+## Works well with the Farm Shop
+
+Fruit, juice and jam can also be sold right on your farm with my [Farm Shop](https://github.com/OGW-LBO/FS25_LivingFarmShop), a separate mod. It sells them for 40 % above the base price and takes loose fruit, full bins, juice and jam. If a product of the juice and jam workshop is set to distributing, the shop fetches it every hour. You do not need it, the orchard works just as well on its own.
 
 ## Prices
 
