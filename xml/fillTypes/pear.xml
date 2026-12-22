@@ -20,9 +20,9 @@
                 </factors>
             </economy>
             <image hud="textures/hud_fill_pear.png" />
-            <textures diffuse="textures/fillPlane_pear_diffuse.png" unitSize="1.05" blendContrast="0.2" noiseScale="0.5" porosityAtZeroRoughness="0.9" porosityAtFullRoughness="1"
-                      normal="textures/fillPlane_normal.png"
-                      height="textures/fillPlane_height.png"
+            <textures diffuse="textures/fillPlane_pear_diffuse.png" unitSize="0.75" blendContrast="0.2" noiseScale="0.5" porosityAtZeroRoughness="0.9" porosityAtFullRoughness="1"
+                      normal="textures/fillPlane_pear_normal.png"
+                      height="textures/fillPlane_pear_height.png"
                       displacement="$data/fillPlanes/potatoes_displacement.png" displacementMaxHeight="0.2" firmness="0.3" viscosity="0.5"
                       distance="textures/fillPlane_pearDistance_diffuse.png" />
         </fillType>

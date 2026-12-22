@@ -56,6 +56,7 @@ function OrchardSettingsEvent:run(connection)
         end
     elseif self.type == OrchardSettingsEvent.TYPE_REQUEST then
         connection:sendEvent(OrchardSettingsEvent.newSnapshot())
+        connection:sendEvent(OrchardHelpersEvent.newSnapshot())
     elseif self.type == OrchardSettingsEvent.TYPE_CHANGE then
         local isAdmin = getIsAdmin(connection)
         local hasChanged = isAdmin and OrchardSettings.changeOnServer(self.level)

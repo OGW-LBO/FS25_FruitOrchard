@@ -46,10 +46,6 @@ function OrchardCalendar.parsePeriods(text)
 end
 
 function OrchardCalendar.getCurrentPeriod()
-    if FruitOrchard.previewPeriod ~= nil then
-        return FruitOrchard.previewPeriod
-    end
-
     if OrchardTestHarvest.period ~= nil then
         return OrchardTestHarvest.period
     end
@@ -60,6 +56,14 @@ function OrchardCalendar.getCurrentPeriod()
     end
 
     return environment.currentPeriod
+end
+
+function OrchardCalendar.getVisualPeriod()
+    if FruitOrchard.previewPeriod ~= nil then
+        return FruitOrchard.previewPeriod
+    end
+
+    return OrchardCalendar.getCurrentPeriod()
 end
 
 function OrchardCalendar.getYieldFactor(age)
@@ -76,11 +80,34 @@ function OrchardCalendar.getScale(age)
     return OrchardCalendar.MIN_SCALE + (1 - OrchardCalendar.MIN_SCALE) * growth
 end
 
+-- Until the variety has flowered, its new foliage stays light: from the first green period up to and
+-- including its blossom period, without full summer leaves in between.
+function OrchardCalendar.getHasSpringFoliage(fruit, period)
+    if period == nil then
+        return false
+    end
+
+    for nextPeriod = period, OrchardCalendar.NUM_PERIODS do
+        if OrchardCalendar.LEAVES_BY_PERIOD[nextPeriod] ~= OrchardCalendar.LEAVES_GREEN then
+            return false
+        end
+        if fruit.blossomPeriods[nextPeriod] == true then
+            return true
+        end
+    end
+
+    return false
+end
+
 function OrchardCalendar.getVisualState(fruit, period, age)
     local isBearing = OrchardCalendar.getYieldFactor(age) > 0
+    local leaves = OrchardCalendar.LEAVES_BY_PERIOD[period] or OrchardCalendar.LEAVES_GREEN
+    if leaves == OrchardCalendar.LEAVES_GREEN and OrchardCalendar.getHasSpringFoliage(fruit, period) then
+        leaves = OrchardCalendar.LEAVES_GREEN_SPARSE
+    end
 
     return {
-        leaves = OrchardCalendar.LEAVES_BY_PERIOD[period] or OrchardCalendar.LEAVES_GREEN,
+        leaves = leaves,
         blossoms = isBearing and fruit.blossomPeriods[period] == true,
         youngFruits = isBearing and fruit.youngFruitPeriods[period] == true,
         ripeFruits = isBearing and fruit.ripePeriods[period] == true,

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<map>
+    <fillTypes>
+        <fillType name="ORCHARDGELLINGSUGAR" title="$l10n_fruitOrchard_fillType_gellingSugar" showOnPriceTable="false" isPalletType="true" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter="1.0" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="0.150" />
+            <image hud="textures/hud_fill_gellingSugar.png" />
+            <pallet filename="xml/products/sugarPallet.xml" />
+        </fillType>
+    </fillTypes>
+</map>

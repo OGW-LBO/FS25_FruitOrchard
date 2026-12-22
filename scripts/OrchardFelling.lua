@@ -3,6 +3,7 @@ OrchardFelling = {}
 OrchardFelling.SCAN_INTERVAL = 250
 OrchardFelling.REACH = 2.5
 OrchardFelling.BOUNDS_MARGIN = 3
+OrchardFelling.HINT_DURATION = 2000
 
 OrchardFelling.scanTimer = 0
 OrchardFelling.isScanning = false
@@ -17,6 +18,7 @@ function OrchardTreeActivatable.new()
 
     self.placeable = nil
     self.treeIndex = nil
+    self.mode = OrchardHandpicking.MODE_NONE
     self.activateText = ""
     self.isRegistered = false
 
@@ -38,7 +40,8 @@ function OrchardTreeActivatable:getTree()
 end
 
 function OrchardTreeActivatable:getIsActivatable()
-    return g_gui.currentGui == nil and self:getTree() ~= nil
+    return g_gui.currentGui == nil and self.mode ~= OrchardHandpicking.MODE_NONE and self:getTree() ~= nil
+        and not OrchardHandpicking.getIsDecantPreferred()
 end
 
 function OrchardTreeActivatable:getDistance(x, y, z)
@@ -57,6 +60,17 @@ function OrchardTreeActivatable:run()
         return
     end
 
+    local mode = OrchardHandpicking.getTreeMode(self.placeable, tree)
+    if mode == OrchardHandpicking.MODE_PICK then
+        OrchardHandpickEvent.sendPick(self.placeable, self.treeIndex)
+    elseif mode == OrchardHandpicking.MODE_FELL then
+        self:askToFell(tree)
+    elseif OrchardHandpicking.HINTS[mode] ~= nil then
+        g_currentMission:showBlinkingWarning(g_i18n:getText(OrchardHandpicking.HINTS[mode]), OrchardFelling.HINT_DURATION)
+    end
+end
+
+function OrchardTreeActivatable:askToFell(tree)
     local textKey = "fruitOrchard_dialog_fellTree"
     if self.placeable:getNumStandingOrchardTrees() <= 1 then
         textKey = "fruitOrchard_dialog_fellLastTree"
@@ -73,7 +87,8 @@ function OrchardTreeActivatable:onFellDialogClosed(yes)
 end
 
 function OrchardTreeActivatable:setTarget(placeable, treeIndex, tree)
-    if self.placeable == placeable and self.treeIndex == treeIndex then
+    local mode = placeable ~= nil and OrchardHandpicking.getTreeMode(placeable, tree) or OrchardHandpicking.MODE_NONE
+    if self.placeable == placeable and self.treeIndex == treeIndex and self.mode == mode then
         return
     end
 
@@ -85,9 +100,23 @@ function OrchardTreeActivatable:setTarget(placeable, treeIndex, tree)
 
     self.placeable = placeable
     self.treeIndex = treeIndex
-    self.activateText = string.format(g_i18n:getText("fruitOrchard_action_fellTree"), OrchardFelling.getTreeName(tree))
+    self.mode = mode
+    self.activateText = self:getActionText(tree)
     g_currentMission.activatableObjectsSystem:addActivatable(self)
     self.isRegistered = true
+end
+
+function OrchardTreeActivatable:getActionText(tree)
+    if OrchardHandpicking.HINTS[self.mode] ~= nil then
+        return g_i18n:getText(OrchardHandpicking.HINTS[self.mode])
+    end
+
+    if self.mode == OrchardHandpicking.MODE_PICK then
+        local fillType = g_fillTypeManager:getFillTypeByIndex(OrchardHarvest.getFillTypeIndex(tree.fruit))
+        return string.format(g_i18n:getText("fruitOrchard_action_pick"), fillType.title)
+    end
+
+    return string.format(g_i18n:getText("fruitOrchard_action_fellTree"), OrchardFelling.getTreeName(tree))
 end
 
 function OrchardTreeActivatable:clearTarget()
@@ -98,6 +127,7 @@ function OrchardTreeActivatable:clearTarget()
     self.isRegistered = false
     self.placeable = nil
     self.treeIndex = nil
+    self.mode = OrchardHandpicking.MODE_NONE
     self.activateText = ""
 end
 
@@ -167,10 +197,13 @@ function OrchardFelling.update(dt)
     end
 
     local placeable, treeIndex, tree = nil, nil, nil
+    local x, z = nil, nil
     if OrchardFelling.getIsPlayerOnFoot() then
-        local x, _, z = getWorldTranslation(g_localPlayer.rootNode)
+        local playerX, _, playerZ = getWorldTranslation(g_localPlayer.rootNode)
+        x, z = playerX, playerZ
         placeable, treeIndex, tree = OrchardFelling.findNearestTree(x, z)
     end
+    OrchardHandpicking.updateTarget(x, z)
     OrchardFelling.activatable:setTarget(placeable, treeIndex, tree)
 
     OrchardFelling.isScanning = false

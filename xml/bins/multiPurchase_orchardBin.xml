@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<vehicle type="multipleItemPurchase">
+    <annotation>FruitOrchard by OGW</annotation>
+
+    <storeData>
+        <name>$l10n_fruitOrchard_store_bin</name>
+        <specs>
+            <weight ignore="true"/>
+        </specs>
+        <functions>
+            <function>$l10n_fruitOrchard_function_bin</function>
+        </functions>
+        <image>$data/objects/pallets/fillablePallet/store_fillablePallet.png</image>
+        <price>150</price>
+        <allowLeasing>false</allowLeasing>
+        <canBeSold>false</canBeSold>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <category>pallets</category>
+        <financeCategory>OTHER</financeCategory>
+        <shopHeight>1.5</shopHeight>
+        <vertexBufferMemoryUsage>512</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>256</indexBufferMemoryUsage>
+        <textureMemoryUsage>65536</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+    </storeData>
+
+    <base>
+        <typeDesc>$l10n_typeDesc_pallet</typeDesc>
+        <filename>$data/objects/multiPurchaseItem/multiPurchaseItem.i3d</filename>
+        <size width="2.7" length="4.0" height="0.9" lengthOffset="0.0"/>
+        <input allowed="false"/>
+        <canBeReset>false</canBeReset>
+        <components>
+            <component centerOfMass="0 0.1 0" solverIterationCount="10" mass="100"/>
+        </components>
+        <showInVehicleMenu>false</showInVehicleMenu>
+        <mapHotspot available="false" />
+    </base>
+
+    <fillUnit>
+        <fillUnitConfigurations>
+            <fillUnitConfiguration>
+                <fillUnits>
+                    <fillUnit unitTextOverride="$l10n_unit_literShort" fillTypes="APPLE CHERRY PLUM PEAR QUINCE" capacity="1000"/>
+                </fillUnits>
+            </fillUnitConfiguration>
+        </fillUnitConfigurations>
+    </fillUnit>
+
+    <multipleItemPurchase filename="xml/bins/orchardBin.xml" isVehicle="true">
+        <offsets>
+            <offset amount="2" offset="0.65 0 0"/>
+            <offset amount="3" offset="0.65 0 0.5"/>
+            <offset amount="5" offset="0.65 0 1"/>
+            <offset amount="7" offset="0.65 0 1.5"/>
+        </offsets>
+        <itemPositions>
+            <itemPosition position="0 0 0" rotation="0 0 0"/>
+            <itemPosition position="-1.3 0 0" rotation="0 0 0"/>
+            <itemPosition position="0 0 -1" rotation="0 0 0"/>
+            <itemPosition position="-1.3 0 -1" rotation="0 0 0"/>
+            <itemPosition position="0 0 -2" rotation="0 0 0"/>
+            <itemPosition position="-1.3 0 -2" rotation="0 0 0"/>
+            <itemPosition position="0 0 -3" rotation="0 0 0"/>
+            <itemPosition position="-1.3 0 -3" rotation="0 0 0"/>
+        </itemPositions>
+    </multipleItemPurchase>
+
+    <multipleItemPurchaseAmountConfigurations>
+        <multipleItemPurchaseAmountConfiguration name="1" price="0"/>
+        <multipleItemPurchaseAmountConfiguration name="2" price="150"/>
+        <multipleItemPurchaseAmountConfiguration name="3" price="300"/>
+        <multipleItemPurchaseAmountConfiguration name="4" price="450"/>
+        <multipleItemPurchaseAmountConfiguration name="5" price="600"/>
+        <multipleItemPurchaseAmountConfiguration name="6" price="750"/>
+        <multipleItemPurchaseAmountConfiguration name="7" price="900"/>
+        <multipleItemPurchaseAmountConfiguration name="8" price="1050"/>
+    </multipleItemPurchaseAmountConfigurations>
+</vehicle>

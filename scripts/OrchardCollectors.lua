@@ -22,7 +22,7 @@ function OrchardCollectors.register(collector)
         collector:setCollectorOrder(OrchardCollectors.nextOrder)
     end
     if collector.isServer then
-        OrchardCollectors.assignName(collector)
+        OrchardCollectors.assignNumber(collector)
     end
     OrchardCollectors.version = OrchardCollectors.version + 1
 end
@@ -246,21 +246,38 @@ function OrchardCollectors.addPlacedNotices(collector)
     end
 end
 
-function OrchardCollectors.assignName(collector)
-    if collector.nameCustom ~= nil or not collector.canBeRenamed then
+function OrchardCollectors.getDefaultName(number)
+    return string.format("%s %d", g_i18n:getText("fruitOrchard_store_collector"), number)
+end
+
+-- Earlier versions stored the default name in the language of the server.
+function OrchardCollectors.convertStoredName(collector)
+    if collector.nameCustom == nil then
         return
     end
 
     local base = g_i18n:getText("fruitOrchard_store_collector")
     local pattern = "^" .. base:gsub("%p", "%%%0") .. " (%d+)$"
+    local number = tonumber(string.match(collector.nameCustom, pattern))
+    if number ~= nil then
+        collector.nameCustom = nil
+        collector:setCollectorNumber(number)
+    end
+end
+
+function OrchardCollectors.assignNumber(collector)
+    if collector:getCollectorNumber() == nil then
+        OrchardCollectors.convertStoredName(collector)
+    end
+    if collector:getCollectorNumber() ~= nil then
+        return
+    end
+
     local used = {}
     local farmId = collector:getOwnerFarmId()
     for other in pairs(OrchardCollectors.collectors) do
-        if other ~= collector and not other.isDeleted and other:getOwnerFarmId() == farmId and other.nameCustom ~= nil then
-            local number = tonumber(string.match(other.nameCustom, pattern))
-            if number ~= nil then
-                used[number] = true
-            end
+        if other ~= collector and not other.isDeleted and other:getOwnerFarmId() == farmId and other:getCollectorNumber() ~= nil then
+            used[other:getCollectorNumber()] = true
         end
     end
 
@@ -268,7 +285,7 @@ function OrchardCollectors.assignName(collector)
     while used[number] do
         number = number + 1
     end
-    collector:setName(string.format("%s %d", base, number), not g_currentMission.isMissionStarted)
+    collector:setCollectorNumber(number)
 end
 
 function OrchardCollectors.addTreeInfoLine(box, placeable)

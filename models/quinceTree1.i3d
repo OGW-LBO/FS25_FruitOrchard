@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="quinceTree1.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.14"/>
+  </Asset>
+
+  <Files>
+    <File fileId="1" filename="$data/maps/trees/americanElm/americanElmTrunk_diffuse.png"/>
+    <File fileId="6" filename="$data/maps/trees/americanElm/americanElmTrunk_height.png"/>
+    <File fileId="2" filename="$data/maps/trees/americanElm/americanElmTrunk_normal.png"/>
+    <File fileId="3" filename="$data/maps/trees/americanElm/americanElmTrunk_specular.png"/>
+    <File fileId="7" filename="$data/shaders/placeableShader.xml"/>
+    <File fileId="4" filename="$data/shaders/treeTrunkShader.xml"/>
+    <File fileId="17" filename="../textures/orchardFruitYoung_diffuse.png"/>
+    <File fileId="18" filename="../textures/orchardFruitYoung_specular.png"/>
+    <File fileId="11" filename="../textures/orchardLeaves_normal.png"/>
+    <File fileId="12" filename="../textures/orchardLeaves_specular.png"/>
+    <File fileId="16" filename="../textures/quinceBlossomSprigs_diffuse.png"/>
+    <File fileId="19" filename="../textures/quinceFruit_diffuse.png"/>
+    <File fileId="20" filename="../textures/quinceFruit_specular.png"/>
+    <File fileId="13" filename="../textures/quinceSprigsAutumn_diffuse.png"/>
+    <File fileId="14" filename="../textures/quinceSprigsSpring_diffuse.png"/>
+    <File fileId="10" filename="../textures/quinceSprigs_diffuse.png"/>
+    <File fileId="15" filename="../textures/sprigsWinter_diffuse.png"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="bark_mat" materialId="5" customShaderId="4" customShaderVariation="customParallax">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+      <Custommap name="mParallaxMap" fileId="6"/>
+      <CustomParameter name="windSnowLeafScale" value="1 0.35 1 0"/>
+    </Material>
+    <Material name="barkWind_mat" materialId="6" customShaderId="7" customShaderVariation="wind">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+      <CustomParameter name="snowScale" value="0.35"/>
+      <CustomParameter name="wetnessScale" value="0.35"/>
+      <CustomParameter name="windFrequency" value="1.2"/>
+    </Material>
+    <Material name="blossoms_mat" materialId="10" customShaderId="7" customShaderVariation="wind">
+      <Texture fileId="16"/>
+      <Normalmap fileId="11"/>
+      <Glossmap fileId="12"/>
+      <CustomParameter name="windFrequency" value="1.2"/>
+    </Material>
+    <Material name="fruit_mat" materialId="13" customShaderId="7" customShaderVariation="wind">
+      <Texture fileId="19"/>
+      <Normalmap fileId="11"/>
+      <Glossmap fileId="20"/>
+      <CustomParameter name="windFrequency" value="1.2"/>
+    </Material>
+    <Material name="fruitYoung_mat" materialId="12" customShaderId="7" customShaderVariation="wind">
+      <Texture fileId="17"/>
+      <Normalmap fileId="11"/>
+      <Glossmap fileId="18"/>
+      <CustomParameter name="windFrequency" value="1.2"/>
+    </Material>
+    <Material name="leaves_mat" materialId="7" customShaderId="7" customShaderVariation="wind">
+      <Texture fileId="10"/>
+      <Normalmap fileId="11"/>
+      <Glossmap fileId="12"/>
+      <CustomParameter name="windFrequency" value="1.2"/>
+    </Material>
+    <Material name="leavesAutumn_mat" materialId="8" customShaderId="7" customShaderVariation="wind">
+      <Texture fileId="13"/>
+      <Normalmap fileId="11"/>
+      <Glossmap fileId="12"/>
+      <CustomParameter name="windFrequency" value="1.2"/>
+    </Material>
+    <Material name="leavesSpring_mat" materialId="9" customShaderId="7" customShaderVariation="wind">
+      <Texture fileId="14"/>
+      <Normalmap fileId="11"/>
+      <Glossmap fileId="12"/>
+      <CustomParameter name="windFrequency" value="1.2"/>
+    </Material>
+    <Material name="twigsWinter_mat" materialId="11" customShaderId="7" customShaderVariation="wind">
+      <Texture fileId="15"/>
+      <Normalmap fileId="11"/>
+      <Glossmap fileId="12"/>
+      <CustomParameter name="windFrequency" value="1.2"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="quinceTree1.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="quinceTree1" clipDistance="400" nodeId="25">
+      <Shape name="trunk" shapeId="1" static="true" collisionFilterMask="0xfffffbff" nodeId="26" castsShadows="true" receiveShadows="true" materialIds="5"/>
+      <TransformGroup name="branchesLod" lodDistance="0 70" lodBlending="false" nodeId="27">
+        <Shape name="branches" shapeId="2" nodeId="28" castsShadows="true" receiveShadows="true" materialIds="6"/>
+        <Shape name="fillTwigs" shapeId="3" nodeId="29" castsShadows="true" receiveShadows="true" materialIds="6"/>
+        <Shape name="branchesFar" shapeId="4" nodeId="30" castsShadows="true" receiveShadows="true" materialIds="6"/>
+      </TransformGroup>
+      <TransformGroup name="leaves" nodeId="31">
+        <Shape name="leavesGreen" shapeId="5" nodeId="32" castsShadows="true" receiveShadows="true" materialIds="7"/>
+        <Shape name="leavesAutumn" shapeId="5" nodeId="33" castsShadows="true" receiveShadows="true" materialIds="8"/>
+        <Shape name="leavesGreenSparse" shapeId="6" nodeId="34" castsShadows="true" receiveShadows="true" materialIds="9"/>
+        <Shape name="leavesAutumnSparse" shapeId="6" nodeId="35" castsShadows="true" receiveShadows="true" materialIds="8"/>
+        <Shape name="twigsWinter" shapeId="7" nodeId="36" castsShadows="true" receiveShadows="true" materialIds="11"/>
+      </TransformGroup>
+      <Shape name="blossoms" shapeId="8" nodeId="37" castsShadows="true" receiveShadows="true" materialIds="10"/>
+      <Shape name="fruitsYoung" shapeId="9" clipDistance="45" nodeId="38" castsShadows="false" receiveShadows="true" materialIds="12"/>
+      <Shape name="fruitsRipe" shapeId="10" clipDistance="45" nodeId="39" castsShadows="false" receiveShadows="true" materialIds="13"/>
+    </TransformGroup>
+  </Scene>
+
+</i3D>

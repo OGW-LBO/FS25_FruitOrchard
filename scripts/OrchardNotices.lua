@@ -3,6 +3,7 @@ OrchardNotices = {}
 OrchardNotices.TYPE_CARE = 0
 OrchardNotices.TYPE_NO_BIN = 1
 OrchardNotices.TYPE_COLLECTOR = 2
+OrchardNotices.TYPE_BIN_WORN_OUT = 3
 
 OrchardNotices.noBinShown = {}
 
@@ -76,6 +77,23 @@ function OrchardNotices.send(placeable, noticeType, value)
 
     g_currentMission:broadcastEventToFarm(OrchardNoticeEvent.new(placeable, noticeType, value), farmId, false)
     OrchardNotices.show(placeable, noticeType, value)
+end
+
+function OrchardNotices.sendBinWornOut(farmId, isCrate)
+    local value = isCrate and 1 or 0
+    g_currentMission:broadcastEventToFarm(OrchardNoticeEvent.new(nil, OrchardNotices.TYPE_BIN_WORN_OUT, value), farmId, false)
+    if g_currentMission:getFarmId() == farmId then
+        OrchardNotices.showBinWornOut(isCrate)
+    end
+end
+
+function OrchardNotices.showBinWornOut(isCrate)
+    if g_dedicatedServer ~= nil or g_currentMission == nil then
+        return
+    end
+
+    local textKey = isCrate and "fruitOrchard_notice_crateWornOut" or "fruitOrchard_notice_binWornOut"
+    g_currentMission:addIngameNotification(FSBaseMission.INGAME_NOTIFICATION_INFO, g_i18n:getText(textKey))
 end
 
 function OrchardNotices.show(placeable, noticeType, value)

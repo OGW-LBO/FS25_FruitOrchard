@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<orchardProducts>
+    <product name="APPLEJUICE" fillTypeFile="xml/fillTypes/appleJuice.xml" />
+    <product name="PEARJUICE" fillTypeFile="xml/fillTypes/pearJuice.xml" />
+    <product name="QUINCEJUICE" fillTypeFile="xml/fillTypes/quinceJuice.xml" />
+    <product name="PLUMJUICE" fillTypeFile="xml/fillTypes/plumJuice.xml" />
+    <product name="CHERRYJUICE" fillTypeFile="xml/fillTypes/cherryJuice.xml" />
+    <product name="APPLEJAM" fillTypeFile="xml/fillTypes/appleJam.xml" />
+    <product name="PEARJAM" fillTypeFile="xml/fillTypes/pearJam.xml" />
+    <product name="QUINCEJAM" fillTypeFile="xml/fillTypes/quinceJam.xml" />
+    <product name="PLUMJAM" fillTypeFile="xml/fillTypes/plumJam.xml" />
+    <product name="CHERRYJAM" fillTypeFile="xml/fillTypes/cherryJam.xml" />
+    <supply name="ORCHARDGELLINGSUGAR" fillTypeFile="xml/fillTypes/gellingSugar.xml" />
+</orchardProducts>

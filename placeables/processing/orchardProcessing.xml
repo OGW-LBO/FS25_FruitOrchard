@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint">
+    <storeData>
+        <name>$l10n_fruitOrchard_store_processing</name>
+        <functions>
+            <function>$l10n_fruitOrchard_function_processing</function>
+        </functions>
+        <image>textures/store_orchardProcessing.png</image>
+        <price>12000</price>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <lifetime>1000</lifetime>
+        <dailyUpkeep>5</dailyUpkeep>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>factories</tab>
+        </brush>
+        <vertexBufferMemoryUsage>591204</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>59580</indexBufferMemoryUsage>
+        <textureMemoryUsage>30761948</textureMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>placeables/processing/orchardProcessing.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas>
+            <testArea startNode="testAreaStart01" endNode="testAreaEnd01" />
+            <testArea startNode="testAreaStart02" endNode="testAreaEnd02" />
+        </testAreas>
+        <sounds>
+            <place template="smallImp" />
+        </sounds>
+    </placement>
+
+    <clearAreas>
+        <clearArea startNode="clearAreaStart01" widthNode="clearAreaWidth01" heightNode="clearAreaHeight01" />
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="10" maxSlope="75" maxEdgeAngle="30">
+        <levelAreas>
+            <levelArea startNode="levelAreaStart01" widthNode="levelAreaWidth01" heightNode="levelAreaHeight01" groundType="asphalt" />
+        </levelAreas>
+        <paintAreas>
+            <paintArea startNode="paintAreaStart01" widthNode="paintAreaWidth01" heightNode="paintAreaHeight01" groundType="asphalt" />
+        </paintAreas>
+    </leveling>
+
+    <indoorAreas>
+        <indoorArea startNode="indoorAreaStart01" widthNode="indoorAreaWidth01" heightNode="indoorAreaHeight01" />
+    </indoorAreas>
+
+    <tipOcclusionUpdateAreas>
+        <tipOcclusionUpdateArea startNode="tipOcclusionUpdateAreaStart01" endNode="tipOcclusionUpdateAreaEnd01" />
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+            <updateArea startNode="tipOcclusionUpdateAreaStart01" endNode="tipOcclusionUpdateAreaEnd01" />
+        </updateAreas>
+    </ai>
+
+    <infoTrigger triggerNode="infoTrigger" />
+
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" linkNode="unloadTriggerMarker" teleportNode="playerTriggerMarker" />
+    </hotspots>
+
+    <triggerMarkers>
+        <triggerMarker node="warningStripes01" />
+        <triggerMarker node="warningStripes02" />
+        <triggerMarker node="unloadTriggerMarker" adjustToGround="true" filename="$data/shared/assets/marker/markerIconUnload.i3d" />
+        <triggerMarker node="playerTriggerMarker" adjustToGround="true" filename="$data/shared/assets/marker/markerIconWrench.i3d" />
+    </triggerMarkers>
+
+    <productionPoint>
+        <productions sharedThroughputCapacity="false">
+            <production id="appleJuice" name="$l10n_fruitOrchard_fillType_appleJuice" cyclesPerHour="1" costsPerActiveHour="2.5">
+                <inputs>
+                    <input fillType="APPLE" amount="100" />
+                </inputs>
+                <outputs>
+                    <output fillType="APPLEJUICE" amount="50" />
+                </outputs>
+            </production>
+            <production id="pearJuice" name="$l10n_fruitOrchard_fillType_pearJuice" cyclesPerHour="1" costsPerActiveHour="2.5">
+                <inputs>
+                    <input fillType="PEAR" amount="100" />
+                </inputs>
+                <outputs>
+                    <output fillType="PEARJUICE" amount="50" />
+                </outputs>
+            </production>
+            <production id="quinceJuice" name="$l10n_fruitOrchard_fillType_quinceJuice" cyclesPerHour="1" costsPerActiveHour="2.5">
+                <inputs>
+                    <input fillType="QUINCE" amount="100" />
+                </inputs>
+                <outputs>
+                    <output fillType="QUINCEJUICE" amount="50" />
+                </outputs>
+            </production>
+            <production id="plumJuice" name="$l10n_fruitOrchard_fillType_plumJuice" cyclesPerHour="1" costsPerActiveHour="2.5">
+                <inputs>
+                    <input fillType="PLUM" amount="100" />
+                </inputs>
+                <outputs>
+                    <output fillType="PLUMJUICE" amount="50" />
+                </outputs>
+            </production>
+            <production id="cherryJuice" name="$l10n_fruitOrchard_fillType_cherryJuice" cyclesPerHour="1" costsPerActiveHour="2.5">
+                <inputs>
+                    <input fillType="CHERRY" amount="100" />
+                </inputs>
+                <outputs>
+                    <output fillType="CHERRYJUICE" amount="50" />
+                </outputs>
+            </production>
+            <production id="appleJam" name="$l10n_fruitOrchard_fillType_appleJam" cyclesPerHour="1" costsPerActiveHour="2.5">
+                <inputs>
+                    <input fillType="APPLE" amount="100" />
+                    <input fillType="SUGAR" amount="50" />
+                </inputs>
+                <outputs>
+                    <output fillType="APPLEJAM" amount="100" />
+                </outputs>
+            </production>
+            <production id="pearJam" name="$l10n_fruitOrchard_fillType_pearJam" cyclesPerHour="1" costsPerActiveHour="2.5">
+                <inputs>
+                    <input fillType="PEAR" amount="100" />
+                    <input fillType="SUGAR" amount="50" />
+                </inputs>
+                <outputs>
+                    <output fillType="PEARJAM" amount="100" />
+                </outputs>
+            </production>
+            <production id="quinceJam" name="$l10n_fruitOrchard_fillType_quinceJam" cyclesPerHour="1" costsPerActiveHour="2.5">
+                <inputs>
+                    <input fillType="QUINCE" amount="100" />
+                    <input fillType="SUGAR" amount="50" />
+                </inputs>
+                <outputs>
+                    <output fillType="QUINCEJAM" amount="100" />
+                </outputs>
+            </production>
+            <production id="plumJam" name="$l10n_fruitOrchard_fillType_plumJam" cyclesPerHour="1" costsPerActiveHour="2.5">
+                <inputs>
+                    <input fillType="PLUM" amount="100" />
+                    <input fillType="SUGAR" amount="50" />
+                </inputs>
+                <outputs>
+                    <output fillType="PLUMJAM" amount="100" />
+                </outputs>
+            </production>
+            <production id="cherryJam" name="$l10n_fruitOrchard_fillType_cherryJam" cyclesPerHour="1" costsPerActiveHour="2.5">
+                <inputs>
+                    <input fillType="CHERRY" amount="100" />
+                    <input fillType="SUGAR" amount="50" />
+                </inputs>
+                <outputs>
+                    <output fillType="CHERRYJAM" amount="100" />
+                </outputs>
+            </production>
+        </productions>
+
+        <storage isExtension="false" fillLevelSyncThreshold="50">
+            <capacity fillType="APPLE" capacity="10000" />
+            <capacity fillType="PEAR" capacity="10000" />
+            <capacity fillType="QUINCE" capacity="10000" />
+            <capacity fillType="PLUM" capacity="10000" />
+            <capacity fillType="CHERRY" capacity="10000" />
+            <capacity fillType="SUGAR" capacity="5000" />
+            <capacity fillType="APPLEJUICE" capacity="5000" />
+            <capacity fillType="PEARJUICE" capacity="5000" />
+            <capacity fillType="QUINCEJUICE" capacity="5000" />
+            <capacity fillType="PLUMJUICE" capacity="5000" />
+            <capacity fillType="CHERRYJUICE" capacity="5000" />
+            <capacity fillType="APPLEJAM" capacity="5000" />
+            <capacity fillType="PEARJAM" capacity="5000" />
+            <capacity fillType="QUINCEJAM" capacity="5000" />
+            <capacity fillType="PLUMJAM" capacity="5000" />
+            <capacity fillType="CHERRYJAM" capacity="5000" />
+        </storage>
+
+        <sellingStation node="sellingStation" supportsExtension="false" allowMissions="false">
+            <unloadTrigger exactFillRootNode="exactFillNode" aiNode="unloadTriggerAINode" fillTypes="APPLE PEAR QUINCE PLUM CHERRY" />
+            <palletTrigger triggerNode="palletTrigger" fillTypes="APPLE PEAR QUINCE PLUM CHERRY SUGAR ORCHARDGELLINGSUGAR">
+                <fillTypeConversion incomingFillType="ORCHARDGELLINGSUGAR" outgoingFillType="SUGAR" ratio="1" />
+            </palletTrigger>
+        </sellingStation>
+
+        <palletSpawner>
+            <spawnPlaces>
+                <spawnPlace startNode="crateStart01" endNode="crateEnd01" />
+                <spawnPlace startNode="crateStart02" endNode="crateEnd02" />
+                <spawnPlace startNode="crateStart03" endNode="crateEnd03" />
+                <spawnPlace startNode="crateStart04" endNode="crateEnd04" />
+                <spawnPlace startNode="crateStart05" endNode="crateEnd05" />
+                <spawnPlace startNode="crateStart06" endNode="crateEnd06" />
+                <spawnPlace startNode="crateStart07" endNode="crateEnd07" />
+                <spawnPlace startNode="crateStart08" endNode="crateEnd08" />
+                <spawnPlace startNode="crateStart09" endNode="crateEnd09" />
+                <spawnPlace startNode="crateStart10" endNode="crateEnd10" />
+                <spawnPlace startNode="crateStart11" endNode="crateEnd11" />
+                <spawnPlace startNode="crateStart12" endNode="crateEnd12" />
+                <spawnPlace startNode="crateStart13" endNode="crateEnd13" />
+                <spawnPlace startNode="crateStart14" endNode="crateEnd14" />
+                <spawnPlace startNode="crateStart15" endNode="crateEnd15" />
+                <spawnPlace startNode="crateStart16" endNode="crateEnd16" />
+                <spawnPlace startNode="crateStart17" endNode="crateEnd17" />
+                <spawnPlace startNode="crateStart18" endNode="crateEnd18" />
+                <spawnPlace startNode="crateStart19" endNode="crateEnd19" />
+                <spawnPlace startNode="crateStart20" endNode="crateEnd20" />
+                <spawnPlace startNode="crateStart21" endNode="crateEnd21" />
+                <spawnPlace startNode="crateStart22" endNode="crateEnd22" />
+                <spawnPlace startNode="crateStart23" endNode="crateEnd23" />
+                <spawnPlace startNode="crateStart24" endNode="crateEnd24" />
+                <spawnPlace startNode="crateStart25" endNode="crateEnd25" />
+                <spawnPlace startNode="crateStart26" endNode="crateEnd26" />
+                <spawnPlace startNode="crateStart27" endNode="crateEnd27" />
+                <spawnPlace startNode="crateStart28" endNode="crateEnd28" />
+                <spawnPlace startNode="crateStart29" endNode="crateEnd29" />
+                <spawnPlace startNode="crateStart30" endNode="crateEnd30" />
+                <spawnPlace startNode="crateStart31" endNode="crateEnd31" />
+                <spawnPlace startNode="crateStart32" endNode="crateEnd32" />
+                <spawnPlace startNode="crateStart33" endNode="crateEnd33" />
+                <spawnPlace startNode="crateStart34" endNode="crateEnd34" />
+                <spawnPlace startNode="crateStart35" endNode="crateEnd35" />
+                <spawnPlace startNode="crateStart36" endNode="crateEnd36" />
+                <spawnPlace startNode="crateStart37" endNode="crateEnd37" />
+                <spawnPlace startNode="crateStart38" endNode="crateEnd38" />
+                <spawnPlace startNode="crateStart39" endNode="crateEnd39" />
+                <spawnPlace startNode="crateStart40" endNode="crateEnd40" />
+                <spawnPlace startNode="crateStart41" endNode="crateEnd41" />
+                <spawnPlace startNode="crateStart42" endNode="crateEnd42" />
+            </spawnPlaces>
+            <pallets>
+                <pallet filename="xml/products/appleJuiceCrate.xml" />
+                <pallet filename="xml/products/pearJuiceCrate.xml" />
+                <pallet filename="xml/products/quinceJuiceCrate.xml" />
+                <pallet filename="xml/products/plumJuiceCrate.xml" />
+                <pallet filename="xml/products/cherryJuiceCrate.xml" />
+                <pallet filename="xml/products/appleJamCrate.xml" />
+                <pallet filename="xml/products/pearJamCrate.xml" />
+                <pallet filename="xml/products/quinceJamCrate.xml" />
+                <pallet filename="xml/products/plumJamCrate.xml" />
+                <pallet filename="xml/products/cherryJamCrate.xml" />
+            </pallets>
+        </palletSpawner>
+
+        <playerTrigger node="playerTrigger" />
+
+        <sounds>
+            <idle template="placeableSmallIdleGeneric" linkNode="0&gt;" />
+            <active template="placeableSmallWorkGeneric" linkNode="0&gt;" />
+        </sounds>
+    </productionPoint>
+
+    <i3dMappings>
+        <i3dMapping id="orchardProcessing" node="0>" />
+        <i3dMapping id="clearAreaStart01" node="0>0|0" />
+        <i3dMapping id="clearAreaWidth01" node="0>0|0|0" />
+        <i3dMapping id="clearAreaHeight01" node="0>0|0|1" />
+        <i3dMapping id="levelAreaStart01" node="0>1|0" />
+        <i3dMapping id="levelAreaWidth01" node="0>1|0|0" />
+        <i3dMapping id="levelAreaHeight01" node="0>1|0|1" />
+        <i3dMapping id="paintAreaStart01" node="0>2|0" />
+        <i3dMapping id="paintAreaWidth01" node="0>2|0|0" />
+        <i3dMapping id="paintAreaHeight01" node="0>2|0|1" />
+        <i3dMapping id="indoorAreaStart01" node="0>3|0" />
+        <i3dMapping id="indoorAreaWidth01" node="0>3|0|0" />
+        <i3dMapping id="indoorAreaHeight01" node="0>3|0|1" />
+        <i3dMapping id="testAreaStart01" node="0>4|0" />
+        <i3dMapping id="testAreaEnd01" node="0>4|0|0" />
+        <i3dMapping id="testAreaStart02" node="0>4|1" />
+        <i3dMapping id="testAreaEnd02" node="0>4|1|0" />
+        <i3dMapping id="tipOcclusionUpdateAreaStart01" node="0>5|0" />
+        <i3dMapping id="tipOcclusionUpdateAreaEnd01" node="0>5|0|0" />
+        <i3dMapping id="infoTrigger" node="0>6" />
+        <i3dMapping id="sellingStation" node="0>7" />
+        <i3dMapping id="exactFillNode" node="0>7|0" />
+        <i3dMapping id="palletTrigger" node="0>7|1" />
+        <i3dMapping id="unloadTriggerMarker" node="0>7|2" />
+        <i3dMapping id="unloadTriggerAINode" node="0>7|3" />
+        <i3dMapping id="playerTrigger" node="0>8|0" />
+        <i3dMapping id="playerTriggerMarker" node="0>8|1" />
+        <i3dMapping id="crateStart01" node="0>9|0" />
+        <i3dMapping id="crateEnd01" node="0>9|0|0" />
+        <i3dMapping id="crateStart02" node="0>9|1" />
+        <i3dMapping id="crateEnd02" node="0>9|1|0" />
+        <i3dMapping id="crateStart03" node="0>9|2" />
+        <i3dMapping id="crateEnd03" node="0>9|2|0" />
+        <i3dMapping id="crateStart04" node="0>9|3" />
+        <i3dMapping id="crateEnd04" node="0>9|3|0" />
+        <i3dMapping id="crateStart05" node="0>9|4" />
+        <i3dMapping id="crateEnd05" node="0>9|4|0" />
+        <i3dMapping id="crateStart06" node="0>9|5" />
+        <i3dMapping id="crateEnd06" node="0>9|5|0" />
+        <i3dMapping id="crateStart07" node="0>9|6" />
+        <i3dMapping id="crateEnd07" node="0>9|6|0" />
+        <i3dMapping id="crateStart08" node="0>9|7" />
+        <i3dMapping id="crateEnd08" node="0>9|7|0" />
+        <i3dMapping id="crateStart09" node="0>9|8" />
+        <i3dMapping id="crateEnd09" node="0>9|8|0" />
+        <i3dMapping id="crateStart10" node="0>9|9" />
+        <i3dMapping id="crateEnd10" node="0>9|9|0" />
+        <i3dMapping id="crateStart11" node="0>9|10" />
+        <i3dMapping id="crateEnd11" node="0>9|10|0" />
+        <i3dMapping id="crateStart12" node="0>9|11" />
+        <i3dMapping id="crateEnd12" node="0>9|11|0" />
+        <i3dMapping id="crateStart13" node="0>9|12" />
+        <i3dMapping id="crateEnd13" node="0>9|12|0" />
+        <i3dMapping id="crateStart14" node="0>9|13" />
+        <i3dMapping id="crateEnd14" node="0>9|13|0" />
+        <i3dMapping id="crateStart15" node="0>9|14" />
+        <i3dMapping id="crateEnd15" node="0>9|14|0" />
+        <i3dMapping id="crateStart16" node="0>9|15" />
+        <i3dMapping id="crateEnd16" node="0>9|15|0" />
+        <i3dMapping id="crateStart17" node="0>9|16" />
+        <i3dMapping id="crateEnd17" node="0>9|16|0" />
+        <i3dMapping id="crateStart18" node="0>9|17" />
+        <i3dMapping id="crateEnd18" node="0>9|17|0" />
+        <i3dMapping id="crateStart19" node="0>9|18" />
+        <i3dMapping id="crateEnd19" node="0>9|18|0" />
+        <i3dMapping id="crateStart20" node="0>9|19" />
+        <i3dMapping id="crateEnd20" node="0>9|19|0" />
+        <i3dMapping id="crateStart21" node="0>9|20" />
+        <i3dMapping id="crateEnd21" node="0>9|20|0" />
+        <i3dMapping id="crateStart22" node="0>9|21" />
+        <i3dMapping id="crateEnd22" node="0>9|21|0" />
+        <i3dMapping id="crateStart23" node="0>9|22" />
+        <i3dMapping id="crateEnd23" node="0>9|22|0" />
+        <i3dMapping id="crateStart24" node="0>9|23" />
+        <i3dMapping id="crateEnd24" node="0>9|23|0" />
+        <i3dMapping id="crateStart25" node="0>9|24" />
+        <i3dMapping id="crateEnd25" node="0>9|24|0" />
+        <i3dMapping id="crateStart26" node="0>9|25" />
+        <i3dMapping id="crateEnd26" node="0>9|25|0" />
+        <i3dMapping id="crateStart27" node="0>9|26" />
+        <i3dMapping id="crateEnd27" node="0>9|26|0" />
+        <i3dMapping id="crateStart28" node="0>9|27" />
+        <i3dMapping id="crateEnd28" node="0>9|27|0" />
+        <i3dMapping id="crateStart29" node="0>9|28" />
+        <i3dMapping id="crateEnd29" node="0>9|28|0" />
+        <i3dMapping id="crateStart30" node="0>9|29" />
+        <i3dMapping id="crateEnd30" node="0>9|29|0" />
+        <i3dMapping id="crateStart31" node="0>9|30" />
+        <i3dMapping id="crateEnd31" node="0>9|30|0" />
+        <i3dMapping id="crateStart32" node="0>9|31" />
+        <i3dMapping id="crateEnd32" node="0>9|31|0" />
+        <i3dMapping id="crateStart33" node="0>9|32" />
+        <i3dMapping id="crateEnd33" node="0>9|32|0" />
+        <i3dMapping id="crateStart34" node="0>9|33" />
+        <i3dMapping id="crateEnd34" node="0>9|33|0" />
+        <i3dMapping id="crateStart35" node="0>9|34" />
+        <i3dMapping id="crateEnd35" node="0>9|34|0" />
+        <i3dMapping id="crateStart36" node="0>9|35" />
+        <i3dMapping id="crateEnd36" node="0>9|35|0" />
+        <i3dMapping id="crateStart37" node="0>9|36" />
+        <i3dMapping id="crateEnd37" node="0>9|36|0" />
+        <i3dMapping id="crateStart38" node="0>9|37" />
+        <i3dMapping id="crateEnd38" node="0>9|37|0" />
+        <i3dMapping id="crateStart39" node="0>9|38" />
+        <i3dMapping id="crateEnd39" node="0>9|38|0" />
+        <i3dMapping id="crateStart40" node="0>9|39" />
+        <i3dMapping id="crateEnd40" node="0>9|39|0" />
+        <i3dMapping id="crateStart41" node="0>9|40" />
+        <i3dMapping id="crateEnd41" node="0>9|40|0" />
+        <i3dMapping id="crateStart42" node="0>9|41" />
+        <i3dMapping id="crateEnd42" node="0>9|41|0" />
+        <i3dMapping id="warningStripes01" node="0>10|0" />
+        <i3dMapping id="warningStripes02" node="0>10|1" />
+    </i3dMappings>
+</placeable>

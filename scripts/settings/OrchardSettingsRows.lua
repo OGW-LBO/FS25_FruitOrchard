@@ -5,13 +5,14 @@ OrchardSettingsRows.MAX_ATTEMPTS = 60
 OrchardSettingsRows.numAttempts = 0
 OrchardSettingsRows.header = nil
 OrchardSettingsRows.row = nil
+OrchardSettingsRows.helpersRow = nil
+OrchardSettingsRows.helpersFarmId = nil
 OrchardSettingsRows.isHooked = false
-OrchardSettingsRows.loggedState = nil
 OrchardSettingsRows.canEdit = nil
 
-local function getTexts()
+local function getTexts(keys)
     local texts = {}
-    for index, key in ipairs(OrchardSettings.YIELD_TEXTS) do
+    for index, key in ipairs(keys) do
         texts[index] = g_i18n:getText(key)
     end
     return texts
@@ -36,39 +37,45 @@ local function createHeader(page, layout)
     return nil
 end
 
-local function createRow(page, layout)
+local function createRow(page, layout, name, textKeys, onClick)
     local box = page.multiVolumeVoiceBox:clone(layout)
     assignFocusIds(box)
-    box.id = "fruitOrchard_yieldBox"
+    box.id = "fruitOrchard_" .. name .. "Box"
 
     local option, title = box.elements[1], box.elements[2]
-    option.id = "fruitOrchard_yield"
+    option.id = "fruitOrchard_" .. name
     option.target = OrchardSettingsRows
     option.onClickCallback = function(_, state)
-        Logging.info("FruitOrchard: yield row clicked, new state %s", tostring(state))
-        OrchardSettings.requestChange(state)
+        onClick(state)
     end
-    option:setTexts(getTexts())
-    option.elements[1]:setText(g_i18n:getText("fruitOrchard_setting_yield_tooltip"))
-    title:setText(g_i18n:getText("fruitOrchard_setting_yield_title"))
+    option:setTexts(getTexts(textKeys))
+    option.elements[1]:setText(g_i18n:getText("fruitOrchard_setting_" .. name .. "_tooltip"))
+    title:setText(g_i18n:getText("fruitOrchard_setting_" .. name .. "_title"))
 
     table.insert(page.controlsList, box)
     return { box = box, option = option }
 end
 
+local function getRows()
+    return { OrchardSettingsRows.row, OrchardSettingsRows.helpersRow }
+end
+
 local function updateRowColor()
-    local row = OrchardSettingsRows.row
-    if row ~= nil then
-        row.box:setImageColor(nil, unpack(InGameMenuSettingsFrame.COLOR_ALTERNATING[true]))
+    for index, row in ipairs(getRows()) do
+        row.box:setImageColor(nil, unpack(InGameMenuSettingsFrame.COLOR_ALTERNATING[index % 2 == 1]))
     end
 end
 
 local function registerFocus()
-    local row = OrchardSettingsRows.row
     local data = FocusManager.currentFocusData
-    if row ~= nil and data ~= nil and data.idToElementMapping ~= nil
-            and data.idToElementMapping[row.box.focusId] == nil then
-        FocusManager:loadElementFromCustomValues(row.box, nil, nil, false, false)
+    if data == nil or data.idToElementMapping == nil then
+        return
+    end
+
+    for _, row in ipairs(getRows()) do
+        if data.idToElementMapping[row.box.focusId] == nil then
+            FocusManager:loadElementFromCustomValues(row.box, nil, nil, false, false)
+        end
     end
 end
 
@@ -83,29 +90,21 @@ function OrchardSettingsRows.refresh()
     row.option:setState(OrchardSettings.yieldLevel)
     row.option:setDisabled(not canEdit)
     row.option:setCanChangeState(canEdit)
-    OrchardSettingsRows.logState(canEdit)
+    OrchardSettingsRows.refreshHelpers()
 end
 
-function OrchardSettingsRows.logState(canEdit)
-    local row = OrchardSettingsRows.row
-    local parent = row.box.parent
-    local isAttached = false
-    if parent ~= nil and parent.elements ~= nil then
-        for _, element in ipairs(parent.elements) do
-            if element == row.box then
-                isAttached = true
-                break
-            end
-        end
+function OrchardSettingsRows.refreshHelpers()
+    local row = OrchardSettingsRows.helpersRow
+    if row == nil then
+        return
     end
 
-    local state = string.format("can edit %s, server %s, admin %s, level %d, row in menu %s, disabled %s",
-        tostring(canEdit), tostring(OrchardSettings.getIsServer()), tostring(g_currentMission ~= nil and g_currentMission.isMasterUser == true),
-        OrchardSettings.yieldLevel, tostring(isAttached), tostring(row.option.disabled))
-    if state ~= OrchardSettingsRows.loggedState then
-        OrchardSettingsRows.loggedState = state
-        Logging.info("FruitOrchard: yield row %s", state)
-    end
+    local farmId = OrchardHelpers.getLocalFarmId()
+    local canEdit = OrchardHelpers.getCanEdit()
+    OrchardSettingsRows.helpersFarmId = farmId
+    row.option:setState(OrchardHelpers.getState(farmId))
+    row.option:setDisabled(not canEdit)
+    row.option:setCanChangeState(canEdit)
 end
 
 function OrchardSettingsRows.create()
@@ -123,7 +122,8 @@ function OrchardSettingsRows.create()
     end
 
     OrchardSettingsRows.header:setText(g_i18n:getText("fruitOrchard_setting_section"))
-    OrchardSettingsRows.row = createRow(page, layout)
+    OrchardSettingsRows.row = createRow(page, layout, "yield", OrchardSettings.YIELD_TEXTS, OrchardSettings.requestChange)
+    OrchardSettingsRows.helpersRow = createRow(page, layout, "helpers", OrchardHelpers.TEXTS, OrchardHelpers.requestChange)
 
     updateRowColor()
     layout:invalidateLayout()
@@ -147,7 +147,8 @@ function OrchardSettingsRows.update()
     end
 
     if OrchardSettingsRows.header ~= nil then
-        if OrchardSettings.getCanEdit() ~= OrchardSettingsRows.canEdit then
+        if OrchardSettings.getCanEdit() ~= OrchardSettingsRows.canEdit
+            or OrchardHelpers.getLocalFarmId() ~= OrchardSettingsRows.helpersFarmId then
             OrchardSettingsRows.refresh()
         end
         return

@@ -6,7 +6,7 @@ PlaceableFruitOrchard.MAX_TREES = 255
 PlaceableFruitOrchard.SAVEGAME_VERSION = 4
 PlaceableFruitOrchard.PART_NAMES = {
     "fillTwigs", "leavesGreen", "leavesAutumn", "leavesGreenSparse", "leavesAutumnSparse", "blossoms", "fruitsYoung",
-    "fruitsRipe"
+    "fruitsRipe", "twigsWinter"
 }
 PlaceableFruitOrchard.missingFillTypesReported = false
 
@@ -178,7 +178,7 @@ function PlaceableFruitOrchard:onOrchardTreeI3DLoaded(i3dNode, failedReason, arg
         tree.parts[partName] = findChildByName(modelNode, partName)
     end
 
-    self:updateOrchardTreeVisual(tree, OrchardCalendar.getCurrentPeriod())
+    self:updateOrchardTreeVisual(tree, OrchardCalendar.getVisualPeriod())
     self:finishLoadingTask(args.loadingTask)
 end
 
@@ -242,7 +242,7 @@ function PlaceableFruitOrchard:updateOrchardVisuals()
         return
     end
 
-    local period = OrchardCalendar.getCurrentPeriod()
+    local period = OrchardCalendar.getVisualPeriod()
     for _, tree in ipairs(spec.trees) do
         self:updateOrchardTreeVisual(tree, period)
     end
@@ -270,11 +270,13 @@ function PlaceableFruitOrchard:updateOrchardTreeVisual(tree, period)
 
     local leaves = state.leaves
     local visibility = {
-        fillTwigs = leaves == OrchardCalendar.LEAVES_GREEN or leaves == OrchardCalendar.LEAVES_AUTUMN,
+        fillTwigs = leaves == OrchardCalendar.LEAVES_GREEN or leaves == OrchardCalendar.LEAVES_GREEN_SPARSE
+            or leaves == OrchardCalendar.LEAVES_AUTUMN,
         leavesGreen = leaves == OrchardCalendar.LEAVES_GREEN,
         leavesAutumn = leaves == OrchardCalendar.LEAVES_AUTUMN,
         leavesGreenSparse = leaves == OrchardCalendar.LEAVES_GREEN_SPARSE,
         leavesAutumnSparse = leaves == OrchardCalendar.LEAVES_AUTUMN_SPARSE,
+        twigsWinter = leaves == OrchardCalendar.LEAVES_NONE,
         blossoms = state.blossoms,
         fruitsYoung = state.youngFruits,
         fruitsRipe = OrchardHarvest.getHasRipeFruit(tree, period)
@@ -432,7 +434,7 @@ function PlaceableFruitOrchard:setOrchardTreeFruit(treeIndex, liters)
     if tree.fruitState ~= fruitState then
         tree.fruitState = fruitState
         self:raiseDirtyFlags(spec.fruitDirtyFlag)
-        self:updateOrchardTreeVisual(tree, OrchardCalendar.getCurrentPeriod())
+        self:updateOrchardTreeVisual(tree, OrchardCalendar.getVisualPeriod())
     elseif OrchardTreeState.getRemainingSteps(tree.remaining) ~= oldSteps then
         self:raiseDirtyFlags(spec.fruitDirtyFlag)
     end

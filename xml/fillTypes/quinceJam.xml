@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<map>
+    <fillTypes>
+        <fillType name="QUINCEJAM" title="$l10n_fruitOrchard_fillType_quinceJam" showOnPriceTable="true" isPalletType="true" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter="0.65" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="1.350">
+                <factors>
+                    <factor period="1" value="1.02" />
+                    <factor period="2" value="1.00" />
+                    <factor period="3" value="0.98" />
+                    <factor period="4" value="0.97" />
+                    <factor period="5" value="0.96" />
+                    <factor period="6" value="0.96" />
+                    <factor period="7" value="0.97" />
+                    <factor period="8" value="1.00" />
+                    <factor period="9" value="1.03" />
+                    <factor period="10" value="1.05" />
+                    <factor period="11" value="1.04" />
+                    <factor period="12" value="1.02" />
+                </factors>
+            </economy>
+            <image hud="textures/hud_fill_quinceJam.png" />
+            <pallet filename="xml/products/quinceJamCrate.xml" />
+        </fillType>
+    </fillTypes>
+    <fillTypeCategories>
+        <fillTypeCategory name="PRODUCT">QUINCEJAM</fillTypeCategory>
+        <fillTypeCategory name="SELLINGSTATION_PRODUCTSFOOD">QUINCEJAM</fillTypeCategory>
+    </fillTypeCategories>
+</map>

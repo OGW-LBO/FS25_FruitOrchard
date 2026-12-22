@@ -18,20 +18,28 @@ function OrchardNoticeEvent.new(placeable, noticeType, value)
 end
 
 function OrchardNoticeEvent:readStream(streamId, connection)
-    self.placeable = NetworkUtil.readNodeObject(streamId)
+    self.placeable = streamReadBool(streamId) and NetworkUtil.readNodeObject(streamId) or nil
     self.noticeType = streamReadUIntN(streamId, 2)
     self.value = streamReadUInt8(streamId)
     self:run(connection)
 end
 
 function OrchardNoticeEvent:writeStream(streamId, connection)
-    NetworkUtil.writeNodeObject(streamId, self.placeable)
+    if streamWriteBool(streamId, self.placeable ~= nil) then
+        NetworkUtil.writeNodeObject(streamId, self.placeable)
+    end
     streamWriteUIntN(streamId, self.noticeType, 2)
     streamWriteUInt8(streamId, self.value)
 end
 
 function OrchardNoticeEvent:run(connection)
-    if connection:getIsServer() then
+    if not connection:getIsServer() then
+        return
+    end
+
+    if self.noticeType == OrchardNotices.TYPE_BIN_WORN_OUT then
+        OrchardNotices.showBinWornOut(self.value == 1)
+    else
         OrchardNotices.show(self.placeable, self.noticeType, self.value)
     end
 end

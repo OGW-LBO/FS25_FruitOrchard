@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<placeable type="fruitOrchard">
+    <storeData>
+        <name>$l10n_fruitOrchard_store_quinceRow</name>
+        <functions>
+            <function>$l10n_fruitOrchard_function</function>
+        </functions>
+        <image>textures/store_quinceRow.png</image>
+        <price>1100</price>
+        <dailyUpkeep>2</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>decoration</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>cultivation</tab>
+        </brush>
+    </storeData>
+
+    <base>
+        <filename>placeables/row/orchardRow.i3d</filename>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas>
+            <testArea startNode="testAreaStart01" endNode="testAreaEnd01" />
+        </testAreas>
+        <sounds>
+            <place template="foliageBig" />
+        </sounds>
+    </placement>
+
+    <clearAreas/>
+
+    <leveling/>
+
+    <indoorAreas/>
+
+    <ai>
+        <updateAreas>
+            <updateArea startNode="testAreaStart01" endNode="testAreaEnd01" />
+        </updateAreas>
+    </ai>
+
+    <fruitOrchard>
+        <tree fruit="QUINCE" position="0.00 0 -22.50" rotY="212" />
+        <tree fruit="QUINCE" position="0.00 0 -17.50" rotY="180" />
+        <tree fruit="QUINCE" position="0.00 0 -12.50" rotY="96" />
+        <tree fruit="QUINCE" position="0.00 0 -7.50" rotY="346" />
+        <tree fruit="QUINCE" position="0.00 0 -2.50" rotY="82" />
+        <tree fruit="QUINCE" position="0.00 0 2.50" rotY="316" />
+        <tree fruit="QUINCE" position="0.00 0 7.50" rotY="235" />
+        <tree fruit="QUINCE" position="0.00 0 12.50" rotY="37" />
+        <tree fruit="QUINCE" position="0.00 0 17.50" rotY="36" />
+        <tree fruit="QUINCE" position="0.00 0 22.50" rotY="206" />
+    </fruitOrchard>
+
+    <i3dMappings>
+        <i3dMapping id="testAreaStart01" node="0>0|0" />
+        <i3dMapping id="testAreaEnd01" node="0>0|0|0" />
+    </i3dMappings>
+</placeable>

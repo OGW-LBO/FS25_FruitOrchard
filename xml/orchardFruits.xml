@@ -12,4 +12,7 @@
     <fruit name="PEAR" models="models/pearTree1.i3d models/pearTree2.i3d models/pearTree3.i3d" scale="1.00" yieldLiters="120" fillTypeFile="xml/fillTypes/pear.xml">
         <calendar blossomPeriods="2" youngFruitPeriods="3 4 5" ripePeriods="6 7" />
     </fruit>
+    <fruit name="QUINCE" models="models/quinceTree1.i3d models/quinceTree2.i3d models/quinceTree3.i3d" scale="1.00" yieldLiters="100" fillTypeFile="xml/fillTypes/quince.xml">
+        <calendar blossomPeriods="3" youngFruitPeriods="4 5 6 7" ripePeriods="8 9" />
+    </fruit>
 </orchardFruits>

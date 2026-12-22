@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
-<vehicle type="pallet">
+<vehicle type="orchardBin">
     <storeData>
         <name>$l10n_fruitOrchard_store_bin</name>
         <functions>
@@ -9,7 +9,7 @@
         <price>150</price>
         <category>pallets</category>
         <brand>NONE</brand>
-        <showInStore>true</showInStore>
+        <showInStore>false</showInStore>
         <canBeSold>true</canBeSold>
         <allowLeasing>false</allowLeasing>
         <financeCategory>OTHER</financeCategory>
@@ -38,7 +38,7 @@
         <fillUnitConfigurations>
             <fillUnitConfiguration>
                 <fillUnits removeVehicleIfEmpty="false">
-                    <fillUnit unitTextOverride="$l10n_unit_literShort" fillTypes="APPLE CHERRY PLUM PEAR" capacity="1000" ignoreFillLimit="true">
+                    <fillUnit unitTextOverride="$l10n_unit_literShort" fillTypes="APPLE CHERRY PLUM PEAR QUINCE" capacity="1000" ignoreFillLimit="true">
                         <exactFillRootNode node="exactFillRootNode" />
                     </fillUnit>
                 </fillUnits>
@@ -71,6 +71,8 @@
         <texture diffuse="$data/objects/pallets/shared/euroPallet/euroPalletMiddle_diffuse.dds"/>
         <texture diffuse="$data/objects/pallets/shared/euroPallet/euroPalletOld_diffuse.dds"/>
     </pallet>
+
+    <orchardBin fillings="20"/>
 
     <i3dMappings>
         <i3dMapping id="fillablePallet_main_component1" node="0>" />

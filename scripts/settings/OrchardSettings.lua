@@ -49,6 +49,7 @@ function OrchardSettings.load()
     end
 
     OrchardSettings.yieldLevel = OrchardSettings.sanitizeLevel(xmlFile:getInt(OrchardSettings.ROOT .. ".yieldLevel", OrchardSettings.DEFAULT_YIELD_LEVEL))
+    OrchardHelpers.load(xmlFile, OrchardSettings.ROOT .. ".helpers")
     xmlFile:delete()
 end
 
@@ -66,6 +67,7 @@ function OrchardSettings.save()
     end
 
     xmlFile:setInt(OrchardSettings.ROOT .. ".yieldLevel", OrchardSettings.yieldLevel)
+    OrchardHelpers.save(xmlFile, OrchardSettings.ROOT .. ".helpers")
     xmlFile:save()
     xmlFile:delete()
 end

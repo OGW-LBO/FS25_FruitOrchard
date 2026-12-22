@@ -58,16 +58,17 @@
             <fruitOrchardFruitConfiguration name="$l10n_fruitOrchard_fillType_cherry" fruit="CHERRY" saveId="CHERRY" />
             <fruitOrchardFruitConfiguration name="$l10n_fruitOrchard_fillType_plum" fruit="PLUM" saveId="PLUM" />
             <fruitOrchardFruitConfiguration name="$l10n_fruitOrchard_fillType_pear" fruit="PEAR" saveId="PEAR" />
+            <fruitOrchardFruitConfiguration name="$l10n_fruitOrchard_fillType_quince" fruit="QUINCE" saveId="QUINCE" />
         </fruitOrchardFruitConfigurations>
         <tree fruit="CHERRY" position="9.53 0 -14.98" rotY="115" />
         <tree fruit="APPLE" position="-1.71 0 -13.09" rotY="346" />
         <tree fruit="PEAR" position="-9.48 0 -9.71" rotY="54" />
         <tree fruit="PLUM" position="4.97 0 -8.12" rotY="183" />
-        <tree fruit="CHERRY" position="-2.25 0 -4.08" rotY="251" />
+        <tree fruit="QUINCE" position="-2.25 0 -4.08" rotY="251" />
         <tree fruit="CHERRY" position="4.91 0 0.01" rotY="125" />
         <tree fruit="APPLE" position="-8.98 0 0.73" rotY="88" />
         <tree fruit="PLUM" position="-1.86 0 5.01" rotY="189" />
-        <tree fruit="PLUM" position="9.24 0 6.76" rotY="89" />
+        <tree fruit="QUINCE" position="9.24 0 6.76" rotY="89" />
         <tree fruit="PEAR" position="-8.81 0 11.95" rotY="79" />
         <tree fruit="APPLE" position="1.77 0 12.80" rotY="62" />
         <tree fruit="PEAR" position="9.71 0 14.91" rotY="118" />

@@ -49,6 +49,11 @@
         </levelAreas>
     </leveling>
 
+    <tipOcclusionUpdateAreas>
+        <tipOcclusionUpdateArea startNode="testAreaStart01" endNode="testAreaEnd01" />
+        <tipOcclusionUpdateArea startNode="roofTestAreaStart01" endNode="roofTestAreaEnd01" />
+    </tipOcclusionUpdateAreas>
+
     <indoorAreas>
         <indoorArea startNode="indoorAreaStart01" widthNode="indoorAreaWidth01" heightNode="indoorAreaHeight01" />
     </indoorAreas>
@@ -64,7 +69,7 @@
         <hotspot type="UNLOADING" teleportNode="teleportNode" />
     </hotspots>
 
-    <orchardCollector collectNode="collectCenter" collectRadius="5" roofNode="roof">
+    <orchardCollector collectNode="collectCenter" collectRadius="5" roofNode="roof" deckNode="deck">
         <orchardCollectorRoofConfigurations title="$l10n_fruitOrchard_configuration_roof">
             <orchardCollectorRoofConfiguration name="$l10n_fruitOrchard_configuration_roofNone" isDefault="true" saveId="NONE" />
             <orchardCollectorRoofConfiguration name="$l10n_fruitOrchard_configuration_roofOn" roof="true" price="2500" dailyUpkeep="2" saveId="ROOF" />
@@ -81,6 +86,7 @@
         <i3dMapping id="testAreaStart01" node="0>2|0" />
         <i3dMapping id="testAreaEnd01" node="0>2|0|0" />
         <i3dMapping id="collectCenter" node="0>3" />
+        <i3dMapping id="deck" node="0>4" />
         <i3dMapping id="roof" node="0>7" />
         <i3dMapping id="roofClearAreaStart01" node="0>7|3|0" />
         <i3dMapping id="roofClearAreaWidth01" node="0>7|3|0|0" />

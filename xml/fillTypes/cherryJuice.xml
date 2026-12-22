@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<map>
+    <fillTypes>
+        <fillType name="CHERRYJUICE" title="$l10n_fruitOrchard_fillType_cherryJuice" showOnPriceTable="true" isPalletType="true" unitShort="$l10n_unit_literShort">
+            <physics massPerLiter="0.65" maxPhysicalSurfaceAngle="38" />
+            <economy pricePerLiter="3.000">
+                <factors>
+                    <factor period="1" value="0.98" />
+                    <factor period="2" value="1.00" />
+                    <factor period="3" value="1.02" />
+                    <factor period="4" value="1.04" />
+                    <factor period="5" value="1.05" />
+                    <factor period="6" value="1.04" />
+                    <factor period="7" value="1.00" />
+                    <factor period="8" value="0.97" />
+                    <factor period="9" value="0.96" />
+                    <factor period="10" value="0.97" />
+                    <factor period="11" value="0.98" />
+                    <factor period="12" value="0.99" />
+                </factors>
+            </economy>
+            <image hud="textures/hud_fill_cherryJuice.png" />
+            <pallet filename="xml/products/cherryJuiceCrate.xml" />
+        </fillType>
+    </fillTypes>
+    <fillTypeCategories>
+        <fillTypeCategory name="PRODUCT">CHERRYJUICE</fillTypeCategory>
+        <fillTypeCategory name="SELLINGSTATION_PRODUCTSFOOD">CHERRYJUICE</fillTypeCategory>
+    </fillTypeCategories>
+</map>

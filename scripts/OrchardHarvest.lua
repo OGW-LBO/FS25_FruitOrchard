@@ -117,7 +117,7 @@ function OrchardHarvest.collectBins()
     end
 
     for _, vehicle in pairs(vehicleSystem.vehicles) do
-        if vehicle.spec_pallet ~= nil and vehicle.spec_fillUnit ~= nil and not vehicle.isDeleted
+        if vehicle.spec_pallet ~= nil and vehicle.spec_fillUnit ~= nil and not vehicle.isDeleted and not OrchardBins.getIsCrate(vehicle)
             and vehicle.rootNode ~= nil and entityExists(vehicle.rootNode) then
             local x, _, z = getWorldTranslation(vehicle.rootNode)
             table.insert(bins, { vehicle = vehicle, x = x, z = z })
@@ -128,6 +128,10 @@ function OrchardHarvest.collectBins()
 end
 
 function OrchardHarvest.getBinFillUnit(vehicle, fillTypeIndex)
+    if OrchardBins.getIsWornOut(vehicle) then
+        return nil
+    end
+
     for fillUnitIndex, _ in ipairs(vehicle.spec_fillUnit.fillUnits) do
         local isSameFruit = vehicle:getFillUnitFillLevel(fillUnitIndex) <= 0 or vehicle:getFillUnitFillType(fillUnitIndex) == fillTypeIndex
         if isSameFruit and vehicle:getFillUnitAllowsFillType(fillUnitIndex, fillTypeIndex)
@@ -271,7 +275,8 @@ function OrchardHarvest.update(dt)
             Logging.warning("FruitOrchard: harvesting '%s' failed and is disabled for this orchard", tostring(placeable:getName()))
         end
 
-        if not OrchardHarvest.broken[placeable] and OrchardHarvest.getHasHangingFruit(placeable) then
+        if not OrchardHarvest.broken[placeable] and OrchardHelpers.getIsEnabled(placeable:getOwnerFarmId())
+            and OrchardHarvest.getHasHangingFruit(placeable) then
             bins = bins or OrchardHarvest.collectBins()
             OrchardHarvest.running[placeable] = true
             OrchardHarvest.pickPlaceable(placeable, bins, gameHours)
@@ -280,27 +285,36 @@ function OrchardHarvest.update(dt)
     end
 end
 
+function OrchardHarvest.getIsSellable(fillTypeIndex)
+    for _, placeable in ipairs(g_currentMission.placeableSystem.placeables) do
+        local spec = placeable.spec_sellingStation
+        local station = spec ~= nil and spec.sellingStation or nil
+        if station ~= nil and station.acceptedFillTypes ~= nil and station.acceptedFillTypes[fillTypeIndex] then
+            return true
+        end
+    end
+
+    return false
+end
+
 function OrchardHarvest.checkSellingStations()
     local placeableSystem = g_currentMission.placeableSystem
     if placeableSystem == nil or placeableSystem.placeables == nil then
         return
     end
 
-    for _, fruit in ipairs(FruitOrchard.fruitList) do
-        local fillTypeIndex = OrchardHarvest.getFillTypeIndex(fruit)
-        local isSellable = false
-        for _, placeable in ipairs(placeableSystem.placeables) do
-            local spec = placeable.spec_sellingStation
-            local station = spec ~= nil and spec.sellingStation or nil
-            if fillTypeIndex ~= nil and station ~= nil and station.acceptedFillTypes ~= nil and station.acceptedFillTypes[fillTypeIndex] then
-                isSellable = true
-                break
+    local missing = {}
+    for _, list in ipairs({FruitOrchard.fruitList, OrchardProducts.list}) do
+        for _, entry in ipairs(list) do
+            local fillTypeIndex = OrchardHarvest.getFillTypeIndex(entry)
+            if fillTypeIndex == nil or not OrchardHarvest.getIsSellable(fillTypeIndex) then
+                table.insert(missing, entry.name)
             end
         end
+    end
 
-        if not isSellable then
-            Logging.warning("FruitOrchard: no selling point on this map accepts %s, the fruit selling point from the shop takes it", fruit.name)
-        end
+    if #missing > 0 then
+        Logging.warning("FruitOrchard: no selling point on this map accepts %s, the fruit selling point from the shop takes them", table.concat(missing, ", "))
     end
 end
 

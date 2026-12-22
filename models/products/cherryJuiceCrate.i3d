@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="cherryJuiceCrate.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.14"/>
+  </Asset>
+
+  <Files>
+    <File fileId="2" filename="../../textures/orchardCrate_diffuse.png"/>
+    <File fileId="3" filename="../../textures/orchardCrate_normal.png"/>
+    <File fileId="4" filename="../../textures/orchardCrate_specular.png"/>
+    <File fileId="5" filename="../../textures/orchardProducts_diffuse.png"/>
+    <File fileId="6" filename="../../textures/orchardProducts_specular.png"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="crate_mat" materialId="5">
+      <Texture fileId="2"/>
+      <Normalmap fileId="3"/>
+      <Glossmap fileId="4"/>
+    </Material>
+    <Material name="hidden_mat" materialId="7" diffuseColor="0.501961 0.501961 0.501961 1">
+    </Material>
+    <Material name="products_mat" materialId="6">
+      <Texture fileId="5"/>
+      <Glossmap fileId="6"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="cherryJuiceCrate.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <Shape name="cherryJuiceCrate_main_component1" shapeId="1" dynamic="true" compound="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" staticFriction="1" dynamicFriction="1" clipDistance="150" nodeId="14" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="7">
+      <Shape name="beltMesh" shapeId="2" nodeId="15" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="7"/>
+      <TransformGroup name="visuals" lodDistance="0 15" nodeId="16">
+        <TransformGroup name="near" nodeId="17">
+          <Shape name="crate" shapeId="3" nodeId="18" castsShadows="true" receiveShadows="true" materialIds="5"/>
+          <TransformGroup name="rows" nodeId="19">
+            <Shape name="row1" translation="-0.23125 0 0" shapeId="4" nodeId="20" castsShadows="false" receiveShadows="true" materialIds="6"/>
+            <Shape name="row2" translation="-0.13875 0 0" rotation="0 180 0" shapeId="4" nodeId="21" castsShadows="false" receiveShadows="true" materialIds="6"/>
+            <Shape name="row3" translation="-0.04625 0 0" shapeId="4" nodeId="22" castsShadows="false" receiveShadows="true" materialIds="6"/>
+            <Shape name="row4" translation="0.04625 0 0" rotation="0 180 0" shapeId="4" nodeId="23" castsShadows="false" receiveShadows="true" materialIds="6"/>
+            <Shape name="row5" translation="0.13875 0 0" shapeId="4" nodeId="24" castsShadows="false" receiveShadows="true" materialIds="6"/>
+            <Shape name="row6" translation="0.23125 0 0" rotation="0 180 0" shapeId="4" nodeId="25" castsShadows="false" receiveShadows="true" materialIds="6"/>
+          </TransformGroup>
+        </TransformGroup>
+        <Shape name="far" shapeId="5" nodeId="26" castsShadows="true" receiveShadows="true" materialIds="6"/>
+      </TransformGroup>
+    </Shape>
+  </Scene>
+
+</i3D>

@@ -68,8 +68,8 @@
     </hotspots>
 
     <sellingStation appearsOnStats="true" litersForFullPriceDrop="2000" fullPriceRecoverHours="48" supportsExtension="false">
-        <unloadTrigger exactFillRootNode="exactFillRootNode" aiNode="unloadTriggerAINode" fillTypes="APPLE CHERRY PLUM PEAR"/>
-        <palletTrigger triggerNode="palletTrigger" aiNode="unloadTriggerAINode" fillTypes="APPLE CHERRY PLUM PEAR"/>
+        <unloadTrigger exactFillRootNode="exactFillRootNode" aiNode="unloadTriggerAINode" fillTypes="APPLE CHERRY PLUM PEAR QUINCE APPLEJUICE PEARJUICE QUINCEJUICE PLUMJUICE CHERRYJUICE APPLEJAM PEARJAM QUINCEJAM PLUMJAM CHERRYJAM"/>
+        <palletTrigger triggerNode="palletTrigger" aiNode="unloadTriggerAINode" fillTypes="APPLE CHERRY PLUM PEAR QUINCE APPLEJUICE PEARJUICE QUINCEJUICE PLUMJUICE CHERRYJUICE APPLEJAM PEARJAM QUINCEJAM PLUMJAM CHERRYJAM"/>
 
         <simpleFillplane node="fillplane_springOnion"   fillTypes="SPRING_ONION"/>
         <simpleFillplane node="fillplane_potato"        fillTypes="POTATO"/>

@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <modDesc descVersion="117" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://validation.gdn.giants-software.com/xml/fs25/modDesc.xsd">
     <author>OGW</author>
-    <version>1.0.0.0</version>
+    <version>1.3.0.0</version>
     <title>
         <de>Obstplantage</de>
         <en>Fruit Orchard</en>
         <fr>Verger</fr>
     </title>
     <description>
-        <de><![CDATA[Obstbäume für den eigenen Hof: Apfel, Kirsche, Pflaume und Birne als Einzelbaum, als Reihe mit 10 Bäumen oder als Streuobstwiese mit 6, 12 oder 24 Bäumen, gemischt oder nur mit einer Obstsorte. Das Obst wächst sichtbar am Baum und wird in Großkisten geerntet.
+        <de><![CDATA[Obstbäume für den eigenen Hof: Apfel, Kirsche, Pflaume, Birne und Quitte als Einzelbaum, als Reihe mit 10 Bäumen oder als Streuobstwiese mit 6, 12 oder 24 Bäumen, gemischt oder nur mit einer Obstsorte. Das Obst wächst sichtbar am Baum und wird in Großkisten geerntet. In der Mosterei und Hofküche machst du daraus auf Wunsch Saft und Marmelade.
 
 So funktioniert es:
 
 1. Bäume pflanzen
-Im Bauen-Menü unter Produktion, Anbau. Bei der Streuobstwiese wählst du beim Kauf die Sorte: gemischt oder nur Apfel, Kirsche, Pflaume oder Birne. Der Boden wird nicht eingeebnet, unter den Bäumen kannst du weiter mähen und düngen.
+Im Bauen-Menü unter Produktion, Anbau. Bei der Streuobstwiese wählst du beim Kauf die Sorte: gemischt oder nur Apfel, Kirsche, Pflaume, Birne oder Quitte. Der Boden wird nicht eingeebnet, unter den Bäumen kannst du weiter mähen und düngen.
 
 2. Wachsen lassen
 Junge Bäume starten klein und wachsen über drei Standjahre zu voller Größe. Der Ertrag wächst mit: etwa ein Drittel im ersten Jahr, gut zwei Drittel im zweiten, ab dem dritten Jahr voller Ertrag. Die Bäume folgen den Jahreszeiten mit Blüte, jungen Früchten, reifem Obst, Herbstlaub und kahlen Ästen im Winter.
@@ -22,45 +22,80 @@ Junge Bäume starten klein und wachsen über drei Standjahre zu voller Größe. 
 Von März bis September sinkt die Pflege jeden Monat. Mineraldünger, Flüssigdünger, Gülle, Mist oder Gärreste mit dem passenden Gerät über die Bäume ausbringen, dann steht die Pflege wieder auf voll. Kalk wirkt nicht. Ungepflegt trägt ein Baum nur die Hälfte. Ein Bienenstock aus dem Spiel in der Nähe bringt bis zu 10 % mehr Ertrag.
 
 4. Großkisten kaufen
-Die Obst-Großkiste gibt es im Shop unter Paletten. Sie fasst 1000 Liter und nimmt immer nur eine Sorte auf. Du kaufst sie einmal und benutzt sie immer wieder.
+Die Obst-Großkiste gibt es im Shop unter Paletten, 1 bis 8 Stück auf einmal. Sie fasst 1000 Liter und nimmt immer nur eine Sorte auf. Sie hält 20 Füllungen, also 20.000 Liter. Wie viel noch geht, zeigt das Info-Fenster an der Kiste. Ist sie verbraucht und leer, verschwindet sie mit einem Hinweis.
 
 5. Kisten aufstellen
-Stell die leeren Kisten in höchstens 5 m Abstand neben die Bäume. Zur Erntezeit pflücken die Erntehelfer von selbst und füllen die nächste Kiste zuerst. Sie bekommen dafür Lohn je Liter. Erntezeit: Kirschen im Juni und Juli, Pflaumen und Birnen im August und September, Äpfel im September und Oktober. Was am Ende der Erntezeit noch am Baum hängt, verdirbt.
+Stell die leeren Kisten in höchstens 5 m Abstand neben die Bäume. Zur Erntezeit pflücken die Erntehelfer von selbst und füllen die nächste Kiste zuerst. Sie bekommen dafür Lohn je Liter. Erntezeit: Kirschen im Juni und Juli, Pflaumen und Birnen im August und September, Äpfel im September und Oktober, Quitten im Oktober und November. Was am Ende der Erntezeit noch am Baum hängt, verdirbt.
+
+Oder selbst ernten, ohne Lohn: Erntehelfer unter Einstellungen, Obstplantage für deinen Hof ausschalten. Kleine Obstkiste (50 Liter, 15 €) aus dem Shop unter Paletten holen, von Hand an den reifen Baum tragen und die angezeigte Taste drücken. Jeder Druck pflückt 25 Liter. Die volle Kiste neben eine Großkiste stellen und mit derselben Taste umfüllen oder direkt zur Verkaufsstelle bringen. Steht keine kleine Kiste am Baum, pflückst du in die Großkiste. Solange die Helfer an sind, ernten nur sie.
 
 6. Oder die Obst-Sammelstelle nutzen
 Statt Kisten an jeden Baum zu stellen, setzt du eine Obst-Sammelstelle aus dem Bauen-Menü. Sie nimmt das Obst aller eigenen Anlagen auf, deren Rand höchstens 75 m entfernt ist. Die Kisten stellst du auf ihr Podest, dort werden sie je Sorte gefüllt. Kisten direkt am Baum werden zuerst gefüllt. Wahlweise mit hohem, offenem Satteldach: darunter bleibt es trocken, und Telelader oder Frontlader kommen bequem an die Kisten. Nach dem Setzen zeigt eine Meldung, welche Anlagen verbunden sind und wie weit die übrigen entfernt sind. Mehrere Sammelstellen sind möglich, jede Anlage bleibt bei der zuerst gesetzten in Reichweite.
 
 7. Verkaufen
-Volle Kisten zu einer Verkaufsstelle der Karte bringen, die Obst annimmt, und dort abstellen wie eine Palette. Hat die Karte keine, gibt es im Shop die Obst-Annahme. Bezahlt wird nur das Obst, die leere Kiste bleibt stehen.
+Volle Kisten zu einer Verkaufsstelle bringen und dort abstellen wie eine Palette. Auf den Karten aus dem Grundspiel nehmen Bauernmarkt, Restaurant und Supermarkt alle fünf Sorten an, auch die Quitte, ebenso der Bauernkiosk aus dem Bauen-Menü. Der Bauernkiosk zahlt 20 % mehr. Wo es auf anderen Karten geht, zeigt die Preisliste im Menü. Nimmt keine Verkaufsstelle Obst an, stellst du die Obst-Annahme auf. Sie steht im Bauen-Menü unter Produktion, Verkaufsstellen. Bezahlt wird nur das Obst, die leere Kiste bleibt stehen.
 
 8. Kiste zurückbringen
 Die leere Kiste wieder neben die Bäume oder auf die Sammelstelle stellen. Ab dann geht es von vorn los.
 
+9. Saft und Marmelade machen
+Die Mosterei und Hofküche steht im Bauen-Menü unter Produktion. Stell volle Obstkisten in das markierte Feld vor dem Tor oder kipp loses Obst dort ab. Das Obst kommt ins Lager, die Kisten bleiben stehen. Am Symbol mit dem Schraubenschlüssel öffnest du das Menü und schaltest die gewünschten Sorten ein:
+- Saft: Aus 2 Litern Obst wird 1 Liter Saft.
+- Marmelade: Aus 2 Litern Obst und 1 Liter Zucker werden 2 Liter Marmelade. Ein Gelierzucker für alle Sorten steht als Palette im Shop, eigener Zucker geht auch.
+Jede eingeschaltete Sorte verarbeitet 100 Liter Obst in der Stunde. Die fertige Ware steht danach vor dem Gebäude, in kleinen Holzkisten mit 24 Flaschen oder 48 Gläsern. Eine Kiste fasst 50 Liter, du kannst sie von Hand tragen und stapeln. Für 42 Kisten ist Platz, der Rest wartet im Lager. Saft und Marmelade nimmt jede Verkaufsstelle, die Lebensmittel auf Paletten kauft: auf den Karten aus dem Grundspiel Bauernmarkt, Restaurant und Supermarkt, dazu der Bauernkiosk und die Obst-Annahme. Die Kiste wird mitverkauft und verschwindet.
+
 Preise (Grundwerte, im Spiel je nach Schwierigkeit anders):
 - Kauf: Einzelbaum 120 €, Reihe mit 10 Bäumen 1.100 €, Streuobstwiese Klein 700 €, Mittel 1.400 €, Groß 2.800 €.
 - Unterhalt je Tag: Einzelbaum 1 €, Reihe 2 €, Streuobstwiese Klein 1 €, Mittel 2 €, Groß 4 €.
-- Obst-Großkiste 150 €, einmalig, ohne Unterhalt.
+- Obst-Großkiste 150 €, kleine Obstkiste 15 €, beide ohne Unterhalt und für 20 Füllungen.
 - Obst-Sammelstelle 1.500 €, mit Dach 4.000 €. Unterhalt 3 € je Tag, mit Dach 5 €.
 - Obst-Annahme 3.000 €, Unterhalt 10 € je Tag.
+- Mosterei und Hofküche 12.000 €, Unterhalt 5 € je Tag, dazu 2,50 € Betriebskosten je Stunde für jede laufende Sorte.
+- Gelierzucker je Palette mit 1.000 Litern: 500 € bei leichter, 650 € bei normaler und 800 € bei schwerer Wirtschaft.
 - Pflücklohn: 0,15 € je geerntetem Liter. Gebucht wird ab 20 €, der Rest beim Speichern.
-- Verkauf je 1000 Liter, also eine volle Kiste: Apfel 550 €, Birne 650 €, Pflaume 800 €, Kirsche 1.100 €. Je nach Monat bis 15 % mehr oder weniger, in der Erntezeit am niedrigsten.
-- Ertrag eines ausgewachsenen, gepflegten Baums im Jahr: Apfel 150 Liter, Birne 120, Pflaume 80, Kirsche 45. Mit der Einstellung Gering 70 %, mit Hoch 130 %.
+- Verkauf je 1000 Liter, also eine volle Kiste: Apfel 550 €, Birne 650 €, Quitte 750 €, Pflaume 800 €, Kirsche 1.100 €. Je nach Monat bis 15 % mehr oder weniger, in der Erntezeit am niedrigsten.
+- Ertrag eines ausgewachsenen, gepflegten Baums im Jahr: Apfel 150 Liter, Birne 120, Quitte 100, Pflaume 80, Kirsche 45. Mit der Einstellung Gering 70 %, mit Hoch 130 %.
 - Beispiel Apfelreihe, ausgewachsen und gedüngt: 1.500 Liter im Jahr bringen etwa 825 €, davon gehen 225 € Pflücklohn ab.
+- Saft je Kiste mit 50 Litern: Apfel 75 €, Birne 87,50 €, Quitte 102,50 €, Pflaume 107,50 €, Kirsche 150 €.
+- Marmelade je Kiste mit 50 Litern: Apfel 54 €, Birne 60 €, Quitte 67,50 €, Pflaume 70 €, Kirsche 90 €.
+- Beispiel Verarbeitung: 1.000 Liter Äpfel bringen als Obst 550 €, als Saft 725 € und als Marmelade 655 €. Betriebskosten und gekaufter Gelierzucker sind dabei schon abgezogen.
 
 Außerdem:
 - Zu Fuß am Baum zeigt eine Infobox Anlage, Standjahr, Pflege und Stand. Mit der angezeigten Taste lässt sich ein einzelner Baum fällen. Eine ganze Anlage verkaufst du im Bauen-Menü.
 - Hinweise oben rechts, wenn eine Anlage Dünger braucht oder für reifes Obst keine freie Kiste bereitsteht.
 - Sammelstelle und Streuobstwiesen stehen auf der Karte im ESC-Menü und lassen sich dort mit Besuchen direkt anspringen.
 - Einstellung Obstertrag (Gering, Normal, Hoch) unter Einstellungen, im Mehrspieler nur durch den Admin.
+- Einstellung Erntehelfer (Aus, An) unter Einstellungen, im Mehrspieler für jeden Hof einzeln.
 - Alles noch einmal im Spiel unter ESC, Hilfe, Obstplantage.
 
-Mod für den Landwirtschafts-Simulator 25. Läuft auf jeder Karte, im Einzelspieler, im Mehrspieler und auf dem Dedicated Server. Server und alle Spieler brauchen dieselbe Version.]]></de>
-        <en><![CDATA[Fruit trees for your farm: apple, cherry, plum and pear as a single tree, as a row of 10 trees or as a meadow orchard with 6, 12 or 24 trees, mixed or with a single fruit. The fruit grows visibly on the tree and is harvested into bins.
+Mod für den Landwirtschafts-Simulator 25. Läuft auf jeder Karte, im Einzelspieler, im Mehrspieler und auf dem Dedicated Server. Server und alle Spieler brauchen dieselbe Version.
+
+Changelog 1.3.0.0:
+- Saft und Marmelade: Die neue Mosterei und Hofküche verarbeitet alle fünf Obstsorten
+- Fertige Ware in kleinen Holzkisten mit Flaschen oder Gläsern, von Hand tragbar und stapelbar
+- Gelierzucker als Palette im Shop
+- Großkisten, kleine Obstkisten und Gelierzucker im Shop mit wählbarer Anzahl von 1 bis 8
+- Obst-Sammelstelle neu gebaut: einzelne Bretter, verwittertes Holz und Dachziegel, dazu Schmutz, Nässe und Schnee wie bei den Gebäuden im Grundspiel
+- Die Obst-Annahme nimmt auch Saft und Marmelade
+
+Changelog 1.2.0.0:
+- Selbst ernten ohne Lohn: kleine Obstkiste zum Tragen, pflücken und umfüllen per Taste
+- Erntehelfer je Hof abschaltbar
+- Großkiste und kleine Kiste halten 20 Füllungen, der Rest steht im Info-Fenster
+
+Changelog 1.1.0.0:
+- Neue Obstsorte Quitte: Einzelbaum, Baumreihe, eigene Sorte der Streuobstwiese und Teil der gemischten Wiese, Ernte im Oktober und November
+- Neues Laub, Herbstlaub, neue Blüten und Früchte für Apfel, Birne, Pflaume und Kirsche
+- Kistenfüllung neu: echte Früchtehaufen je Sorte in passender Größe
+- Neue Shop-Bilder
+
+Aktuelle Fassung und Fehlermeldungen: github.com/OGW-LBO/FS25_FruitOrchard]]></de>
+        <en><![CDATA[Fruit trees for your farm: apple, cherry, plum, pear and quince as a single tree, as a row of 10 trees or as a meadow orchard with 6, 12 or 24 trees, mixed or with a single fruit. The fruit grows visibly on the tree and is harvested into bins. If you like, the juice and jam workshop turns it into juice and jam.
 
 How it works:
 
 1. Plant trees
-In the construction menu under Production, Cultivation. For the meadow orchard you choose the fruit when buying: mixed or only apple, cherry, plum or pear. The ground is not leveled, you can keep mowing and fertilizing under the trees.
+In the construction menu under Production, Cultivation. For the meadow orchard you choose the fruit when buying: mixed or only apple, cherry, plum, pear or quince. The ground is not leveled, you can keep mowing and fertilizing under the trees.
 
 2. Let them grow
 Young trees start small and grow to full size over three years. The yield grows with them: about a third in the first year, two thirds in the second, full yield from the third year on. The trees follow the seasons with blossom, young fruit, ripe fruit, autumn leaves and bare branches in winter.
@@ -69,45 +104,80 @@ Young trees start small and grow to full size over three years. The yield grows 
 From March to September the care level drops every month. Spread mineral fertilizer, liquid fertilizer, slurry, manure or digestate over the trees with the matching machine and the care is full again. Lime has no effect. Without care a tree bears only half. A beehive from the game nearby adds up to 10 % yield.
 
 4. Buy bins
-The fruit bin is in the shop under Pallets. It holds 1000 liters and always takes only one fruit. You buy it once and use it again and again.
+The fruit bin is in the shop under Pallets, 1 to 8 at a time. It holds 1000 liters and always takes only one fruit. It lasts for 20 fillings, that is 20,000 liters. The info box at the bin shows how many are left. Once it is worn out and empty, it disappears with a notice.
 
 5. Place the bins
-Put the empty bins within 5 m of the trees. At harvest time the pickers work by themselves and fill the nearest bin first. They are paid per liter. Harvest time: cherries in June and July, plums and pears in August and September, apples in September and October. Fruit still on the tree at the end of the harvest time spoils.
+Put the empty bins within 5 m of the trees. At harvest time the pickers work by themselves and fill the nearest bin first. They are paid per liter. Harvest time: cherries in June and July, plums and pears in August and September, apples in September and October, quinces in October and November. Fruit still on the tree at the end of the harvest time spoils.
+
+Or pick by hand, without wages: switch off the pickers for your farm in the settings under Fruit orchard. Get a small fruit crate (50 liters, 15 €) from the shop under Pallets, carry it to the ripe tree and press the shown key. Each press picks 25 liters. Put the full crate next to a fruit bin and empty it into the bin with the same key, or bring it straight to a selling point. Without a small crate at the tree, you pick into the fruit bin. While the pickers are on, only they harvest.
 
 6. Or use the fruit collection point
 Instead of placing bins at every tree, set up a fruit collection point from the construction menu. It takes the fruit of all own orchards whose edge is up to 75 m away. Put the bins on its platform, they are filled by fruit there. Bins right at a tree are filled first. Optionally with a high, open gable roof: it stays dry underneath and telehandlers or front loaders reach the bins easily. After placing, a notice shows which orchards are linked and how far away the others are. Several collection points are possible, each orchard stays with the first one placed in range.
 
 7. Sell
-Bring full bins to a selling point of the map that takes fruit and drop them like a pallet. If the map has none, the fruit selling point is in the shop. Only the fruit is paid, the empty bin stays.
+Bring full bins to a selling point and drop them like a pallet. On the base game maps, the farmers market, the restaurant and the supermarket take all five fruits, quince included, and so does the farmer kiosk from the construction menu. The farmer kiosk pays 20 % more. On other maps, the price list in the menu shows where fruit is taken. If no selling point takes fruit, set up the fruit selling point. It is in the construction menu under Production, Selling Points. Only the fruit is paid, the empty bin stays.
 
 8. Bring the bin back
 Put the empty bin next to the trees or on the collection point again, and it starts over.
 
+9. Make juice and jam
+The juice and jam workshop is in the construction menu under Production. Put full fruit bins or crates into the marked area in front of the gate or tip loose fruit there. The fruit goes into the storage, the bins stay. At the wrench symbol you open the menu and switch on the products you want:
+- Juice: 2 liters of fruit make 1 liter of juice.
+- Jam: 2 liters of fruit and 1 liter of sugar make 2 liters of jam. One jam sugar for all kinds comes on a pallet from the shop, your own sugar works as well.
+Each product switched on uses 100 liters of fruit per hour. The finished goods then stand in front of the building, in small wooden crates with 24 bottles or 48 jars. A crate holds 50 liters, you can carry it by hand and stack it. There is room for 42 crates, the rest waits in the storage. Any selling point that buys food on pallets takes juice and jam: on the base game maps the farmers market, the restaurant and the supermarket, plus the farmer kiosk and the fruit selling point. The crate is sold with the goods and disappears.
+
 Prices (base values, in game they change with the difficulty):
 - Buying: single tree 120 €, row of 10 trees 1,100 €, meadow orchard small 700 €, medium 1,400 €, large 2,800 €.
 - Upkeep per day: single tree 1 €, row 2 €, meadow orchard small 1 €, medium 2 €, large 4 €.
-- Fruit bin 150 €, once, no upkeep.
+- Fruit bin 150 €, small fruit crate 15 €, both without upkeep and good for 20 fillings.
 - Fruit collection point 1,500 €, with roof 4,000 €. Upkeep 3 € per day, with roof 5 €.
 - Fruit selling point 3,000 €, upkeep 10 € per day.
+- Juice and jam workshop 12,000 €, upkeep 5 € per day, plus 2.50 € running costs per hour for each running product.
+- Jam sugar per pallet with 1,000 liters: 500 € with easy, 650 € with normal and 800 € with hard economy.
 - Picking wage: 0.15 € per harvested liter. It is booked from 20 € on, the rest when saving.
-- Selling per 1000 liters, one full bin: apple 550 €, pear 650 €, plum 800 €, cherry 1,100 €. Up to 15 % more or less depending on the month, lowest at harvest time.
-- Yearly yield of a full-grown tree in good care: apple 150 liters, pear 120, plum 80, cherry 45. With the setting Low 70 %, with High 130 %.
+- Selling per 1000 liters, one full bin: apple 550 €, pear 650 €, quince 750 €, plum 800 €, cherry 1,100 €. Up to 15 % more or less depending on the month, lowest at harvest time.
+- Yearly yield of a full-grown tree in good care: apple 150 liters, pear 120, quince 100, plum 80, cherry 45. With the setting Low 70 %, with High 130 %.
 - Example apple row, full-grown and fertilized: 1,500 liters a year bring about 825 €, minus 225 € picking wage.
+- Juice per crate with 50 liters: apple 75 €, pear 87.50 €, quince 102.50 €, plum 107.50 €, cherry 150 €.
+- Jam per crate with 50 liters: apple 54 €, pear 60 €, quince 67.50 €, plum 70 €, cherry 90 €.
+- Example processing: 1,000 liters of apples bring 550 € as fruit, 725 € as juice and 655 € as jam. Running costs and bought jam sugar are already deducted.
 
 Also:
 - On foot at a tree, an info box shows the orchard, year, care and status. Single trees can be felled with the shown key. A whole orchard is sold in the construction menu.
 - Notices in the top right when an orchard needs fertilizer or no free bin is there for ripe fruit.
 - Collection points and meadow orchards are on the map in the ESC menu and can be reached directly with Visit.
 - Fruit yield setting (Low, Normal, High) in the settings, in multiplayer for the admin only.
+- Pickers setting (Off, On) in the settings, in multiplayer for each farm on its own.
 - Everything again in game under ESC, Help, Fruit orchard.
 
-Mod for Farming Simulator 25. Works on any map, in single player, multiplayer and on dedicated servers. The server and all players need the same version.]]></en>
-        <fr><![CDATA[Des arbres fruitiers pour votre ferme : pommier, cerisier, prunier et poirier, en arbre seul, en rangée de 10 arbres ou en verger haute tige de 6, 12 ou 24 arbres, mélangé ou d'une seule espèce. Les fruits poussent visiblement sur l'arbre et sont récoltés dans des palox.
+Mod for Farming Simulator 25. Works on any map, in single player, multiplayer and on dedicated servers. The server and all players need the same version.
+
+Changelog 1.3.0.0:
+- Juice and jam: the new juice and jam workshop processes all five fruits
+- Finished goods in small wooden crates with bottles or jars, to carry by hand and to stack
+- Jam sugar on a pallet in the shop
+- Fruit bins, small fruit crates and jam sugar in the shop with a selectable amount from 1 to 8
+- Fruit collection point rebuilt: single planks, weathered wood and roof tiles, with dirt, wetness and snow like the base game buildings
+- The fruit selling point also takes juice and jam
+
+Changelog 1.2.0.0:
+- Pick by hand without wages: small fruit crate to carry, picking and emptying with one key
+- Pickers can be switched off for each farm
+- Fruit bin and small crate last for 20 fillings, the info box shows what is left
+
+Changelog 1.1.0.0:
+- New fruit quince: single tree, tree row, own fruit of the meadow orchard and part of the mixed meadow, harvest in October and November
+- New leaves, autumn leaves, blossoms and fruit for apple, pear, plum and cherry
+- New bin filling: real fruit heaps per fruit in the right size
+- New shop images
+
+Latest version and bug reports: github.com/OGW-LBO/FS25_FruitOrchard]]></en>
+        <fr><![CDATA[Des arbres fruitiers pour votre ferme : pommier, cerisier, prunier, poirier et cognassier, en arbre seul, en rangée de 10 arbres ou en verger haute tige de 6, 12 ou 24 arbres, mélangé ou d'une seule espèce. Les fruits poussent visiblement sur l'arbre et sont récoltés dans des palox. L'atelier de jus et confitures les transforme, si vous le souhaitez, en jus et confitures.
 
 Comment ça marche :
 
 1. Planter
-Dans le menu de construction sous Production, Culture. Pour le verger haute tige, l'espèce se choisit à l'achat : mélangé ou seulement pommier, cerisier, prunier ou poirier. Le sol n'est pas nivelé, vous pouvez continuer à faucher et fertiliser sous les arbres.
+Dans le menu de construction sous Production, Culture. Pour le verger haute tige, l'espèce se choisit à l'achat : mélangé ou seulement pommier, cerisier, prunier, poirier ou cognassier. Le sol n'est pas nivelé, vous pouvez continuer à faucher et fertiliser sous les arbres.
 
 2. Laisser pousser
 Les jeunes arbres commencent petits et atteignent leur taille adulte en trois ans. Le rendement suit : environ un tiers la première année, deux tiers la deuxième, rendement complet dès la troisième. Les arbres suivent les saisons : floraison, jeunes fruits, fruits mûrs, feuillage d'automne et branches nues en hiver.
@@ -116,39 +186,74 @@ Les jeunes arbres commencent petits et atteignent leur taille adulte en trois an
 De mars à septembre, l'entretien baisse chaque mois. Épandre de l'engrais minéral, de l'engrais liquide, du lisier, du fumier ou du digestat sur les arbres avec la machine adaptée remet l'entretien au maximum. La chaux n'a pas d'effet. Sans entretien, un arbre ne porte que la moitié. Une ruche du jeu à proximité apporte jusqu'à 10 % de rendement en plus.
 
 4. Acheter des palox
-Le palox à fruits se trouve dans la boutique sous Palettes. Il contient 1000 litres et ne prend qu'une seule espèce. Vous l'achetez une fois et le réutilisez sans cesse.
+Le palox à fruits se trouve dans la boutique sous Palettes, de 1 à 8 à la fois. Il contient 1000 litres et ne prend qu'une seule espèce. Il tient 20 remplissages, soit 20 000 litres. La fenêtre d'info du palox indique combien il en reste. Une fois usé et vide, il disparaît avec un message.
 
 5. Poser les palox
-Posez les palox vides à moins de 5 m des arbres. À la récolte, les cueilleurs travaillent seuls et remplissent d'abord le palox le plus proche. Ils sont payés au litre. Récolte : cerises en juin et juillet, prunes et poires en août et septembre, pommes en septembre et octobre. Les fruits encore sur l'arbre à la fin de la récolte sont perdus.
+Posez les palox vides à moins de 5 m des arbres. À la récolte, les cueilleurs travaillent seuls et remplissent d'abord le palox le plus proche. Ils sont payés au litre. Récolte : cerises en juin et juillet, prunes et poires en août et septembre, pommes en septembre et octobre, coings en octobre et novembre. Les fruits encore sur l'arbre à la fin de la récolte sont perdus.
+
+Ou cueillir soi-même, sans salaire : désactivez les cueilleurs pour votre ferme dans les paramètres sous Verger. Prenez une petite caisse à fruits (50 litres, 15 €) dans la boutique sous Palettes, portez-la à la main près de l'arbre mûr et appuyez sur la touche affichée. Chaque appui cueille 25 litres. Posez la caisse pleine à côté d'un palox et videz-la dedans avec la même touche, ou portez-la directement au point de vente. Sans petite caisse près de l'arbre, vous cueillez dans le palox. Tant que les cueilleurs sont activés, eux seuls récoltent.
 
 6. Ou utiliser le point de collecte
 Au lieu de poser des palox à chaque arbre, installez un point de collecte de fruits depuis le menu de construction. Il reçoit les fruits de tous vos vergers dont le bord est à 75 m au plus. Posez les palox sur son plancher, ils y sont remplis par espèce. Les palox posés près d'un arbre sont remplis en premier. En option avec un toit à deux pans haut et ouvert : dessous, tout reste au sec et télescopiques ou chargeurs frontaux accèdent facilement aux palox. Après la pose, un message indique les vergers reliés et la distance des autres. Plusieurs points de collecte sont possibles, chaque verger reste lié au premier posé à portée.
 
 7. Vendre
-Amenez les palox pleins à un point de vente de la carte qui accepte les fruits et déposez-les comme une palette. Si la carte n'en a pas, le point de vente de fruits est dans la boutique. Seuls les fruits sont payés, le palox vide reste sur place.
+Amenez les palox pleins à un point de vente et déposez-les comme une palette. Sur les cartes du jeu de base, le marché fermier, le restaurant et le supermarché acceptent les cinq fruits, coing compris, tout comme le kiosque fermier du menu de construction. Le kiosque fermier paie 20 % de plus. Sur les autres cartes, la liste des prix du menu indique où les fruits sont acceptés. Si aucun point de vente n'accepte les fruits, installez le point de vente de fruits. Il se trouve dans le menu de construction sous Production, Points de vente. Seuls les fruits sont payés, le palox vide reste sur place.
 
 8. Ramener le palox
 Reposez le palox vide près des arbres ou sur le point de collecte, et tout recommence.
 
+9. Faire du jus et des confitures
+L'atelier de jus et confitures se trouve dans le menu de construction sous Production. Posez les palox ou caisses de fruits pleins dans la zone marquée devant la porte ou déversez-y des fruits en vrac. Les fruits vont dans le stock, les palox restent sur place. Au symbole de la clé, vous ouvrez le menu et activez les produits voulus :
+- Jus : 2 litres de fruits donnent 1 litre de jus.
+- Confiture : 2 litres de fruits et 1 litre de sucre donnent 2 litres de confiture. Un seul sucre gélifiant pour toutes les sortes se vend en palette dans la boutique, votre propre sucre convient aussi.
+Chaque produit activé transforme 100 litres de fruits par heure. Les produits finis attendent ensuite devant le bâtiment, dans de petites caisses en bois de 24 bouteilles ou 48 pots. Une caisse contient 50 litres, vous pouvez la porter à la main et l'empiler. Il y a de la place pour 42 caisses, le reste attend dans le stock. Tout point de vente qui achète des aliments sur palettes prend le jus et les confitures : sur les cartes du jeu de base le marché fermier, le restaurant et le supermarché, ainsi que le kiosque fermier et le point de vente de fruits. La caisse est vendue avec les produits et disparaît.
+
 Prix (valeurs de base, en jeu ils varient selon la difficulté) :
 - Achat : arbre seul 120 €, rangée de 10 arbres 1 100 €, verger haute tige petit 700 €, moyen 1 400 €, grand 2 800 €.
 - Entretien par jour : arbre seul 1 €, rangée 2 €, verger haute tige petit 1 €, moyen 2 €, grand 4 €.
-- Palox à fruits 150 €, une seule fois, sans entretien.
+- Palox à fruits 150 €, petite caisse à fruits 15 €, les deux sans entretien et pour 20 remplissages.
 - Point de collecte de fruits 1 500 €, avec toit 4 000 €. Entretien 3 € par jour, avec toit 5 €.
 - Point de vente de fruits 3 000 €, entretien 10 € par jour.
+- Atelier de jus et confitures 12 000 €, entretien 5 € par jour, plus 2,50 € de frais par heure pour chaque produit en cours.
+- Sucre gélifiant, la palette de 1 000 litres : 500 € en économie facile, 650 € en normale et 800 € en difficile.
 - Salaire de cueillette : 0,15 € par litre récolté. Il est comptabilisé à partir de 20 €, le reste à la sauvegarde.
-- Vente pour 1000 litres, soit un palox plein : pomme 550 €, poire 650 €, prune 800 €, cerise 1 100 €. Jusqu'à 15 % de plus ou de moins selon le mois, le plus bas pendant la récolte.
-- Rendement annuel d'un arbre adulte bien entretenu : pomme 150 litres, poire 120, prune 80, cerise 45. Avec le réglage Faible 70 %, avec Élevé 130 %.
+- Vente pour 1000 litres, soit un palox plein : pomme 550 €, poire 650 €, coing 750 €, prune 800 €, cerise 1 100 €. Jusqu'à 15 % de plus ou de moins selon le mois, le plus bas pendant la récolte.
+- Rendement annuel d'un arbre adulte bien entretenu : pomme 150 litres, poire 120, coing 100, prune 80, cerise 45. Avec le réglage Faible 70 %, avec Élevé 130 %.
 - Exemple rangée de pommiers, adulte et fertilisée : 1 500 litres par an rapportent environ 825 €, moins 225 € de salaire de cueillette.
+- Jus par caisse de 50 litres : pomme 75 €, poire 87,50 €, coing 102,50 €, prune 107,50 €, cerise 150 €.
+- Confiture par caisse de 50 litres : pomme 54 €, poire 60 €, coing 67,50 €, prune 70 €, cerise 90 €.
+- Exemple de transformation : 1 000 litres de pommes rapportent 550 € en fruits, 725 € en jus et 655 € en confiture. Les frais et le sucre gélifiant acheté sont déjà déduits.
 
 En plus :
 - À pied près d'un arbre, une fenêtre d'info montre le verger, l'année, l'entretien et l'état. Un arbre seul peut être abattu avec la touche affichée. Un verger entier se vend dans le menu de construction.
 - Des messages en haut à droite quand un verger a besoin d'engrais ou qu'aucun palox libre n'attend les fruits mûrs.
 - Les points de collecte et les vergers haute tige figurent sur la carte du menu ÉCHAP et se rejoignent directement avec Visiter.
 - Réglage du rendement des fruits (Faible, Normal, Élevé) dans les paramètres, en multijoueur par l'admin seulement.
+- Réglage des cueilleurs (Non, Oui) dans les paramètres, en multijoueur pour chaque ferme séparément.
 - Tout est aussi expliqué en jeu sous ÉCHAP, Aide, Verger.
 
-Mod pour Farming Simulator 25. Fonctionne sur toutes les cartes, en solo, en multijoueur et sur serveur dédié. Le serveur et tous les joueurs ont besoin de la même version.]]></fr>
+Mod pour Farming Simulator 25. Fonctionne sur toutes les cartes, en solo, en multijoueur et sur serveur dédié. Le serveur et tous les joueurs ont besoin de la même version.
+
+Changelog 1.3.0.0 :
+- Jus et confitures : le nouvel atelier de jus et confitures transforme les cinq fruits
+- Produits finis dans de petites caisses en bois avec bouteilles ou pots, à porter à la main et à empiler
+- Sucre gélifiant en palette dans la boutique
+- Palox, petites caisses et sucre gélifiant dans la boutique avec une quantité au choix de 1 à 8
+- Point de collecte de fruits refait : planches séparées, bois patiné et tuiles, avec saleté, humidité et neige comme sur les bâtiments du jeu
+- Le point de vente de fruits prend aussi le jus et les confitures
+
+Changelog 1.2.0.0 :
+- Cueillir soi-même sans salaire : petite caisse à porter, cueillette et vidage avec une touche
+- Cueilleurs désactivables pour chaque ferme
+- Palox et petite caisse tiennent 20 remplissages, le reste s'affiche dans la fenêtre d'info
+
+Changelog 1.1.0.0 :
+- Nouveau fruit, le coing : arbre seul, rangée, espèce du verger haute tige et partie du verger mélangé, récolte en octobre et novembre
+- Nouveau feuillage, feuillage d'automne, nouvelles fleurs et nouveaux fruits pour pommier, poirier, prunier et cerisier
+- Remplissage des palox refait : de vrais tas de fruits par espèce, à la bonne taille
+- Nouvelles images de boutique
+
+Dernière version et signalement de bugs : github.com/OGW-LBO/FS25_FruitOrchard]]></fr>
     </description>
     <iconFilename>icon_FruitOrchard.dds</iconFilename>
     <multiplayer supported="true"/>
@@ -156,10 +261,13 @@ Mod pour Farming Simulator 25. Fonctionne sur toutes les cartes, en solo, en mul
     <extraSourceFiles>
         <sourceFile filename="scripts/OrchardCalendar.lua"/>
         <sourceFile filename="scripts/FruitOrchard.lua"/>
+        <sourceFile filename="scripts/OrchardProducts.lua"/>
         <sourceFile filename="scripts/OrchardFillTypes.lua"/>
         <sourceFile filename="scripts/OrchardCare.lua"/>
         <sourceFile filename="scripts/OrchardBees.lua"/>
         <sourceFile filename="scripts/OrchardWages.lua"/>
+        <sourceFile filename="scripts/OrchardBins.lua"/>
+        <sourceFile filename="scripts/settings/OrchardHelpers.lua"/>
         <sourceFile filename="scripts/OrchardHarvest.lua"/>
         <sourceFile filename="scripts/OrchardNotices.lua"/>
         <sourceFile filename="scripts/OrchardCollectors.lua"/>
@@ -170,7 +278,9 @@ Mod pour Farming Simulator 25. Fonctionne sur toutes les cartes, en solo, en mul
         <sourceFile filename="scripts/placeables/OrchardHotspot.lua"/>
         <sourceFile filename="scripts/placeables/OrchardRangeMarkers.lua"/>
         <sourceFile filename="scripts/events/OrchardFellTreeEvent.lua"/>
+        <sourceFile filename="scripts/events/OrchardHandpickEvent.lua"/>
         <sourceFile filename="scripts/OrchardFelling.lua"/>
+        <sourceFile filename="scripts/OrchardHandpicking.lua"/>
         <sourceFile filename="scripts/OrchardInfo.lua"/>
         <sourceFile filename="scripts/OrchardBinSale.lua"/>
         <sourceFile filename="scripts/settings/OrchardSettings.lua"/>
@@ -179,7 +289,27 @@ Mod pour Farming Simulator 25. Fonctionne sur toutes les cartes, en solo, en mul
         <sourceFile filename="scripts/events/OrchardNoticeEvent.lua"/>
         <sourceFile filename="scripts/events/OrchardTestHarvestEvent.lua"/>
         <sourceFile filename="scripts/events/OrchardAgeEvent.lua"/>
+        <sourceFile filename="scripts/events/OrchardHelpersEvent.lua"/>
+        <sourceFile filename="scripts/events/OrchardWearBinsEvent.lua"/>
     </extraSourceFiles>
+
+    <specializations>
+        <specialization name="orchardBin" className="OrchardBin" filename="scripts/vehicles/OrchardBin.lua"/>
+        <specialization name="orchardProductCrate" className="OrchardProductCrate" filename="scripts/vehicles/OrchardProductCrate.lua"/>
+        <specialization name="orchardPalletPrint" className="OrchardPalletPrint" filename="scripts/vehicles/OrchardPalletPrint.lua"/>
+    </specializations>
+
+    <vehicleTypes>
+        <type name="orchardBin" parent="pallet" filename="$dataS/scripts/vehicles/Vehicle.lua">
+            <specialization name="orchardBin"/>
+        </type>
+        <type name="orchardProductCrate" parent="pallet" filename="$dataS/scripts/vehicles/Vehicle.lua">
+            <specialization name="orchardProductCrate"/>
+        </type>
+        <type name="orchardPrintedPallet" parent="pallet" filename="$dataS/scripts/vehicles/Vehicle.lua">
+            <specialization name="orchardPalletPrint"/>
+        </type>
+    </vehicleTypes>
 
     <placeableSpecializations>
         <specialization name="fruitOrchard" className="PlaceableFruitOrchard" filename="scripts/placeables/PlaceableFruitOrchard.lua"/>
@@ -195,6 +325,8 @@ Mod pour Farming Simulator 25. Fonctionne sur toutes les cartes, en solo, en mul
         </type>
     </placeableTypes>
 
+    <densityMapHeightTypes filename="xml/densityMapHeightTypes.xml"/>
+
     <storeItems>
         <storeItem xmlFilename="placeables/single/appleSingle.xml"/>
         <storeItem xmlFilename="placeables/row/appleRow.xml"/>
@@ -204,12 +336,30 @@ Mod pour Farming Simulator 25. Fonctionne sur toutes les cartes, en solo, en mul
         <storeItem xmlFilename="placeables/row/plumRow.xml"/>
         <storeItem xmlFilename="placeables/single/pearSingle.xml"/>
         <storeItem xmlFilename="placeables/row/pearRow.xml"/>
+        <storeItem xmlFilename="placeables/single/quinceSingle.xml"/>
+        <storeItem xmlFilename="placeables/row/quinceRow.xml"/>
         <storeItem xmlFilename="placeables/meadow/orchardMeadowSmall.xml"/>
         <storeItem xmlFilename="placeables/meadow/orchardMeadow.xml"/>
         <storeItem xmlFilename="placeables/meadow/orchardMeadowLarge.xml"/>
         <storeItem xmlFilename="xml/bins/orchardBin.xml"/>
+        <storeItem xmlFilename="xml/bins/multiPurchase_orchardBin.xml"/>
+        <storeItem xmlFilename="xml/bins/orchardCrate.xml"/>
+        <storeItem xmlFilename="xml/bins/multiPurchase_orchardCrate.xml"/>
         <storeItem xmlFilename="xml/sellingPoint/orchardSellingPoint.xml"/>
         <storeItem xmlFilename="placeables/collector/orchardCollector.xml"/>
+        <storeItem xmlFilename="placeables/processing/orchardProcessing.xml"/>
+        <storeItem xmlFilename="xml/products/sugarPallet.xml"/>
+        <storeItem xmlFilename="xml/products/multiPurchase_sugarPallet.xml"/>
+        <storeItem xmlFilename="xml/products/appleJuiceCrate.xml"/>
+        <storeItem xmlFilename="xml/products/pearJuiceCrate.xml"/>
+        <storeItem xmlFilename="xml/products/quinceJuiceCrate.xml"/>
+        <storeItem xmlFilename="xml/products/plumJuiceCrate.xml"/>
+        <storeItem xmlFilename="xml/products/cherryJuiceCrate.xml"/>
+        <storeItem xmlFilename="xml/products/appleJamCrate.xml"/>
+        <storeItem xmlFilename="xml/products/pearJamCrate.xml"/>
+        <storeItem xmlFilename="xml/products/quinceJamCrate.xml"/>
+        <storeItem xmlFilename="xml/products/plumJamCrate.xml"/>
+        <storeItem xmlFilename="xml/products/cherryJamCrate.xml"/>
     </storeItems>
 
     <helpLines>
@@ -241,11 +391,37 @@ Mod pour Farming Simulator 25. Fonctionne sur toutes les cartes, en solo, en mul
                     <title text="$l10n_fruitOrchard_help_harvest4Title"/>
                     <text text="$l10n_fruitOrchard_help_harvest4Text"/>
                 </paragraph>
+                <paragraph>
+                    <title text="$l10n_fruitOrchard_help_harvest5Title"/>
+                    <text text="$l10n_fruitOrchard_help_harvest5Text"/>
+                </paragraph>
+                <paragraph>
+                    <title text="$l10n_fruitOrchard_help_harvest6Title"/>
+                    <text text="$l10n_fruitOrchard_help_harvest6Text"/>
+                </paragraph>
             </page>
             <page id="fruitOrchard_selling" title="$l10n_fruitOrchard_help_selling" iconSliceId="basicEconomy_makingMoney">
                 <paragraph>
                     <title text="$l10n_fruitOrchard_help_selling1Title"/>
                     <text text="$l10n_fruitOrchard_help_selling1Text"/>
+                </paragraph>
+            </page>
+            <page id="fruitOrchard_processing" title="$l10n_fruitOrchard_help_processing" iconSliceId="basicEconomy_productionChains">
+                <paragraph>
+                    <title text="$l10n_fruitOrchard_help_processing1Title"/>
+                    <text text="$l10n_fruitOrchard_help_processing1Text"/>
+                </paragraph>
+                <paragraph>
+                    <title text="$l10n_fruitOrchard_help_processing2Title"/>
+                    <text text="$l10n_fruitOrchard_help_processing2Text"/>
+                </paragraph>
+                <paragraph>
+                    <title text="$l10n_fruitOrchard_help_processing3Title"/>
+                    <text text="$l10n_fruitOrchard_help_processing3Text"/>
+                </paragraph>
+                <paragraph>
+                    <title text="$l10n_fruitOrchard_help_processing4Title"/>
+                    <text text="$l10n_fruitOrchard_help_processing4Text"/>
                 </paragraph>
             </page>
             <page id="fruitOrchard_trees" title="$l10n_fruitOrchard_help_trees" iconSliceId="forestry_fellingTrees">
@@ -306,6 +482,16 @@ Mod pour Farming Simulator 25. Fonctionne sur toutes les cartes, en solo, en mul
             <de>Birnbaum-Reihe (10 Bäume)</de>
             <en>Pear tree row (10 trees)</en>
             <fr>Rangée de poiriers (10 arbres)</fr>
+        </text>
+        <text name="fruitOrchard_store_quinceSingle">
+            <de>Quittenbaum</de>
+            <en>Quince tree</en>
+            <fr>Cognassier</fr>
+        </text>
+        <text name="fruitOrchard_store_quinceRow">
+            <de>Quittenbaum-Reihe (10 Bäume)</de>
+            <en>Quince tree row (10 trees)</en>
+            <fr>Rangée de cognassiers (10 arbres)</fr>
         </text>
         <text name="fruitOrchard_store_meadow">
             <de>Streuobstwiese Mittel (12 Bäume)</de>
@@ -513,8 +699,8 @@ Mod pour Farming Simulator 25. Fonctionne sur toutes les cartes, en solo, en mul
             <fr>Point de collecte de fruits</fr>
         </text>
         <text name="fruitOrchard_help_harvest4Text">
-            <de>Die Obst-Sammelstelle aus dem Bauen-Menü nimmt das Obst aller eigenen Anlagen auf, deren Rand höchstens 75 m entfernt ist. Gekaufte Großkisten auf ihrem Podest werden je Sorte gefüllt, eine Kiste nimmt nur eine Sorte. Volle Kisten abholen und verkaufen, leere zurückbringen. Steht keine freie Kiste bereit, bleibt das Obst am Baum und eine Meldung erscheint. Kisten direkt am Baum werden zuerst gefüllt. Mehrere Sammelstellen sind möglich. Jede Anlage bleibt bei der zuerst gesetzten Sammelstelle in Reichweite, eine neue bekommt nur Anlagen ohne Sammelstelle. Obst und Kisten anderer Höfe bleiben getrennt. Im Shop wahlweise mit einem hohen, offenen Satteldach. Darunter bleibt es bei Regen und Schnee trocken, Telelader und Frontlader kommen bequem an die Kisten. Nach dem Setzen zeigt eine Meldung, welche Anlagen verbunden sind und wie weit die übrigen entfernt sind.</de>
-            <en>The fruit collection point from the construction menu takes the fruit of all own orchards whose edge is no more than 75 m away. Bought bins on its platform are filled by fruit, each bin takes one fruit only. Pick up full bins and sell them, bring empty ones back. Without a free bin the fruit stays on the tree and a notice appears. Bins right at the tree are filled first. Several collection points are possible. Each orchard stays with the first placed collection point in range, a new one only gets orchards without a collection point. Fruit and bins of other farms stay separate. Optionally with a high, open gable roof in the shop. It stays dry underneath in rain and snow, telehandlers and front loaders reach the bins easily. After placing, a notice shows which orchards are linked and how far away the others are.</en>
+            <de>Die Obst-Sammelstelle aus dem Bauen-Menü nimmt das Obst aller eigenen Anlagen auf, deren Rand höchstens 75 m entfernt ist. Gekaufte Großkisten auf ihrem Podest werden je Sorte gefüllt, eine Kiste nimmt nur eine Sorte. Volle Kisten abholen und verkaufen, leere zurückbringen. Steht keine freie Kiste bereit, bleibt das Obst am Baum und eine Meldung erscheint. Kisten direkt am Baum werden zuerst gefüllt. Mehrere Sammelstellen sind möglich. Jede Anlage bleibt bei der zuerst gesetzten Sammelstelle in Reichweite, eine neue bekommt nur Anlagen ohne Sammelstelle. Obst und Kisten anderer Höfe bleiben getrennt. Beim Kauf wahlweise mit einem hohen, offenen Satteldach. Darunter bleibt es bei Regen und Schnee trocken, Telelader und Frontlader kommen bequem an die Kisten. Nach dem Setzen zeigt eine Meldung, welche Anlagen verbunden sind und wie weit die übrigen entfernt sind.</de>
+            <en>The fruit collection point from the construction menu takes the fruit of all own orchards whose edge is no more than 75 m away. Bought bins on its platform are filled by fruit, each bin takes one fruit only. Pick up full bins and sell them, bring empty ones back. Without a free bin the fruit stays on the tree and a notice appears. Bins right at the tree are filled first. Several collection points are possible. Each orchard stays with the first placed collection point in range, a new one only gets orchards without a collection point. Fruit and bins of other farms stay separate. When buying it, you can add a high, open gable roof. It stays dry underneath in rain and snow, telehandlers and front loaders reach the bins easily. After placing, a notice shows which orchards are linked and how far away the others are.</en>
             <fr>Le point de collecte de fruits du menu de construction reçoit les fruits de tous vos vergers dont le bord est à 75 m au plus. Les palox achetés posés sur son plancher sont remplis par fruit, chaque palox ne prend qu'un seul fruit. Récupérez les palox pleins pour les vendre et ramenez les vides. Sans palox libre, les fruits restent sur l'arbre et un message s'affiche. Les palox placés au pied des arbres sont remplis en premier. Plusieurs points de collecte sont possibles. Chaque verger reste au premier point de collecte posé à portée, un nouveau ne reçoit que les vergers sans point de collecte. Les fruits et palox des autres fermes restent séparés. En option avec un toit à deux pans haut et ouvert. Dessous, tout reste au sec sous la pluie et la neige, et télescopiques et chargeurs frontaux accèdent facilement aux palox. Après la pose, un message indique les vergers reliés et la distance des autres.</fr>
         </text>
         <text name="fruitOrchard_store_sellingPoint">
@@ -523,9 +709,9 @@ Mod pour Farming Simulator 25. Fonctionne sur toutes les cartes, en solo, en mul
             <fr>Point de vente de fruits</fr>
         </text>
         <text name="fruitOrchard_function_sellingPoint">
-            <de>Nimmt Äpfel, Kirschen, Pflaumen und Birnen an, lose aus dem Anhänger oder in vollen Großkisten</de>
-            <en>Buys apples, cherries, plums and pears, loose from a trailer or in full bins</en>
-            <fr>Achète pommes, cerises, prunes et poires, en vrac depuis une remorque ou en palox pleins</fr>
+            <de>Nimmt Äpfel, Kirschen, Pflaumen, Birnen und Quitten an, lose aus dem Anhänger oder in vollen Großkisten, dazu Saft und Marmelade in Kisten</de>
+            <en>Buys apples, cherries, plums, pears and quinces, loose from a trailer or in full bins, plus juice and jam in crates</en>
+            <fr>Achète pommes, cerises, prunes, poires et coings, en vrac depuis une remorque ou en palox pleins, ainsi que jus et confitures en caisses</fr>
         </text>
         <text name="fruitOrchard_setting_section">
             <de>Obstplantage</de>
@@ -573,9 +759,9 @@ Mod pour Farming Simulator 25. Fonctionne sur toutes les cartes, en solo, en mul
             <fr>Planter des arbres</fr>
         </text>
         <text name="fruitOrchard_help_planting1Text">
-            <de>Einzelbaum, Reihe oder Streuobstwiese im Bauen-Menü unter Produktion, Anbau kaufen. Die Streuobstwiese gibt es mit 6, 12 oder 24 Bäumen, die Obstsorte wird beim Kauf gewählt: gemischt oder nur Apfel, Kirsche, Pflaume oder Birne. Im ersten Standjahr trägt ein Baum etwa ein Drittel, im zweiten gut zwei Drittel, ab dem dritten Jahr den vollen Ertrag.</de>
-            <en>Buy a single tree, a row or a meadow orchard in the construction menu under Production, Cultivation. The meadow orchard comes with 6, 12 or 24 trees, the fruit is chosen when buying: mixed or only apple, cherry, plum or pear. In its first year a tree bears about a third, in the second year about two thirds, from the third year on the full yield.</en>
-            <fr>Achetez un arbre seul, une rangée ou un verger dans le menu de construction sous Production, Culture. Le verger haute tige existe avec 6, 12 ou 24 arbres, l'espèce se choisit à l'achat : mélangé ou seulement pommier, cerisier, prunier ou poirier. La première année, un arbre donne environ un tiers, la deuxième environ deux tiers, puis le rendement complet dès la troisième année.</fr>
+            <de>Einzelbaum, Reihe oder Streuobstwiese im Bauen-Menü unter Produktion, Anbau kaufen. Die Streuobstwiese gibt es mit 6, 12 oder 24 Bäumen, die Obstsorte wird beim Kauf gewählt: gemischt oder nur Apfel, Kirsche, Pflaume, Birne oder Quitte. Im ersten Standjahr trägt ein Baum etwa ein Drittel, im zweiten gut zwei Drittel, ab dem dritten Jahr den vollen Ertrag.</de>
+            <en>Buy a single tree, a row or a meadow orchard in the construction menu under Production, Cultivation. The meadow orchard comes with 6, 12 or 24 trees, the fruit is chosen when buying: mixed or only apple, cherry, plum, pear or quince. In its first year a tree bears about a third, in the second year about two thirds, from the third year on the full yield.</en>
+            <fr>Achetez un arbre seul, une rangée ou un verger dans le menu de construction sous Production, Culture. Le verger haute tige existe avec 6, 12 ou 24 arbres, l'espèce se choisit à l'achat : mélangé ou seulement pommier, cerisier, prunier, poirier ou cognassier. La première année, un arbre donne environ un tiers, la deuxième environ deux tiers, puis le rendement complet dès la troisième année.</fr>
         </text>
         <text name="fruitOrchard_help_planting2Title">
             <de>Düngen</de>
@@ -598,9 +784,9 @@ Mod pour Farming Simulator 25. Fonctionne sur toutes les cartes, en solo, en mul
             <fr>Période de récolte</fr>
         </text>
         <text name="fruitOrchard_help_harvest1Text">
-            <de>Kirschen sind im Juni und Juli reif, Pflaumen und Birnen im August und September, Äpfel im September und Oktober. Was am Ende der Erntezeit noch am Baum hängt, verdirbt.</de>
-            <en>Cherries are ripe in June and July, plums and pears in August and September, apples in September and October. Whatever is still on the tree at the end of the harvest time goes bad.</en>
-            <fr>Les cerises sont mûres en juin et juillet, les prunes et les poires en août et septembre, les pommes en septembre et octobre. Ce qui reste sur l'arbre à la fin de la récolte se perd.</fr>
+            <de>Kirschen sind im Juni und Juli reif, Pflaumen und Birnen im August und September, Äpfel im September und Oktober, Quitten im Oktober und November. Was am Ende der Erntezeit noch am Baum hängt, verdirbt.</de>
+            <en>Cherries are ripe in June and July, plums and pears in August and September, apples in September and October, quinces in October and November. Whatever is still on the tree at the end of the harvest time goes bad.</en>
+            <fr>Les cerises sont mûres en juin et juillet, les prunes et les poires en août et septembre, les pommes en septembre et octobre, les coings en octobre et novembre. Ce qui reste sur l'arbre à la fin de la récolte se perd.</fr>
         </text>
         <text name="fruitOrchard_help_harvest2Title">
             <de>Obst-Großkisten</de>
@@ -608,9 +794,9 @@ Mod pour Farming Simulator 25. Fonctionne sur toutes les cartes, en solo, en mul
             <fr>Palox à fruits</fr>
         </text>
         <text name="fruitOrchard_help_harvest2Text">
-            <de>Obst-Großkisten gibt es im Shop unter Paletten. Kisten des eigenen Hofs in bis zu 5 m Abstand zum Stamm füllen sich von selbst, die nächste zuerst, solange reifes Obst am Baum hängt. Die Erntehelfer bekommen dafür Lohn je Liter.</de>
-            <en>Fruit bins are in the shop under pallets. Bins of your own farm within 5 m of the trunk fill up by themselves, nearest first, as long as ripe fruit hangs on the tree. The pickers are paid per liter for this.</en>
-            <fr>Les palox à fruits se trouvent dans la boutique sous Palettes. Les palox de votre ferme à moins de 5 m du tronc se remplissent seuls, le plus proche d'abord, tant que des fruits mûrs pendent à l'arbre. Les cueilleurs sont payés au litre.</fr>
+            <de>Obst-Großkisten gibt es im Shop unter Paletten, 1 bis 8 Stück auf einmal. Kisten des eigenen Hofs in bis zu 5 m Abstand zum Stamm füllen sich von selbst, die nächste zuerst, solange reifes Obst am Baum hängt. Die Erntehelfer bekommen dafür Lohn je Liter. Unter Einstellungen, Obstplantage lassen sie sich für den eigenen Hof abschalten.</de>
+            <en>Fruit bins are in the shop under pallets, 1 to 8 at a time. Bins of your own farm within 5 m of the trunk fill up by themselves, nearest first, as long as ripe fruit hangs on the tree. The pickers are paid per liter for this. They can be switched off for your own farm in the settings under fruit orchard.</en>
+            <fr>Les palox à fruits se trouvent dans la boutique sous Palettes, de 1 à 8 à la fois. Les palox de votre ferme à moins de 5 m du tronc se remplissent seuls, le plus proche d'abord, tant que des fruits mûrs pendent à l'arbre. Les cueilleurs sont payés au litre. Ils se désactivent pour votre ferme dans les paramètres, rubrique Verger.</fr>
         </text>
         <text name="fruitOrchard_help_selling">
             <de>Verkauf</de>
@@ -623,9 +809,9 @@ Mod pour Farming Simulator 25. Fonctionne sur toutes les cartes, en solo, en mul
             <fr>Vendre les fruits</fr>
         </text>
         <text name="fruitOrchard_help_selling1Text">
-            <de>Volle Kisten und loses Obst nimmt jede Verkaufsstelle der Karte an, die Obst kauft. Gibt es keine, steht im Shop unter Verkaufsstellen die Obst-Annahme. Beim Verkauf wird nur das Obst bezahlt, die leere Kiste bleibt stehen und kann wieder an die Bäume.</de>
-            <en>Full bins and loose fruit are taken by any selling point of the map that buys fruit. If there is none, the fruit selling point is in the shop under selling points. Only the fruit is paid when selling, the empty bin stays and can go back to the trees.</en>
-            <fr>Les palox pleins et les fruits en vrac sont repris par tout point de vente de la carte qui achète des fruits. S'il n'y en a pas, le point de vente de fruits se trouve dans la boutique. Seuls les fruits sont payés, le palox vide reste et peut retourner aux arbres.</fr>
+            <de>Volle Kisten und loses Obst nimmt jede Verkaufsstelle an, die Obst kauft. Auf den Karten aus dem Grundspiel nehmen Bauernmarkt, Restaurant und Supermarkt Kisten mit allen fünf Sorten an, auch mit Quitten, ebenso der Bauernkiosk aus dem Bauen-Menü. Der Bauernkiosk zahlt 20 % mehr. Wo es auf anderen Karten geht, zeigt die Preisliste im Menü. Gibt es keine Stelle, steht im Bauen-Menü unter Produktion, Verkaufsstellen die Obst-Annahme. Beim Verkauf wird nur das Obst bezahlt, die leere Kiste bleibt stehen und kann wieder an die Bäume. Mit Spanngurten gesicherte Kisten werden erst verkauft, wenn du die Gurte an der Verkaufsstelle löst.</de>
+            <en>Full bins and loose fruit are taken by any selling point that buys fruit. On the base game maps, the farmers market, the restaurant and the supermarket take bins of all five fruits, quince included, and so does the farmer kiosk from the construction menu. The farmer kiosk pays 20 % more. On other maps, the price list in the menu shows where fruit is taken. If there is none, the fruit selling point is in the construction menu under Production, Selling Points. Only the fruit is paid when selling, the empty bin stays and can go back to the trees. Bins fastened with tension belts are only sold once you release the belts at the selling point.</en>
+            <fr>Les palox pleins et les fruits en vrac sont repris par tout point de vente qui achète des fruits. Sur les cartes du jeu de base, le marché fermier, le restaurant et le supermarché reprennent les palox des cinq fruits, coing compris, tout comme le kiosque fermier du menu de construction. Le kiosque fermier paie 20 % de plus. Sur les autres cartes, la liste des prix du menu indique où les fruits sont repris. S'il n'y en a pas, le point de vente de fruits se trouve dans le menu de construction sous Production, Points de vente. Seuls les fruits sont payés, le palox vide reste et peut retourner aux arbres. Les palox sanglés ne sont vendus qu'une fois les sangles retirées au point de vente.</fr>
         </text>
         <text name="fruitOrchard_help_trees">
             <de>Infobox und Fällen</de>
@@ -638,9 +824,9 @@ Mod pour Farming Simulator 25. Fonctionne sur toutes les cartes, en solo, en mul
             <fr>Près de l'arbre</fr>
         </text>
         <text name="fruitOrchard_help_trees1Text">
-            <de>Zu Fuß an einem eigenen Baum zeigt eine Infobox die Anlage, den Baum, das Standjahr, die Pflege und den Stand. Mit der angezeigten Taste lässt sich der Baum fällen. Ist der letzte Baum einer Anlage gefällt, verschwindet die ganze Anlage ohne Erstattung. Eine ganze Anlage verkaufst du im Bauen-Menü mit einem Klick.</de>
-            <en>On foot at one of your trees, an info box shows the orchard, the tree, the year, the care and the status. The shown key fells the tree. When the last tree of an orchard is felled, the whole orchard is removed without a refund. A whole orchard is sold with one click in the construction menu.</en>
-            <fr>À pied près d'un de vos arbres, une fenêtre d'info montre le verger, l'arbre, l'année, l'entretien et l'état. La touche affichée abat l'arbre. Quand le dernier arbre d'un verger est abattu, tout le verger disparaît sans remboursement. Un verger entier se vend d'un clic dans le menu de construction.</fr>
+            <de>Zu Fuß an einem eigenen Baum zeigt eine Infobox die Anlage, den Baum, das Standjahr, die Pflege und den Stand. Mit der angezeigten Taste lässt sich der Baum fällen. Sind die Erntehelfer aus und steht eine Kiste daneben, pflückt die Taste reifes Obst, statt den Baum zu fällen. Ist der letzte Baum einer Anlage gefällt, verschwindet die ganze Anlage ohne Erstattung. Eine ganze Anlage verkaufst du im Bauen-Menü mit einem Klick.</de>
+            <en>On foot at one of your trees, an info box shows the orchard, the tree, the year, the care and the status. The shown key fells the tree. If the pickers are off and a bin or crate is next to it, the key picks ripe fruit instead of felling the tree. When the last tree of an orchard is felled, the whole orchard is removed without a refund. A whole orchard is sold with one click in the construction menu.</en>
+            <fr>À pied près d'un de vos arbres, une fenêtre d'info montre le verger, l'arbre, l'année, l'entretien et l'état. La touche affichée abat l'arbre. Si les cueilleurs sont désactivés et qu'une caisse ou un palox se trouve à côté, la touche cueille les fruits mûrs au lieu d'abattre l'arbre. Quand le dernier arbre d'un verger est abattu, tout le verger disparaît sans remboursement. Un verger entier se vend d'un clic dans le menu de construction.</fr>
         </text>
         <text name="fruitOrchard_help_trees2Title">
             <de>Einstellung</de>
@@ -693,9 +879,9 @@ Mod pour Farming Simulator 25. Fonctionne sur toutes les cartes, en solo, en mul
             <fr>Palox à fruits</fr>
         </text>
         <text name="fruitOrchard_function_bin">
-            <de>Leere Großkiste für Äpfel, Kirschen, Pflaumen und Birnen. Neben einen Obstbaum oder auf eine Obst-Sammelstelle gestellt, füllt sie sich zur Erntezeit von selbst</de>
-            <en>Empty bin for apples, cherries, plums and pears. Placed next to a fruit tree or on a fruit collection point, it fills up by itself at harvest time</en>
-            <fr>Palox vide pour pommes, cerises, prunes et poires. Placé à côté d'un arbre fruitier ou sur un point de collecte, il se remplit seul à la récolte</fr>
+            <de>Leere Großkiste für Äpfel, Kirschen, Pflaumen, Birnen und Quitten. Neben einen Obstbaum oder auf eine Obst-Sammelstelle gestellt, füllt sie sich zur Erntezeit von selbst</de>
+            <en>Empty bin for apples, cherries, plums, pears and quinces. Placed next to a fruit tree or on a fruit collection point, it fills up by itself at harvest time</en>
+            <fr>Palox vide pour pommes, cerises, prunes, poires et coings. Placé à côté d'un arbre fruitier ou sur un point de collecte, il se remplit seul à la récolte</fr>
         </text>
         <text name="fruitOrchard_fillType_apple">
             <de>Äpfel</de>
@@ -716,6 +902,231 @@ Mod pour Farming Simulator 25. Fonctionne sur toutes les cartes, en solo, en mul
             <de>Birnen</de>
             <en>Pears</en>
             <fr>Poires</fr>
+        </text>
+        <text name="fruitOrchard_fillType_quince">
+            <de>Quitten</de>
+            <en>Quinces</en>
+            <fr>Coings</fr>
+        </text>
+        <text name="fruitOrchard_store_crate">
+            <de>Kleine Obstkiste</de>
+            <en>Small fruit crate</en>
+            <fr>Petite caisse à fruits</fr>
+        </text>
+        <text name="fruitOrchard_function_crate">
+            <de>Kleine Holzkiste zum Selbsternten, 50 Liter, lässt sich von Hand tragen. Erntehelfer in den Einstellungen ausschalten, Kiste neben einen reifen Obstbaum stellen und per Taste pflücken, danach in eine Großkiste umfüllen oder verkaufen</de>
+            <en>Small wooden crate for picking by hand, 50 liters, can be carried. Switch off the pickers in the settings, put the crate next to a ripe fruit tree and pick with the key, then empty it into a fruit bin or sell it</en>
+            <fr>Petite caisse en bois pour cueillir soi-même, 50 litres, se porte à la main. Désactivez les cueilleurs dans les paramètres, posez la caisse près d'un arbre mûr et cueillez avec la touche, puis videz-la dans un palox ou vendez-la</fr>
+        </text>
+        <text name="fruitOrchard_action_pick">
+            <de>%s pflücken</de>
+            <en>Pick %s</en>
+            <fr>Cueillir : %s</fr>
+        </text>
+        <text name="fruitOrchard_action_decant">
+            <de>In die Großkiste umfüllen</de>
+            <en>Empty into the fruit bin</en>
+            <fr>Vider dans le palox</fr>
+        </text>
+        <text name="fruitOrchard_info_durability">
+            <de>Haltbarkeit</de>
+            <en>Durability</en>
+            <fr>Durabilité</fr>
+        </text>
+        <text name="fruitOrchard_info_fillingsLeft">
+            <de>noch %s Füllungen</de>
+            <en>%s fillings left</en>
+            <fr>encore %s remplissages</fr>
+        </text>
+        <text name="fruitOrchard_notice_binWornOut">
+            <de>Eine Obst-Großkiste war verbraucht und ist entfallen</de>
+            <en>A fruit bin was worn out and has been removed</en>
+            <fr>Un palox à fruits était usé et a été retiré</fr>
+        </text>
+        <text name="fruitOrchard_notice_crateWornOut">
+            <de>Eine kleine Obstkiste war verbraucht und ist entfallen</de>
+            <en>A small fruit crate was worn out and has been removed</en>
+            <fr>Une petite caisse à fruits était usée et a été retirée</fr>
+        </text>
+        <text name="fruitOrchard_setting_helpers_title">
+            <de>Erntehelfer</de>
+            <en>Pickers</en>
+            <fr>Cueilleurs</fr>
+        </text>
+        <text name="fruitOrchard_setting_helpers_tooltip">
+            <de>An: Helfer füllen Großkisten von selbst gegen Lohn. Aus: Du erntest selbst von Hand, ohne Lohn. Gilt nur für deinen Hof</de>
+            <en>On: pickers fill fruit bins by themselves for a wage. Off: you pick by hand and pay no wage. Applies to your farm only</en>
+            <fr>Oui : les cueilleurs remplissent les palox contre salaire. Non : vous cueillez vous-même, sans salaire. Ne concerne que votre ferme</fr>
+        </text>
+        <text name="fruitOrchard_setting_helpersOff">
+            <de>Aus</de>
+            <en>Off</en>
+            <fr>Non</fr>
+        </text>
+        <text name="fruitOrchard_setting_helpersOn">
+            <de>An</de>
+            <en>On</en>
+            <fr>Oui</fr>
+        </text>
+        <text name="fruitOrchard_help_harvest5Title">
+            <de>Selbst ernten</de>
+            <en>Picking by hand</en>
+            <fr>Cueillir soi-même</fr>
+        </text>
+        <text name="fruitOrchard_help_harvest5Text">
+            <de>Schalte zuerst unter Einstellungen, Obstplantage die Erntehelfer für deinen Hof aus. Trage dann eine kleine Obstkiste in bis zu 5 m Abstand an einen reifen Baum und drücke die angezeigte Taste. Jeder Druck pflückt 25 Liter, ohne Lohn. Ohne kleine Kiste landet das Obst in einer Großkiste am Baum. Zum Umfüllen stellst du die kleine Kiste höchstens 3 m neben eine Großkiste mit derselben Sorte oder ohne Inhalt und drückst die Taste. Jede Kiste nimmt nur eine Sorte. Die kleine Kiste lässt sich auch direkt verkaufen, Erntehelfer füllen sie nicht. Sind die Erntehelfer an, ernten nur sie, umfüllen geht trotzdem. Beim Selbsternten lässt sich ein Baum erst fällen, wenn keine deiner Kisten mehr in 5 m Abstand steht.</de>
+            <en>First switch off the pickers for your farm in the settings under fruit orchard. Then carry a small fruit crate to within 5 m of a ripe tree and press the shown key. Each press picks 25 liters, without wages. Without a small crate, the fruit goes into a fruit bin at the tree. To empty the crate, put it no more than 3 m from a fruit bin that is empty or holds the same fruit and press the key. Each crate takes one fruit only. The small crate can also be sold directly, pickers do not fill it. If the pickers are switched on, only they harvest, emptying crates still works. When picking by hand, a tree can only be felled once none of your bins or crates is within 5 m.</en>
+            <fr>Désactivez d'abord les cueilleurs de votre ferme dans les paramètres, rubrique Verger. Portez ensuite une petite caisse à fruits à moins de 5 m d'un arbre mûr et appuyez sur la touche affichée. Chaque appui cueille 25 litres, sans salaire. Sans petite caisse, les fruits vont dans un palox près de l'arbre. Pour vider la caisse, posez-la à 3 m au plus d'un palox vide ou contenant le même fruit et appuyez sur la touche. Chaque caisse ne prend qu'un seul fruit. La petite caisse se vend aussi directement, les cueilleurs ne la remplissent pas. Si les cueilleurs sont activés, eux seuls récoltent, mais vider une caisse reste possible. Quand vous cueillez vous-même, un arbre ne peut être abattu que si aucune de vos caisses n'est à moins de 5 m.</fr>
+        </text>
+        <text name="fruitOrchard_help_harvest6Title">
+            <de>Haltbarkeit der Kisten</de>
+            <en>Durability of bins and crates</en>
+            <fr>Durabilité des caisses et palox</fr>
+        </text>
+        <text name="fruitOrchard_help_harvest6Text">
+            <de>Großkiste und kleine Kiste halten je 20 Füllungen, also 20.000 und 1.000 Liter. Gezählt wird, was du herausnimmst, halbe Füllungen zählen nur halb. Das Info-Fenster an der Kiste zeigt den Rest. Eine verbrauchte Kiste wird nicht mehr gefüllt und verschwindet erst, wenn sie leer ist, und ein Hinweis erscheint. Obst geht dabei nie verloren.</de>
+            <en>The fruit bin and the small crate each last for 20 fillings, that is 20,000 and 1,000 liters. Only what you take out counts, half a filling counts as half. The info box at the bin shows what is left. A worn out bin is no longer filled and disappears only when it is empty, and a notice appears. No fruit is ever lost.</en>
+            <fr>Le palox et la petite caisse tiennent chacun 20 remplissages, soit 20 000 et 1 000 litres. Seul ce que vous retirez compte, un demi-remplissage compte pour moitié. La fenêtre d'info indique ce qu'il reste. Une caisse usée n'est plus remplie et ne disparaît qu'une fois vide, avec un message. Aucun fruit n'est perdu.</fr>
+        </text>
+        <text name="fruitOrchard_action_binFull">
+            <de>Kiste ist voll</de>
+            <en>Crate is full</en>
+            <fr>La caisse est pleine</fr>
+        </text>
+        <text name="fruitOrchard_action_otherFruit">
+            <de>Kiste enthält anderes Obst</de>
+            <en>Crate holds other fruit</en>
+            <fr>La caisse contient un autre fruit</fr>
+        </text>
+        <text name="fruitOrchard_action_helpersOn">
+            <de>Zum Pflücken Erntehelfer ausschalten</de>
+            <en>Switch off the pickers to pick by hand</en>
+            <fr>Désactivez les cueilleurs pour cueillir</fr>
+        </text>
+        <text name="fruitOrchard_fillType_appleJuice">
+            <de>Apfelsaft</de>
+            <en>Apple juice</en>
+            <fr>Jus de pomme</fr>
+        </text>
+        <text name="fruitOrchard_fillType_pearJuice">
+            <de>Birnensaft</de>
+            <en>Pear juice</en>
+            <fr>Jus de poire</fr>
+        </text>
+        <text name="fruitOrchard_fillType_quinceJuice">
+            <de>Quittensaft</de>
+            <en>Quince juice</en>
+            <fr>Jus de coing</fr>
+        </text>
+        <text name="fruitOrchard_fillType_plumJuice">
+            <de>Pflaumensaft</de>
+            <en>Plum juice</en>
+            <fr>Jus de prune</fr>
+        </text>
+        <text name="fruitOrchard_fillType_cherryJuice">
+            <de>Kirschsaft</de>
+            <en>Cherry juice</en>
+            <fr>Jus de cerise</fr>
+        </text>
+        <text name="fruitOrchard_fillType_appleJam">
+            <de>Apfelmarmelade</de>
+            <en>Apple jam</en>
+            <fr>Confiture de pommes</fr>
+        </text>
+        <text name="fruitOrchard_fillType_pearJam">
+            <de>Birnenmarmelade</de>
+            <en>Pear jam</en>
+            <fr>Confiture de poires</fr>
+        </text>
+        <text name="fruitOrchard_fillType_quinceJam">
+            <de>Quittenmarmelade</de>
+            <en>Quince jam</en>
+            <fr>Confiture de coings</fr>
+        </text>
+        <text name="fruitOrchard_fillType_plumJam">
+            <de>Pflaumenmarmelade</de>
+            <en>Plum jam</en>
+            <fr>Confiture de prunes</fr>
+        </text>
+        <text name="fruitOrchard_fillType_cherryJam">
+            <de>Kirschmarmelade</de>
+            <en>Cherry jam</en>
+            <fr>Confiture de cerises</fr>
+        </text>
+        <text name="fruitOrchard_store_productCrate">
+            <de>Kiste %s</de>
+            <en>Crate of %s</en>
+            <fr>Caisse : %s</fr>
+        </text>
+        <text name="fruitOrchard_fillType_gellingSugar">
+            <de>Gelierzucker</de>
+            <en>Jam sugar</en>
+            <fr>Sucre gélifiant</fr>
+        </text>
+        <text name="fruitOrchard_store_sugar">
+            <de>Gelierzucker (1000 Liter)</de>
+            <en>Jam sugar (1000 liters)</en>
+            <fr>Sucre gélifiant (1000 litres)</fr>
+        </text>
+        <text name="fruitOrchard_function_sugar">
+            <de>Gelierzucker für alle Marmeladen, egal aus welchem Obst. Stell die volle Palette in das markierte Feld vor dem Tor der Mosterei und Hofküche, woanders wird er nicht angenommen</de>
+            <en>Jam sugar for all jams, whatever the fruit. Put the full pallet into the marked area in front of the gate of the juice and jam workshop, it is accepted nowhere else</en>
+            <fr>Sucre gélifiant pour toutes les confitures, quel que soit le fruit. Posez la palette pleine dans la zone marquée devant la porte de l'atelier de jus et confitures, il n'est accepté nulle part ailleurs</fr>
+        </text>
+        <text name="fruitOrchard_help_processing">
+            <de>Saft und Marmelade</de>
+            <en>Juice and jam</en>
+            <fr>Jus et confitures</fr>
+        </text>
+        <text name="fruitOrchard_help_processing1Title">
+            <de>Obst und Zucker anliefern</de>
+            <en>Delivering fruit and sugar</en>
+            <fr>Livrer les fruits et le sucre</fr>
+        </text>
+        <text name="fruitOrchard_help_processing1Text">
+            <de>Die Mosterei und Hofküche steht im Bauen-Menü unter Produktion. Stell volle Großkisten oder kleine Obstkisten in das markierte Feld vor dem Tor, loses Obst kannst du dort auch abkippen. Das Obst kommt ins Lager, die leeren Kisten bleiben stehen. Für Marmelade brauchst du dazu Zucker. Im Shop gibt es unter Paletten Gelierzucker mit 1000 Litern, er passt für alle Sorten. Bei schwerer Wirtschaft ist er am teuersten. Nur die Mosterei und Hofküche nimmt ihn an. Eigener Zucker geht auch. Das Lager fasst 10.000 Liter je Obstsorte und 5.000 Liter Zucker.</de>
+            <en>The juice and jam workshop is in the construction menu under Production. Put full bins or small fruit crates into the marked area in front of the gate, loose fruit can be tipped there as well. The fruit goes into the storage, the empty bins stay. Jam also needs sugar. The shop has jam sugar with 1000 liters under Pallets, it suits every kind of jam. It costs the most with hard economy. Only the juice and jam workshop accepts it. Your own sugar works as well. The storage holds 10,000 liters per fruit and 5,000 liters of sugar.</en>
+            <fr>L'atelier de jus et confitures se trouve dans le menu de construction sous Production. Posez les palox ou petites caisses pleins dans la zone marquée devant la porte, les fruits en vrac peuvent aussi y être déversés. Les fruits vont dans le stock, les palox vides restent sur place. La confiture demande aussi du sucre. La boutique propose sous Palettes du sucre gélifiant par 1000 litres, il convient à toutes les confitures. Il coûte le plus cher en économie difficile. Seul l'atelier de jus et confitures l'accepte. Votre propre sucre convient aussi. Le stock contient 10 000 litres par fruit et 5 000 litres de sucre.</fr>
+        </text>
+        <text name="fruitOrchard_help_processing2Title">
+            <de>Sorten einschalten</de>
+            <en>Switching on products</en>
+            <fr>Activer les produits</fr>
+        </text>
+        <text name="fruitOrchard_help_processing2Text">
+            <de>Am Symbol mit dem Schraubenschlüssel öffnest du das Menü und schaltest jede Saft- und Marmeladensorte einzeln ein oder aus. Aus 2 Litern Obst wird 1 Liter Saft. Aus 2 Litern Obst und 1 Liter Zucker werden 2 Liter Marmelade. Jede eingeschaltete Sorte verarbeitet 100 Liter Obst in der Stunde und kostet dabei 2,50 €. Mehrere Sorten laufen gleichzeitig, ohne langsamer zu werden.</de>
+            <en>At the wrench symbol you open the menu and switch each juice and jam on or off. 2 liters of fruit make 1 liter of juice. 2 liters of fruit and 1 liter of sugar make 2 liters of jam. Each product switched on uses 100 liters of fruit per hour and costs 2.50 € while running. Several products run at the same time without getting slower.</en>
+            <fr>Au symbole de la clé, vous ouvrez le menu et activez ou désactivez chaque jus et chaque confiture. 2 litres de fruits donnent 1 litre de jus. 2 litres de fruits et 1 litre de sucre donnent 2 litres de confiture. Chaque produit activé transforme 100 litres de fruits par heure et coûte alors 2,50 €. Plusieurs produits tournent en même temps sans ralentir.</fr>
+        </text>
+        <text name="fruitOrchard_help_processing3Title">
+            <de>Fertige Kisten</de>
+            <en>Finished crates</en>
+            <fr>Caisses prêtes</fr>
+        </text>
+        <text name="fruitOrchard_help_processing3Text">
+            <de>Saft und Marmelade erscheinen von selbst in kleinen Holzkisten auf der Fläche neben dem Tor. Eine Kiste fasst 50 Liter, das sind 24 Flaschen oder 48 Gläser. Voll wiegt sie knapp 38 kg, du kannst sie von Hand tragen, stapeln und auf der Ladefläche festgurten. Für 42 Kisten ist Platz. Ist alles belegt, bleibt der Rest im Lager, bis du Kisten wegräumst. Lässt du die Ware im Menü direkt verkaufen oder verteilen, kommen keine Kisten heraus.</de>
+            <en>Juice and jam appear by themselves in small wooden crates on the area next to the gate. A crate holds 50 liters, that is 24 bottles or 48 jars. Full, it weighs just under 38 kg, you can carry it by hand, stack it and strap it down on a trailer. There is room for 42 crates. If every place is taken, the rest stays in the storage until you clear away some crates. If you let the menu sell or distribute the goods directly, no crates come out.</en>
+            <fr>Le jus et les confitures apparaissent d'eux-mêmes dans de petites caisses en bois sur la surface à côté de la porte. Une caisse contient 50 litres, soit 24 bouteilles ou 48 pots. Pleine, elle pèse un peu moins de 38 kg, vous pouvez la porter à la main, l'empiler et la sangler sur une remorque. Il y a de la place pour 42 caisses. Si tout est occupé, le reste demeure dans le stock jusqu'à ce que vous enleviez des caisses. Si vous faites vendre ou distribuer les produits directement dans le menu, aucune caisse ne sort.</fr>
+        </text>
+        <text name="fruitOrchard_help_processing4Title">
+            <de>Saft und Marmelade verkaufen</de>
+            <en>Selling juice and jam</en>
+            <fr>Vendre le jus et les confitures</fr>
+        </text>
+        <text name="fruitOrchard_help_processing4Text">
+            <de>Saft und Marmelade nimmt jede Verkaufsstelle, die Lebensmittel auf Paletten kauft. Auf den Karten aus dem Grundspiel sind das Bauernmarkt, Restaurant und Supermarkt, dazu der Bauernkiosk aus dem Bauen-Menü mit 20 % Aufschlag. Wo es auf anderen Karten geht, zeigt die Preisliste im Menü. Die Obst-Annahme aus dem Bauen-Menü nimmt beides immer. Die Kiste wird mit der Ware verkauft und verschwindet. Nach Abzug der Kosten bringt Saft etwa ein Drittel mehr als das Obst. Marmelade mit Gelierzucker bringt bei schwerer Wirtschaft etwa ein Fünftel mehr, bei normaler etwa die Hälfte und bei leichter etwa zwei Drittel.</de>
+            <en>Any selling point that buys food on pallets takes juice and jam. On the base game maps these are the farmers market, the restaurant and the supermarket, plus the farmer kiosk from the construction menu, which pays 20 % more. On other maps, the price list in the menu shows where it is taken. The fruit selling point from the construction menu always takes both. The crate is sold with the goods and disappears. After costs, juice brings about a third more than the fruit. Jam made with jam sugar brings about a fifth more with hard economy, about half more with normal and about two thirds more with easy.</en>
+            <fr>Tout point de vente qui achète des aliments sur palettes prend le jus et les confitures. Sur les cartes du jeu de base, ce sont le marché fermier, le restaurant et le supermarché, ainsi que le kiosque fermier du menu de construction, qui paie 20 % de plus. Sur les autres cartes, la liste des prix du menu indique où c'est possible. Le point de vente de fruits du menu de construction prend toujours les deux. La caisse est vendue avec les produits et disparaît. Après déduction des frais, le jus rapporte environ un tiers de plus que les fruits. La confiture au sucre gélifiant rapporte environ un cinquième de plus en économie difficile, la moitié en normale et deux tiers en facile.</fr>
+        </text>
+        <text name="fruitOrchard_store_processing">
+            <de>Mosterei und Hofküche</de>
+            <en>Juice and jam workshop</en>
+            <fr>Atelier de jus et confitures</fr>
+        </text>
+        <text name="fruitOrchard_function_processing">
+            <de>Macht aus eigenem Obst Saft und Marmelade: aus 2 Litern Obst wird 1 Liter Saft, für Marmelade kommt Zucker dazu. Die Ware steht in kleinen Kisten bereit, die du von Hand tragen kannst</de>
+            <en>Turns your own fruit into juice and jam: 2 liters of fruit make 1 liter of juice, jam also needs sugar. The goods come in small crates that you can carry by hand</en>
+            <fr>Transforme vos fruits en jus et confitures : 2 litres de fruits donnent 1 litre de jus, la confiture demande aussi du sucre. Les produits sortent en petites caisses à porter à la main</fr>
         </text>
     </l10n>
 </modDesc>

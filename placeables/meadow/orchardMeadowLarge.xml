@@ -58,11 +58,12 @@
             <fruitOrchardFruitConfiguration name="$l10n_fruitOrchard_fillType_cherry" fruit="CHERRY" saveId="CHERRY" />
             <fruitOrchardFruitConfiguration name="$l10n_fruitOrchard_fillType_plum" fruit="PLUM" saveId="PLUM" />
             <fruitOrchardFruitConfiguration name="$l10n_fruitOrchard_fillType_pear" fruit="PEAR" saveId="PEAR" />
+            <fruitOrchardFruitConfiguration name="$l10n_fruitOrchard_fillType_quince" fruit="QUINCE" saveId="QUINCE" />
         </fruitOrchardFruitConfigurations>
         <tree fruit="APPLE" position="-6.30 0 -24.83" rotY="206" />
         <tree fruit="PLUM" position="-13.99 0 -21.88" rotY="55" />
         <tree fruit="PEAR" position="7.89 0 -20.19" rotY="250" />
-        <tree fruit="APPLE" position="-0.16 0 -17.43" rotY="175" />
+        <tree fruit="QUINCE" position="-0.16 0 -17.43" rotY="175" />
         <tree fruit="PEAR" position="14.34 0 -14.70" rotY="222" />
         <tree fruit="PEAR" position="6.77 0 -11.89" rotY="130" />
         <tree fruit="CHERRY" position="-12.35 0 -11.31" rotY="257" />
@@ -71,15 +72,15 @@
         <tree fruit="APPLE" position="-14.79 0 -3.37" rotY="317" />
         <tree fruit="CHERRY" position="3.51 0 -2.83" rotY="328" />
         <tree fruit="APPLE" position="-7.13 0 -0.45" rotY="281" />
-        <tree fruit="PLUM" position="14.47 0 1.83" rotY="145" />
+        <tree fruit="QUINCE" position="14.47 0 1.83" rotY="145" />
         <tree fruit="APPLE" position="-1.35 0 5.18" rotY="140" />
         <tree fruit="CHERRY" position="-14.49 0 5.95" rotY="6" />
-        <tree fruit="CHERRY" position="7.15 0 6.53" rotY="336" />
+        <tree fruit="QUINCE" position="7.15 0 6.53" rotY="336" />
         <tree fruit="PLUM" position="14.61 0 10.14" rotY="29" />
         <tree fruit="CHERRY" position="-8.68 0 12.04" rotY="222" />
         <tree fruit="APPLE" position="-0.24 0 14.04" rotY="358" />
         <tree fruit="PLUM" position="10.64 0 17.58" rotY="230" />
-        <tree fruit="PEAR" position="-14.24 0 20.48" rotY="150" />
+        <tree fruit="QUINCE" position="-14.24 0 20.48" rotY="150" />
         <tree fruit="PEAR" position="-4.15 0 22.22" rotY="41" />
         <tree fruit="CHERRY" position="4.30 0 24.46" rotY="89" />
         <tree fruit="PLUM" position="14.33 0 24.79" rotY="241" />
