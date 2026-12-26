@@ -2,6 +2,8 @@
 
 Obstbäume für den eigenen Hof: Apfel, Kirsche, Pflaume, Birne und Quitte als Einzelbaum, als Reihe mit 10 Bäumen oder als Streuobstwiese mit 6, 12 oder 24 Bäumen, gemischt oder nur mit einer Obstsorte. Das Obst wächst sichtbar am Baum, geerntet wird nur, was wirklich dranhängt. Pflücken können Erntehelfer oder du selbst, und aus allen fünf Sorten macht die Mosterei und Hofküche auf Wunsch Saft und Marmelade.
 
+Das **Spielhandbuch** erklärt alles Schritt für Schritt mit Bildern und Tabellen: [im Browser ansehen](docs/handbuch/Obstplantage_Spielhandbuch.pdf) oder [als PDF herunterladen](https://github.com/OGW-LBO/FS25_FruitOrchard/raw/main/docs/handbuch/Obstplantage_Spielhandbuch.pdf). In der heruntergeladenen Datei lässt sich das Inhaltsverzeichnis anklicken.
+
 ## Bilder
 
 ![Saft und Marmelade aus allen fünf Obstsorten](docs/bilder/16_saft_marmelade.jpg)
@@ -75,6 +77,8 @@ Bitte als [Issue](../../issues) melden, mit Version, Einzel- oder Mehrspieler un
 # Fruit Orchard
 
 Fruit trees for your farm: apple, cherry, plum, pear and quince as a single tree, as a row of 10 trees or as a meadow orchard with 6, 12 or 24 trees, mixed or with a single fruit. The fruit grows visibly on the tree, only what really hangs there gets picked. Let the pickers do it or pick by hand, and if you like, the juice and jam workshop turns all five fruits into juice and jam.
+
+The **handbook** explains everything step by step with pictures and tables, in German only: [view it in the browser](docs/handbuch/Obstplantage_Spielhandbuch.pdf) or [download the PDF](https://github.com/OGW-LBO/FS25_FruitOrchard/raw/main/docs/handbuch/Obstplantage_Spielhandbuch.pdf).
 
 ## Pictures
 
